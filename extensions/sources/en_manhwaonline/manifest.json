@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_manhwaonline",
+  "name": "ManhwaOnline",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read your favorite premium manhwa from leading Korean manhwa publishers translated into English for free. Read Webtoons Online. Updated Daily!",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.manhwaonline.org",
+    "manhwaonline.org"
+  ],
+  "minRequestIntervalMs": 500
+}

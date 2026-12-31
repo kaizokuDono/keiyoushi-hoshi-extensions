@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_myreadingcomic",
+  "name": "MyReadingComic",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Enjoy Uncensored Porn Comics and Adult Manhwa at MyReadingComic.com. Uncensored, high-quality English translations with smooth reading and daily updates.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.myreadingcomic.com",
+    "myreadingcomic.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

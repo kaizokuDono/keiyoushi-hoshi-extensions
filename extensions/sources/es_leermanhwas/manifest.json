@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_leermanhwas",
+  "name": "LeerManhwas",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Disfruta de los mejores manhwas en español en LeerManhwas.COM. Historias de romance, acción, fantasía y +18...Lee gratis, sin registro y con actualizaciones diarias.",
+  "author": "kaizokuDono",
+  "icon": "L",
+  "hosts": [
+    "*.leermanhwas.com",
+    "leermanhwas.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

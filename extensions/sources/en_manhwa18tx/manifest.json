@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_manhwa18tx",
+  "name": "Manhwa18TX",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read your favorite Korean manhwa and webtoons translated into English — completely free at MyManga. Discover thousands of chapters across all genres. Updated daily!",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.manhwa18tx.com",
+    "manhwa18tx.com"
+  ],
+  "minRequestIntervalMs": 500
+}

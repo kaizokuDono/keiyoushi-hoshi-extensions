@@ -697,6 +697,29 @@
     },
     {
       "manifest": {
+        "id": "en_fourporncomic",
+        "name": "4PornComic",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Read thousands of adult manhwa, porn comics, hentai manga, and NSFW webtoons online for free. Discover uncensored chapters, HD-quality images, fast loading, and daily updates on 4PornComic.com.",
+        "author": "kaizokuDono",
+        "icon": "4",
+        "hosts": [
+          "*.4porncomic.com",
+          "4porncomic.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_fourporncomic.js",
+      "sha256": "39e5ac0093ab80eda3d104988774a766dde23a9ff2fbe27c474654df3045ce1f"
+    },
+    {
+      "manifest": {
         "id": "en_frierenonline",
         "name": "Frieren Online",
         "version": 1,
@@ -790,6 +813,29 @@
       },
       "script": "built/en_genztoons.js",
       "sha256": "030eb343002d34ead2925557c23c4460cf690ec3c163316595be97f1dff8e93f"
+    },
+    {
+      "manifest": {
+        "id": "en_hentai20lol",
+        "name": "Hentai20 (Unoriginal)",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Read your favorite Hentai Manhwa, Hentai Manga, and Hentai Comics from leading publishers translated into English for free. Explore Manhwa, Manga, Webtoon, and more at Hentai20. Updated Daily!",
+        "author": "kaizokuDono",
+        "icon": "H",
+        "hosts": [
+          "*.hentai20.lol",
+          "hentai20.lol"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_hentai20lol.js",
+      "sha256": "7b29085cfcfdaf41fdd792c75f83946e603fa316a763f576617235bd3b993e58"
     },
     {
       "manifest": {
@@ -1197,6 +1243,72 @@
     },
     {
       "manifest": {
+        "id": "en_manhwa18tx",
+        "name": "Manhwa18TX",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Read your favorite Korean manhwa and webtoons translated into English — completely free at MyManga. Discover thousands of chapters across all genres. Updated daily!",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.manhwa18tx.com",
+          "manhwa18tx.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_manhwa18tx.js",
+      "sha256": "619b26466bf8aa0b9929b7bd83fe0603edb31acd340dc908d2f69222ebcfd93f"
+    },
+    {
+      "manifest": {
+        "id": "en_manhwabuddy",
+        "name": "ManhwaBuddy",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Read Manhwa online for free at ManhwaBuddy.Com, update the fastest, most full, synthesized 24 hours free with high-quality images, and be the first one to publish new chapters.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.manhwabuddy.com",
+          "manhwabuddy.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_manhwabuddy.js",
+      "sha256": "f69949e4923231e9d163854307a36c69e26b9fd567f80c73c1b0e7cd94e84711"
+    },
+    {
+      "manifest": {
+        "id": "en_manhwaddict",
+        "name": "Manhwaddict",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Read thousands of manhwa, webtoons, manga, and manhua online for free in English at Manhwaddict. Enjoy high-quality images, fast updates, and the latest chapters every day.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.manhwaddict.com",
+          "manhwaddict.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_manhwaddict.js",
+      "sha256": "1efda96ec852932f1a7c8ca463aad85720b0a3db035c4bb008cc06fc3fa95767"
+    },
+    {
+      "manifest": {
         "id": "en_manhwaden",
         "name": "ManhwaDen",
         "version": 1,
@@ -1228,6 +1340,28 @@
     },
     {
       "manifest": {
+        "id": "en_manhwagalaxy",
+        "name": "ManhwaGalaxy",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "https://manhwagalaxy.com",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.manhwagalaxy.com",
+          "manhwagalaxy.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_manhwagalaxy.js",
+      "sha256": "de4dfb120e25b5fb7141f4b6a850e759179d2a151a06f99738358fd603101583"
+    },
+    {
+      "manifest": {
         "id": "en_manhwahubto",
         "name": "ManhwaHub.to",
         "version": 1,
@@ -1248,6 +1382,28 @@
       },
       "script": "built/en_manhwahubto.js",
       "sha256": "2ad118901572585122f29dcf20f5b7dc22753bc745de96f3d156bb2aa4a08e02"
+    },
+    {
+      "manifest": {
+        "id": "en_manhwaonline",
+        "name": "ManhwaOnline",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Read your favorite premium manhwa from leading Korean manhwa publishers translated into English for free. Read Webtoons Online. Updated Daily!",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.manhwaonline.org",
+          "manhwaonline.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_manhwaonline.js",
+      "sha256": "2d7909b32bd63b9e137999d98ac9f26b8d069018ca3b7fe0a9f899827c1b37c2"
     },
     {
       "manifest": {
@@ -1320,6 +1476,29 @@
       },
       "script": "built/en_mistscans.js",
       "sha256": "d67744da48b870afbcca51cff1e86cc78c23efdf1e2c10539c36a413daab4ada"
+    },
+    {
+      "manifest": {
+        "id": "en_myreadingcomic",
+        "name": "MyReadingComic",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Enjoy Uncensored Porn Comics and Adult Manhwa at MyReadingComic.com. Uncensored, high-quality English translations with smooth reading and daily updates.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.myreadingcomic.com",
+          "myreadingcomic.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_myreadingcomic.js",
+      "sha256": "828e13efc8ca166255c58ab5cea2ee2caa776720ee87dc61f85ab444c47b6d0c"
     },
     {
       "manifest": {
@@ -1532,6 +1711,28 @@
     },
     {
       "manifest": {
+        "id": "en_toongodcc",
+        "name": "ToonGod (Unoriginal)",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Read your favorite premium manhwa from leading Korean manhwa publishers translated into English for free. Read Manhwa Online. Updated Daily!",
+        "author": "kaizokuDono",
+        "icon": "T",
+        "hosts": [
+          "*.toongod.cc",
+          "toongod.cc"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_toongodcc.js",
+      "sha256": "c1a210d492748b6df6c43022a61794b4c7429ffb00d1c4b8b44cd9f8da72db8c"
+    },
+    {
+      "manifest": {
         "id": "en_toonizy",
         "name": "Toonizy",
         "version": 1,
@@ -1666,6 +1867,28 @@
       },
       "script": "built/en_yakshacomics.js",
       "sha256": "852f5eef92d13c23b0f898e970cc2a638568768abcfa1f3464435dbcea8a9d1c"
+    },
+    {
+      "manifest": {
+        "id": "en_yaoiscanme",
+        "name": "YaoiScan (Unoriginal)",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Read Yaoi manga, BL manhwa, manhua and Boys",
+        "author": "kaizokuDono",
+        "icon": "Y",
+        "hosts": [
+          "*.yaoiscan.me",
+          "yaoiscan.me"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_yaoiscanme.js",
+      "sha256": "c21a1f1b14fb546e07f829ddf8dffd7004866f0de24b4d365fccaab0716c66aa"
     },
     {
       "manifest": {
@@ -1974,6 +2197,29 @@
     },
     {
       "manifest": {
+        "id": "es_leermanhwas",
+        "name": "LeerManhwas",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "Disfruta de los mejores manhwas en español en LeerManhwas.COM. Historias de romance, acción, fantasía y +18...Lee gratis, sin registro y con actualizaciones diarias.",
+        "author": "kaizokuDono",
+        "icon": "L",
+        "hosts": [
+          "*.leermanhwas.com",
+          "leermanhwas.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_leermanhwas.js",
+      "sha256": "e668f5147519a484ac2ecaf2da290f4368072b95b8f219ba363e843152fcc555"
+    },
+    {
+      "manifest": {
         "id": "es_marmota",
         "name": "Marmota",
         "version": 1,
@@ -2107,6 +2353,29 @@
       },
       "script": "built/es_richtoscan.js",
       "sha256": "3251c8f4d16aabb35f6c39f1c85afb09ba934f343949a05a01c1267a0ceda056"
+    },
+    {
+      "manifest": {
+        "id": "es_tmomanhwa",
+        "name": "TmoManhwa",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "Descubre los mejores Mangas y Manhwas en español online en TmoManhwa. Lee online gratis romance, fantasía, acción y manhwa 18+ actualizado cada día.",
+        "author": "kaizokuDono",
+        "icon": "T",
+        "hosts": [
+          "*.tmomanhwa.com",
+          "tmomanhwa.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_tmomanhwa.js",
+      "sha256": "ebfa2e01d6f44dd06483a64e6696faf5e3f5bd4bc0447abef43a3b301a1b43dd"
     },
     {
       "manifest": {

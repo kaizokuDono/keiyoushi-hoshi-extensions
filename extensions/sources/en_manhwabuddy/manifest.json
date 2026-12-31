@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_manhwabuddy",
+  "name": "ManhwaBuddy",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read Manhwa online for free at ManhwaBuddy.Com, update the fastest, most full, synthesized 24 hours free with high-quality images, and be the first one to publish new chapters.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.manhwabuddy.com",
+    "manhwabuddy.com"
+  ],
+  "minRequestIntervalMs": 500
+}

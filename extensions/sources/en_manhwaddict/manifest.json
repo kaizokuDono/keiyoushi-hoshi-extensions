@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_manhwaddict",
+  "name": "Manhwaddict",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read thousands of manhwa, webtoons, manga, and manhua online for free in English at Manhwaddict. Enjoy high-quality images, fast updates, and the latest chapters every day.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.manhwaddict.com",
+    "manhwaddict.com"
+  ],
+  "minRequestIntervalMs": 500
+}

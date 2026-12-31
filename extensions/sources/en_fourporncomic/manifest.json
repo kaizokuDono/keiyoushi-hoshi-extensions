@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_fourporncomic",
+  "name": "4PornComic",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read thousands of adult manhwa, porn comics, hentai manga, and NSFW webtoons online for free. Discover uncensored chapters, HD-quality images, fast loading, and daily updates on 4PornComic.com.",
+  "author": "kaizokuDono",
+  "icon": "4",
+  "hosts": [
+    "*.4porncomic.com",
+    "4porncomic.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

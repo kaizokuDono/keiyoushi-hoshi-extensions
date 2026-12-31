@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_toongodcc",
+  "name": "ToonGod (Unoriginal)",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read your favorite premium manhwa from leading Korean manhwa publishers translated into English for free. Read Manhwa Online. Updated Daily!",
+  "author": "kaizokuDono",
+  "icon": "T",
+  "hosts": [
+    "*.toongod.cc",
+    "toongod.cc"
+  ],
+  "minRequestIntervalMs": 500
+}

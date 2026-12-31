@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_manhwagalaxy",
+  "name": "ManhwaGalaxy",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "https://manhwagalaxy.com",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.manhwagalaxy.com",
+    "manhwagalaxy.com"
+  ],
+  "minRequestIntervalMs": 500
+}

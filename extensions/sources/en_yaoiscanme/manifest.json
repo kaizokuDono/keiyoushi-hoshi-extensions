@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_yaoiscanme",
+  "name": "YaoiScan (Unoriginal)",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read Yaoi manga, BL manhwa, manhua and Boys",
+  "author": "kaizokuDono",
+  "icon": "Y",
+  "hosts": [
+    "*.yaoiscan.me",
+    "yaoiscan.me"
+  ],
+  "minRequestIntervalMs": 500
+}
