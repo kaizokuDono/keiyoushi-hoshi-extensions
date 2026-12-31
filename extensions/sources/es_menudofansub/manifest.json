@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_menudofansub",
+  "name": "Menudo-Fansub",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Fansub de manga, novelas, cddramas y anime en español.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.menudo-fansub.com",
+    "www.menudo-fansub.com"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -12,7 +12,7 @@
   "author": "kaizokuDono",
   "icon": "B",
   "hosts": [
-    "*.com.br",
+    "*.borutoexplorer.com.br",
     "leitor.borutoexplorer.com.br"
   ],
   "minRequestIntervalMs": 500

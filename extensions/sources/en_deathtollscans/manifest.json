@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_deathtollscans",
+  "name": "Death Toll Scans",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "https://reader.deathtollscans.net",
+  "author": "kaizokuDono",
+  "icon": "D",
+  "hosts": [
+    "*.deathtollscans.net",
+    "reader.deathtollscans.net"
+  ],
+  "minRequestIntervalMs": 500
+}

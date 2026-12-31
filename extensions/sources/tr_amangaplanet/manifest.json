@@ -12,7 +12,7 @@
   "author": "kaizokuDono",
   "icon": "A",
   "hosts": [
-    "*.com.tr",
+    "*.amangaplanet.com.tr",
     "www.amangaplanet.com.tr"
   ],
   "minRequestIntervalMs": 500

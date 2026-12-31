@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_seinagi",
+  "name": "Seinagi",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "https://reader.seinagi.org.es",
+  "author": "kaizokuDono",
+  "icon": "S",
+  "hosts": [
+    "*.seinagi.org.es",
+    "reader.seinagi.org.es"
+  ],
+  "minRequestIntervalMs": 500
+}

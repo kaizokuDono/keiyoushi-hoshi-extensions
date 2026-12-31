@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_juinjutsuteamreader",
+  "name": "Juin Jutsu Team Reader",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "manga"
+  ],
+  "description": "https://www.juinjutsureader.ovh",
+  "author": "kaizokuDono",
+  "icon": "J",
+  "hosts": [
+    "*.juinjutsureader.ovh",
+    "www.juinjutsureader.ovh"
+  ],
+  "minRequestIntervalMs": 500
+}

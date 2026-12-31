@@ -628,6 +628,28 @@
     },
     {
       "manifest": {
+        "id": "en_deathtollscans",
+        "name": "Death Toll Scans",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "https://reader.deathtollscans.net",
+        "author": "kaizokuDono",
+        "icon": "D",
+        "hosts": [
+          "*.deathtollscans.net",
+          "reader.deathtollscans.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_deathtollscans.js",
+      "sha256": "e06233880355822f561e25ff0c7ac10ec634d71b102b56869785e07e6ff5cb9a"
+    },
+    {
+      "manifest": {
         "id": "en_decadencescans",
         "name": "Decadence Scans",
         "version": 2,
@@ -1195,6 +1217,28 @@
     },
     {
       "manifest": {
+        "id": "en_mangatellers",
+        "name": "Mangatellers",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "https://reader.mangatellers.gr",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.mangatellers.gr",
+          "reader.mangatellers.gr"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_mangatellers.js",
+      "sha256": "42425dff24ada87ddf3979c6813b4e9e7ddf3044e5849a47fd32d4745f0599b0"
+    },
+    {
+      "manifest": {
         "id": "en_manhuanext",
         "name": "Manhuanext",
         "version": 1,
@@ -1656,6 +1700,28 @@
       },
       "script": "built/en_rokaricomics.js",
       "sha256": "bb9ed7aff11c5d8b81c22c9a3f7831ee3fd2e3be23c8a452ff0779bfedfebeba"
+    },
+    {
+      "manifest": {
+        "id": "en_seinagi",
+        "name": "Seinagi",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "https://reader.seinagi.org.es",
+        "author": "kaizokuDono",
+        "icon": "S",
+        "hosts": [
+          "*.seinagi.org.es",
+          "reader.seinagi.org.es"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_seinagi.js",
+      "sha256": "02d5d672701a036d263918838f602391afd9654f2aa53043cca51c863c034098"
     },
     {
       "manifest": {
@@ -2220,6 +2286,29 @@
     },
     {
       "manifest": {
+        "id": "es_lolivault",
+        "name": "Lolivault",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "https://lector.lolivault.net",
+        "author": "kaizokuDono",
+        "icon": "L",
+        "hosts": [
+          "*.lolivault.net",
+          "lector.lolivault.net"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_lolivault.js",
+      "sha256": "636e11929e6e070a5a47262564e162745d6193f93066f355d34cbebca28ac011"
+    },
+    {
+      "manifest": {
         "id": "es_marmota",
         "name": "Marmota",
         "version": 1,
@@ -2239,6 +2328,28 @@
       },
       "script": "built/es_marmota.js",
       "sha256": "a17cab9d5a821a262c64f752c3e06bc986ea415ae682894f36a6b8b1c2778d03"
+    },
+    {
+      "manifest": {
+        "id": "es_menudofansub",
+        "name": "Menudo-Fansub",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "Fansub de manga, novelas, cddramas y anime en español.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.menudo-fansub.com",
+          "www.menudo-fansub.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_menudofansub.js",
+      "sha256": "aa913c74d01671a962466019f3315e1c88f9ff4c83c57ef28002be28a94e0870"
     },
     {
       "manifest": {
@@ -2285,6 +2396,51 @@
       },
       "script": "built/es_nekoscans.js",
       "sha256": "fdbbc7fefabb97cc68c0709d1f817e88e58c3fa551627bb097fc11fb08a6b6da"
+    },
+    {
+      "manifest": {
+        "id": "es_noranofansub",
+        "name": "Nora no Fansub",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "Editando manga por diversión",
+        "author": "kaizokuDono",
+        "icon": "N",
+        "hosts": [
+          "*.noranofansub.com",
+          "www.noranofansub.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_noranofansub.js",
+      "sha256": "7a2a574c2449d81efc191ceb8d7b9df6db2d3cb5b1f77263a134c62eeff56899"
+    },
+    {
+      "manifest": {
+        "id": "es_pzykosis666hfansub",
+        "name": "Pzykosis666HFansub",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "https://lector.pzykosis666hfansub.com",
+        "author": "kaizokuDono",
+        "icon": "P",
+        "hosts": [
+          "*.pzykosis666hfansub.com",
+          "lector.pzykosis666hfansub.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_pzykosis666hfansub.js",
+      "sha256": "9ef4446f4bb881cfcab3eafd1adf8a444bd3c91c0026ed3294556669b5e55f70"
     },
     {
       "manifest": {
@@ -2353,6 +2509,50 @@
       },
       "script": "built/es_richtoscan.js",
       "sha256": "3251c8f4d16aabb35f6c39f1c85afb09ba934f343949a05a01c1267a0ceda056"
+    },
+    {
+      "manifest": {
+        "id": "es_seinagi",
+        "name": "Seinagi",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "https://online.seinagi.org.es",
+        "author": "kaizokuDono",
+        "icon": "S",
+        "hosts": [
+          "*.seinagi.org.es",
+          "online.seinagi.org.es"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_seinagi.js",
+      "sha256": "ca74ee2ad44508c7b8f0158735be9e64862ab49fd9528bf2fa430fbe489cc8d2"
+    },
+    {
+      "manifest": {
+        "id": "es_seinagiadulto",
+        "name": "Seinagi Adulto",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "https://adulto.seinagi.org.es",
+        "author": "kaizokuDono",
+        "icon": "S",
+        "hosts": [
+          "*.seinagi.org.es",
+          "adulto.seinagi.org.es"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_seinagiadulto.js",
+      "sha256": "43d996129a473747f3d155e508711f5007b459e2a80d698441e68deb29fd2564"
     },
     {
       "manifest": {
@@ -2571,7 +2771,7 @@
         "icon": "M",
         "hosts": [
           "*.byethost18.com",
-          "*.co.il",
+          "*.mangashelf.co.il",
           "mangashelf.co.il",
           "mangashelfnaruto.byethost18.com"
         ],
@@ -2806,7 +3006,7 @@
           "*.blogspot.com",
           "*.bp.blogspot.com",
           "*.googleusercontent.com",
-          "*.my.id",
+          "*.lepoytl.my.id",
           "blogger.googleusercontent.com",
           "blogspot.com",
           "www.lepoytl.my.id"
@@ -2935,7 +3135,7 @@
         "icon": "N",
         "hosts": [
           "*.googleusercontent.com",
-          "*.my.id",
+          "*.noromax02.my.id",
           "blogger.googleusercontent.com",
           "noromax02.my.id"
         ],
@@ -3093,6 +3293,28 @@
     },
     {
       "manifest": {
+        "id": "it_juinjutsuteamreader",
+        "name": "Juin Jutsu Team Reader",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "it",
+        "types": [
+          "manga"
+        ],
+        "description": "https://www.juinjutsureader.ovh",
+        "author": "kaizokuDono",
+        "icon": "J",
+        "hosts": [
+          "*.juinjutsureader.ovh",
+          "www.juinjutsureader.ovh"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/it_juinjutsuteamreader.js",
+      "sha256": "76e05a64775e4746bdcbe74df6bb2862faa02bdc10da99870ee6b13e239318b2"
+    },
+    {
+      "manifest": {
         "id": "it_lupiteam",
         "name": "LupiTeam",
         "version": 3,
@@ -3112,6 +3334,28 @@
       },
       "script": "built/it_lupiteam.js",
       "sha256": "56e823b0a07be899f4d977151d30204a9e0677fdf29a639e8993dfe8714db69a"
+    },
+    {
+      "manifest": {
+        "id": "it_nifteam",
+        "name": "NIFTeam",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "it",
+        "types": [
+          "manga"
+        ],
+        "description": "https://read-nifteam.info",
+        "author": "kaizokuDono",
+        "icon": "N",
+        "hosts": [
+          "*.read-nifteam.info",
+          "read-nifteam.info"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/it_nifteam.js",
+      "sha256": "4ff57e5bf201a2f9ee00ec5341aa8f4fee9f826a1c08f6fb70666f1a8da5b673"
     },
     {
       "manifest": {
@@ -3268,7 +3512,7 @@
         "author": "kaizokuDono",
         "icon": "B",
         "hosts": [
-          "*.com.br",
+          "*.borutoexplorer.com.br",
           "leitor.borutoexplorer.com.br"
         ],
         "minRequestIntervalMs": 500
@@ -3290,7 +3534,7 @@
         "author": "kaizokuDono",
         "icon": "C",
         "hosts": [
-          "*.com.br",
+          "*.cafecomyaoi.com.br",
           "cafecomyaoi.com.br"
         ],
         "minRequestIntervalMs": 500
@@ -3455,7 +3699,7 @@
         "author": "kaizokuDono",
         "icon": "K",
         "hosts": [
-          "*.com.br",
+          "*.kamisama.com.br",
           "leitor.kamisama.com.br"
         ],
         "minRequestIntervalMs": 500
@@ -3607,7 +3851,7 @@
         "author": "kaizokuDono",
         "icon": "T",
         "hosts": [
-          "*.com.br",
+          "*.tsundoku.com.br",
           "*.wp.com",
           "i0.wp.com",
           "tsundoku.com.br"
@@ -4205,7 +4449,7 @@
         "author": "kaizokuDono",
         "icon": "A",
         "hosts": [
-          "*.com.tr",
+          "*.amangaplanet.com.tr",
           "www.amangaplanet.com.tr"
         ],
         "minRequestIntervalMs": 500

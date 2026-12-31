@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_nifteam",
+  "name": "NIFTeam",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "manga"
+  ],
+  "description": "https://read-nifteam.info",
+  "author": "kaizokuDono",
+  "icon": "N",
+  "hosts": [
+    "*.read-nifteam.info",
+    "read-nifteam.info"
+  ],
+  "minRequestIntervalMs": 500
+}

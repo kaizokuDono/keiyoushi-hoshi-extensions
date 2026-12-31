@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_noranofansub",
+  "name": "Nora no Fansub",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Editando manga por diversión",
+  "author": "kaizokuDono",
+  "icon": "N",
+  "hosts": [
+    "*.noranofansub.com",
+    "www.noranofansub.com"
+  ],
+  "minRequestIntervalMs": 500
+}

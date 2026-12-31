@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_lolivault",
+  "name": "Lolivault",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "https://lector.lolivault.net",
+  "author": "kaizokuDono",
+  "icon": "L",
+  "hosts": [
+    "*.lolivault.net",
+    "lector.lolivault.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

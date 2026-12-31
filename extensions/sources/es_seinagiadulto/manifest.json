@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_seinagiadulto",
+  "name": "Seinagi Adulto",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "https://adulto.seinagi.org.es",
+  "author": "kaizokuDono",
+  "icon": "S",
+  "hosts": [
+    "*.seinagi.org.es",
+    "adulto.seinagi.org.es"
+  ],
+  "minRequestIntervalMs": 500
+}

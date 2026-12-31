@@ -43,6 +43,7 @@ JavaScript source.
 | `en_athreascans` | athreascans.com |  |
 | `en_battleinfivesecondsaftermeeting` | img.spoilerhat.com |  |
 | `en_bunmanga` | bunmanga.com | Outdated |
+| `en_deathtollscans` | reader.deathtollscans.net |  |
 | `en_decadencescans` | reader.decadencescans.com |  |
 | `en_erosscans` | i0.wp.com |  |
 | `en_flamecomics` | cdn.flamecomics.xyz |  |
@@ -67,6 +68,7 @@ JavaScript source.
 | `en_mangapill` | cdn.readdetectiveconan.com |  |
 | `en_mangareadorg` | www.mangaread.org |  |
 | `en_mangasushi` | mangasushi.org |  |
+| `en_mangatellers` | reader.mangatellers.gr |  |
 | `en_manhuanext` | manhuanext.com |  |
 | `en_manhuaplus` | anhanh1221.files.wordpress.com | Outdated |
 | `en_manhwa18tx` | manhwa18tx.com |  |
@@ -87,6 +89,7 @@ JavaScript source.
 | `en_pornhwaz` | www.pornhwaz.com |  |
 | `en_rackus` | rackusreads.com |  |
 | `en_rokaricomics` | rokaricomics.com |  |
+| `en_seinagi` | reader.seinagi.org.es |  |
 | `en_sirenscans` | cdn.meowing.org |  |
 | `en_timelesstoons` | cdn.meowing.org |  |
 | `en_toongodcc` | toongod.cc |  |
@@ -110,12 +113,18 @@ JavaScript source.
 | `es_jentranslation` | api.iconify.design |  |
 | `es_kokkokuteiscankt` | blogger.googleusercontent.com |  |
 | `es_leermanhwas` | leermanhwas.com |  |
+| `es_lolivault` | lector.lolivault.net |  |
 | `es_marmota` | marmota.me |  |
+| `es_menudofansub` | www.menudo-fansub.com |  |
 | `es_monopolyscan` | monopolymanhua.com |  |
 | `es_nekoscans` | i0.wp.com |  |
+| `es_noranofansub` | www.noranofansub.com |  |
+| `es_pzykosis666hfansub` | lector.pzykosis666hfansub.com |  |
 | `es_ragnarokscanlation` | ragnarokscanlation.org | Outdated |
 | `es_rakuentranslations` | rakuentranslations.com |  |
 | `es_richtoscan` | r1.richtoon.top |  |
+| `es_seinagi` | online.seinagi.org.es |  |
+| `es_seinagiadulto` | adulto.seinagi.org.es |  |
 | `es_tmomanhwa` | tmomanhwa.com |  |
 | `es_uchuujinprojects` | uchuujinmangas.com |  |
 | `es_undertranslations` | undertranslations.com |  |
@@ -145,7 +154,9 @@ JavaScript source.
 | `it_animeshinigami` | www.animeshinigami.com |  |
 | `it_beyondtheataraxia` | www.beyondtheataraxia.com |  |
 | `it_gto` | reader.gtothegreatsite.net |  |
+| `it_juinjutsuteamreader` | www.juinjutsureader.ovh |  |
 | `it_lupiteam` | lupiteam.net |  |
+| `it_nifteam` | read-nifteam.info |  |
 | `it_phoenixscans` | www.phoenixscans.com |  |
 | `it_shinobiscans` | shinobiscans.com |  |
 | `it_tuttoanimemanga` | tuttoanimemanga.net |  |
@@ -226,6 +237,10 @@ extension is run against the live site and has to pass each of these:
 | play | the first image of each of those three really arrives, as an image |
 | locate | a pasted address resolves to the id the details use |
 
+The eleven FoolSlide readers pass `filters` by offering none: a FoolSlide
+reader has only its directory, so there is nothing to filter by, and the Kotlin
+offers nothing either.
+
 The labelled ones pass every stage but `play`. The **Outdated** ones still read
 normally except for some chapters whose own image host no longer serves them.
 **Webtoonia** is **Not working** because most of its chapters are for site
@@ -237,13 +252,14 @@ compares where they came from against what it declared. Several of these sites
 keep their pages on a separate CDN, and a few hand out a different subdomain
 every time, which is why some manifests list a wildcard.
 
-Most of these come from six shared templates, one per Keiyoushi theme:
+Most of these come from seven shared templates, one per Keiyoushi theme:
 `madara` and `mangathemesia`, which are WordPress; `zeistmanga`, which is
 Blogger — a title there is a post labelled Manga or Manhwa, and each chapter is
 a post of its own; and `keyoapp` version 2, which answers small AJAX requests on
 its own root and hands back HTML wrapped in JSON; and `pizzareader`, which is a
 plain JSON API and the easiest of the lot; and `yiimanga`, which keeps its page
-number in the path and writes each title's facts beside a heading. The hand-written ones are
+number in the path and writes each title's facts beside a heading; and
+`foolslide`, the old reader scanlation groups host beside their blog. The hand-written ones are
 `all_mangadex`, `en_flamecomics`, `en_mangahere`, `en_mangahubio` and
 `en_mangapill`.
 

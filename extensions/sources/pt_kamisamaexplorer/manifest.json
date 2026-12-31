@@ -12,7 +12,7 @@
   "author": "kaizokuDono",
   "icon": "K",
   "hosts": [
-    "*.com.br",
+    "*.kamisama.com.br",
     "leitor.kamisama.com.br"
   ],
   "minRequestIntervalMs": 500

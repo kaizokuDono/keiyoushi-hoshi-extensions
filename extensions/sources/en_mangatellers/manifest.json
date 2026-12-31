@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_mangatellers",
+  "name": "Mangatellers",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "https://reader.mangatellers.gr",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.mangatellers.gr",
+    "reader.mangatellers.gr"
+  ],
+  "minRequestIntervalMs": 500
+}

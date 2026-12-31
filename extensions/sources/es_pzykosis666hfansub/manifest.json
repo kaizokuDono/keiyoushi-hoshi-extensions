@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_pzykosis666hfansub",
+  "name": "Pzykosis666HFansub",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "https://lector.pzykosis666hfansub.com",
+  "author": "kaizokuDono",
+  "icon": "P",
+  "hosts": [
+    "*.pzykosis666hfansub.com",
+    "lector.pzykosis666hfansub.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}
