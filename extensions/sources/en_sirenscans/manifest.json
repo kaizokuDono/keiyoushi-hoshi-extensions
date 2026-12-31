@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_sirenscans",
+  "name": "Siren Scans",
+  "version": 4,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Free manhwa scans and translations. New chapters updated regularly on Siren Scans.",
+  "author": "kaizokuDono",
+  "icon": "S",
+  "hosts": [
+    "*.meowing.org",
+    "*.sirenscans.net",
+    "*.wsrv.nl",
+    "cdn.meowing.org",
+    "sirenscans.net",
+    "wsrv.nl"
+  ],
+  "minRequestIntervalMs": 500
+}

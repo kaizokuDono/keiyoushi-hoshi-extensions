@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_genztoons",
+  "name": "Genz Toons",
+  "version": 34,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Free manhwa scans and translations. New chapters updated regularly on Genz Toon.",
+  "status": "outdated",
+  "statusNote": "Some chapters open with no pages in them.",
+  "author": "kaizokuDono",
+  "icon": "G",
+  "hosts": [
+    "*.genztoons.net",
+    "*.meowing.org",
+    "*.wsrv.nl",
+    "cdn.meowing.org",
+    "genztoons.net",
+    "wsrv.nl"
+  ],
+  "minRequestIntervalMs": 500
+}

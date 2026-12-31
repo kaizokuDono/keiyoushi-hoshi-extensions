@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_asmotoon",
+  "name": "Asmodeus Scans",
+  "version": 7,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Free manhwa scans and translations. New chapters updated regularly on Asmodeus Universe.",
+  "author": "kaizokuDono",
+  "icon": "A",
+  "hosts": [
+    "*.asmotoon.com",
+    "*.meowing.org",
+    "*.wsrv.nl",
+    "asmotoon.com",
+    "cdn.meowing.org",
+    "wsrv.nl"
+  ],
+  "minRequestIntervalMs": 500
+}

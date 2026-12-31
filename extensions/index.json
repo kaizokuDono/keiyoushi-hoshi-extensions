@@ -508,6 +508,32 @@
     },
     {
       "manifest": {
+        "id": "en_asmotoon",
+        "name": "Asmodeus Scans",
+        "version": 7,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Free manhwa scans and translations. New chapters updated regularly on Asmodeus Universe.",
+        "author": "kaizokuDono",
+        "icon": "A",
+        "hosts": [
+          "*.asmotoon.com",
+          "*.meowing.org",
+          "*.wsrv.nl",
+          "asmotoon.com",
+          "cdn.meowing.org",
+          "wsrv.nl"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_asmotoon.js",
+      "sha256": "c6c2a64b2cce52c7ccc09d9f7635cf31bd68068d0d128a0a9746d23081d4e9f9"
+    },
+    {
+      "manifest": {
         "id": "en_asterscans",
         "name": "Aster Scans",
         "version": 1,
@@ -736,6 +762,34 @@
       },
       "script": "built/en_galaxydegenscans.js",
       "sha256": "1eb7fc3154c8dbe144bdc7608a1ea88095af4bdf0398c01e3126fec13353926f"
+    },
+    {
+      "manifest": {
+        "id": "en_genztoons",
+        "name": "Genz Toons",
+        "version": 34,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Free manhwa scans and translations. New chapters updated regularly on Genz Toon.",
+        "status": "outdated",
+        "statusNote": "Some chapters open with no pages in them.",
+        "author": "kaizokuDono",
+        "icon": "G",
+        "hosts": [
+          "*.genztoons.net",
+          "*.meowing.org",
+          "*.wsrv.nl",
+          "cdn.meowing.org",
+          "genztoons.net",
+          "wsrv.nl"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_genztoons.js",
+      "sha256": "030eb343002d34ead2925557c23c4460cf690ec3c163316595be97f1dff8e93f"
     },
     {
       "manifest": {
@@ -1243,6 +1297,32 @@
     },
     {
       "manifest": {
+        "id": "en_mistscans",
+        "name": "Mist Scans",
+        "version": 5,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Free manhwa scans and translations. New chapters updated regularly on Mist Scans.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.meowing.org",
+          "*.mistscans.to",
+          "*.wsrv.nl",
+          "cdn.meowing.org",
+          "mistscans.to",
+          "wsrv.nl"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_mistscans.js",
+      "sha256": "d67744da48b870afbcca51cff1e86cc78c23efdf1e2c10539c36a413daab4ada"
+    },
+    {
+      "manifest": {
         "id": "en_novatoon",
         "name": "Novatoon",
         "version": 1,
@@ -1397,6 +1477,58 @@
       },
       "script": "built/en_rokaricomics.js",
       "sha256": "bb9ed7aff11c5d8b81c22c9a3f7831ee3fd2e3be23c8a452ff0779bfedfebeba"
+    },
+    {
+      "manifest": {
+        "id": "en_sirenscans",
+        "name": "Siren Scans",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Free manhwa scans and translations. New chapters updated regularly on Siren Scans.",
+        "author": "kaizokuDono",
+        "icon": "S",
+        "hosts": [
+          "*.meowing.org",
+          "*.sirenscans.net",
+          "*.wsrv.nl",
+          "cdn.meowing.org",
+          "sirenscans.net",
+          "wsrv.nl"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_sirenscans.js",
+      "sha256": "6ff40364d1c2d87ee482f914904156d2c0d264c5818c6a8a575ac0120447eaaf"
+    },
+    {
+      "manifest": {
+        "id": "en_timelesstoons",
+        "name": "TimelessToons",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Free manhwa scans and translations. New chapters updated regularly on Timeless Toons.",
+        "author": "kaizokuDono",
+        "icon": "T",
+        "hosts": [
+          "*.meowing.org",
+          "*.timelesstoons.net",
+          "*.wsrv.nl",
+          "cdn.meowing.org",
+          "timelesstoons.net",
+          "wsrv.nl"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_timelesstoons.js",
+      "sha256": "60ca060e4e7268966c803a7cc467b9c34ea69a1a4bf7cc045fbb14f4bda765e8"
     },
     {
       "manifest": {

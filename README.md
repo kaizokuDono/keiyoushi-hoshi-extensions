@@ -38,6 +38,7 @@ JavaScript source.
 | `en_akazascans` | akazascans.org |  |
 | `en_allporncomicio` | allporncomic.io |  |
 | `en_apcomics` | apcomics.org |  |
+| `en_asmotoon` | asmotoon.com |  |
 | `en_asterscans` | asterscans.com |  |
 | `en_athreascans` | athreascans.com |  |
 | `en_battleinfivesecondsaftermeeting` | img.spoilerhat.com |  |
@@ -48,6 +49,7 @@ JavaScript source.
 | `en_frierenonline` | img.spoilerhat.com |  |
 | `en_gakamangas` | gakamangas.com |  |
 | `en_galaxydegenscans` | gdscans.com |  |
+| `en_genztoons` | cdn.meowing.org | Outdated |
 | `en_hentaideck` | hentaideck.com |  |
 | `en_hentaidesi` | hentaidesi.com |  |
 | `en_hunlightcomics` | hunlightcomics.com |  |
@@ -69,6 +71,7 @@ JavaScript source.
 | `en_manhwahubto` | manhwahub.to |  |
 | `en_manhwareads` | manhwareads.com |  |
 | `en_manhwatop` | manhwatop.com | Outdated |
+| `en_mistscans` | cdn.meowing.org |  |
 | `en_novatoon` | novatoon.com |  |
 | `en_nyraxmanga` | nyraxmanga.com |  |
 | `en_orchisasia` | www.orchisasia.org |  |
@@ -76,6 +79,8 @@ JavaScript source.
 | `en_pornhwaz` | www.pornhwaz.com |  |
 | `en_rackus` | rackusreads.com |  |
 | `en_rokaricomics` | rokaricomics.com |  |
+| `en_sirenscans` | cdn.meowing.org |  |
+| `en_timelesstoons` | cdn.meowing.org |  |
 | `en_toonizy` | toonizy.com |  |
 | `en_topmanhua` | mangatop.org |  |
 | `en_tritiniascans` | files.catbox.moe |  |
@@ -214,11 +219,13 @@ compares where they came from against what it declared. Several of these sites
 keep their pages on a separate CDN, and a few hand out a different subdomain
 every time, which is why some manifests list a wildcard.
 
-Most of these come from three shared templates, one per Keiyoushi theme:
-`madara` and `mangathemesia`, which are WordPress, and `zeistmanga`, which is
+Most of these come from four shared templates, one per Keiyoushi theme:
+`madara` and `mangathemesia`, which are WordPress; `zeistmanga`, which is
 Blogger — a title there is a post labelled Manga or Manhwa, and each chapter is
-a post of its own. The hand-written ones are `all_mangadex`, `en_flamecomics`,
-`en_mangahere`, `en_mangahubio` and `en_mangapill`.
+a post of its own; and `keyoapp` version 2, which answers small AJAX requests on
+its own root and hands back HTML wrapped in JSON. The hand-written ones are
+`all_mangadex`, `en_flamecomics`, `en_mangahere`, `en_mangahubio` and
+`en_mangapill`.
 
 ## Labels
 

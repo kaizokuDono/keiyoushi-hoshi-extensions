@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_timelesstoons",
+  "name": "TimelessToons",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Free manhwa scans and translations. New chapters updated regularly on Timeless Toons.",
+  "author": "kaizokuDono",
+  "icon": "T",
+  "hosts": [
+    "*.meowing.org",
+    "*.timelesstoons.net",
+    "*.wsrv.nl",
+    "cdn.meowing.org",
+    "timelesstoons.net",
+    "wsrv.nl"
+  ],
+  "minRequestIntervalMs": 500
+}

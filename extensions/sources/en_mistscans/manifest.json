@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_mistscans",
+  "name": "Mist Scans",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Free manhwa scans and translations. New chapters updated regularly on Mist Scans.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.meowing.org",
+    "*.mistscans.to",
+    "*.wsrv.nl",
+    "cdn.meowing.org",
+    "mistscans.to",
+    "wsrv.nl"
+  ],
+  "minRequestIntervalMs": 500
+}
