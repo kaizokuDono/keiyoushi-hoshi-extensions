@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_fleurblanche",
+  "name": "Fleur Blanche",
+  "version": 7,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "O Fleur Blanche Scan foi criado para reunir todas as obras yaoi em um só lugar, incluindo Manhwa Yaoi, Mangá Yaoi e Manhua Yaoi.",
+  "author": "kaizokuDono",
+  "icon": "F",
+  "hosts": [
+    "*.squadxfbs.com",
+    "squadxfbs.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

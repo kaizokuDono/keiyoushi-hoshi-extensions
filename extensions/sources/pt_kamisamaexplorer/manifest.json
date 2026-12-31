@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_kamisamaexplorer",
+  "name": "Kami Sama Explorer",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Leitor de mangás de Dragon Ball em Português",
+  "author": "kaizokuDono",
+  "icon": "K",
+  "hosts": [
+    "*.com.br",
+    "leitor.kamisama.com.br"
+  ],
+  "minRequestIntervalMs": 500
+}

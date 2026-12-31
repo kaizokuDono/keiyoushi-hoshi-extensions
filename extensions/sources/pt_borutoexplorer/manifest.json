@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_borutoexplorer",
+  "name": "Boruto Explorer",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "https://leitor.borutoexplorer.com.br",
+  "author": "kaizokuDono",
+  "icon": "B",
+  "hosts": [
+    "*.com.br",
+    "leitor.borutoexplorer.com.br"
+  ],
+  "minRequestIntervalMs": 500
+}

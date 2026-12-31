@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_rosyscans",
+  "name": "Rosyscans",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Baca manga, manhwa, dan manhua bahasa Indonesia gratis tanpa iklan. Nikmati ribuan judul komik populer dengan update terbaru dan pengalaman baca yang nyaman.",
+  "author": "kaizokuDono",
+  "icon": "R",
+  "hosts": [
+    "*.rosyscans.com",
+    "*.rosyscans.id",
+    "*.rosyscans.online",
+    "*.wp.com",
+    "i0.wp.com",
+    "img.rosyscans.id",
+    "rosyscans.com",
+    "rosyscans.online"
+  ],
+  "minRequestIntervalMs": 500
+}

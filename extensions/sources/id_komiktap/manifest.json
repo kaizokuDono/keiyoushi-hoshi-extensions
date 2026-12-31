@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_komiktap",
+  "name": "Komiktap",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Komiktap | Tempat Baca Manhwa dan Doujin Gratis Dan Terupdate",
+  "author": "kaizokuDono",
+  "icon": "K",
+  "hosts": [
+    "*.cdnfgo.xyz",
+    "*.komikindo.info",
+    "*.komiktap.info",
+    "*.ktser.xyz",
+    "*.uqni.net",
+    "cdn-2.uqni.net",
+    "cdn.komikindo.info",
+    "cdnfgo.xyz",
+    "komiktap.info",
+    "ktser.xyz"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_tsundokutraducoes",
+  "name": "Tsundoku Traduções",
+  "version": 11,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Tradução de Light Novels, Web Novels e Mangás com qualidade",
+  "author": "kaizokuDono",
+  "icon": "T",
+  "hosts": [
+    "*.com.br",
+    "*.wp.com",
+    "i0.wp.com",
+    "tsundoku.com.br"
+  ],
+  "minRequestIntervalMs": 500
+}

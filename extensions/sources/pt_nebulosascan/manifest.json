@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_nebulosascan",
+  "name": "Nebulosa Scan",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "https://nebulosascan.com",
+  "author": "kaizokuDono",
+  "icon": "N",
+  "hosts": [
+    "*.nebulosascan.com",
+    "nebulosascan.com"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_allporncomicio",
+  "name": "AllPornComic.io",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Porn comic | allporncomic | Free adult Porn Comics , Read Hentai manga, sex comic, manhwa, webtoon, doujinshi with All types of tags",
+  "author": "kaizokuDono",
+  "icon": "A",
+  "hosts": [
+    "*.allporncomic.io",
+    "allporncomic.io"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

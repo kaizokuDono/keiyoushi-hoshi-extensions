@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_mangakimi",
+  "name": "MangaKimi",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "อ่านการ์ตูน อ่านมังงะ การ์ตูน มังงะแปลไทย มังฮวา มันฮัว",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.inu-manga.com",
+    "*.mangakimi.com",
+    "img2.inu-manga.com",
+    "www.mangakimi.com"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_sushiscan",
+  "name": "Sushi-Scan",
+  "version": 20,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "manga"
+  ],
+  "description": "Accédez à une immense bibliothèque de mangas, manhuas, manhwas, comics et BD en ligne. Lisez en illimité sur Sushiscan, votre plateforme de lecture numérique !",
+  "author": "kaizokuDono",
+  "icon": "S",
+  "hosts": [
+    "*.sushiscan.net",
+    "sushiscan.net"
+  ],
+  "minRequestIntervalMs": 500
+}

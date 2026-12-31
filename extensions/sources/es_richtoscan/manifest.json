@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_richtoscan",
+  "name": "RichtoScan",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "https://r1.richtoon.top",
+  "author": "kaizokuDono",
+  "icon": "R",
+  "hosts": [
+    "*.richtoon.top",
+    "r1.richtoon.top"
+  ],
+  "minRequestIntervalMs": 500
+}

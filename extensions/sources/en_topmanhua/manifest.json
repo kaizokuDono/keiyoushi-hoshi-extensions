@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_topmanhua",
+  "name": "Top Manhua",
+  "version": 7,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "MangaTop is best manga website with topics Top Manga, Top Manhwa, Top Manhua has been easy to read and follow your favorite series.",
+  "author": "kaizokuDono",
+  "icon": "T",
+  "hosts": [
+    "*.mangatop.org",
+    "*.manhuatop.org",
+    "mangatop.org",
+    "manhuatop.org"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_mangaforfree",
+  "name": "MangaForFree.net",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "all",
+  "types": [
+    "manga"
+  ],
+  "description": "Read Manga and Manhwa Online FREE",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.mangaforfree.net",
+    "mangaforfree.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

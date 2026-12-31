@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_erosscans",
+  "name": "Scythe Scans",
+  "version": 10,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "https://scythescans.com",
+  "author": "kaizokuDono",
+  "icon": "S",
+  "hosts": [
+    "*.scythescans.com",
+    "*.wp.com",
+    "i0.wp.com",
+    "scythescans.com"
+  ],
+  "minRequestIntervalMs": 500
+}

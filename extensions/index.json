@@ -139,6 +139,29 @@
     },
     {
       "manifest": {
+        "id": "all_mangaforfree",
+        "name": "MangaForFree.net",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "manga"
+        ],
+        "description": "Read Manga and Manhwa Online FREE",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.mangaforfree.net",
+          "mangaforfree.net"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_mangaforfree.js",
+      "sha256": "b7288342b95188fff80cbd71513a53bb522a68294ed2ee75897fa57066bafc7b"
+    },
+    {
+      "manifest": {
         "id": "all_miauscan",
         "name": "Miau Scan",
         "version": 8,
@@ -158,6 +181,29 @@
       },
       "script": "built/all_miauscan.js",
       "sha256": "f31eb976e8e4caf43f7cc3a7b885318e67ad03206ec53f92d581318622b793de"
+    },
+    {
+      "manifest": {
+        "id": "all_seraphicdeviltry",
+        "name": "SeraphicDeviltry",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Come Down to the Gates of Sensual Avernus",
+        "author": "kaizokuDono",
+        "icon": "S",
+        "hosts": [
+          "*.seraphic-deviltry.com",
+          "seraphic-deviltry.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_seraphicdeviltry.js",
+      "sha256": "9cd0a9d6c9fecfe5b98e9e9262813e61181d65d6fb510be22478a468becb755a"
     },
     {
       "manifest": {
@@ -228,6 +274,29 @@
     },
     {
       "manifest": {
+        "id": "en_allporncomicio",
+        "name": "AllPornComic.io",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Porn comic | allporncomic | Free adult Porn Comics , Read Hentai manga, sex comic, manhwa, webtoon, doujinshi with All types of tags",
+        "author": "kaizokuDono",
+        "icon": "A",
+        "hosts": [
+          "*.allporncomic.io",
+          "allporncomic.io"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_allporncomicio.js",
+      "sha256": "875f27facad87f642a7016202c37174a01df4502ff77239afc5700a9aaab9179"
+    },
+    {
+      "manifest": {
         "id": "en_apcomics",
         "name": "AP Comics",
         "version": 1,
@@ -272,6 +341,28 @@
       },
       "script": "built/en_asterscans.js",
       "sha256": "c97e3b8a9d8071c864e148694c3880f0995fb470c748fb8139db38cfa64e3eba"
+    },
+    {
+      "manifest": {
+        "id": "en_athreascans",
+        "name": "Athrea Scans",
+        "version": 5,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "https://athreascans.com",
+        "author": "kaizokuDono",
+        "icon": "A",
+        "hosts": [
+          "*.athreascans.com",
+          "athreascans.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_athreascans.js",
+      "sha256": "0a7452d04cde70a9469690b6488ea8074887be3de61d6821bd9775b12db64a2f"
     },
     {
       "manifest": {
@@ -345,6 +436,30 @@
     },
     {
       "manifest": {
+        "id": "en_erosscans",
+        "name": "Scythe Scans",
+        "version": 10,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "https://scythescans.com",
+        "author": "kaizokuDono",
+        "icon": "S",
+        "hosts": [
+          "*.scythescans.com",
+          "*.wp.com",
+          "i0.wp.com",
+          "scythescans.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_erosscans.js",
+      "sha256": "2ac1a167b3cd2c9d6d4c16fe606ac3f3cd09a08810fb4b8100f8cc4bad1b6225"
+    },
+    {
+      "manifest": {
         "id": "en_flamecomics",
         "name": "Flame Comics",
         "version": 106004,
@@ -389,6 +504,28 @@
       },
       "script": "built/en_frierenonline.js",
       "sha256": "fc06086ed90f6760e3b1d411aad189ef9167c572741c0e4ba949e6034c3c74bd"
+    },
+    {
+      "manifest": {
+        "id": "en_gakamangas",
+        "name": "GakaMangas",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "The home of fan mangas",
+        "author": "kaizokuDono",
+        "icon": "G",
+        "hosts": [
+          "*.gakamangas.com",
+          "gakamangas.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_gakamangas.js",
+      "sha256": "1b1fae150c291d5218c8057cfdc279e3dd71be33215c05b1dd9855a99c6402c2"
     },
     {
       "manifest": {
@@ -1097,6 +1234,30 @@
     },
     {
       "manifest": {
+        "id": "en_topmanhua",
+        "name": "Top Manhua",
+        "version": 7,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "MangaTop is best manga website with topics Top Manga, Top Manhwa, Top Manhua has been easy to read and follow your favorite series.",
+        "author": "kaizokuDono",
+        "icon": "T",
+        "hosts": [
+          "*.mangatop.org",
+          "*.manhuatop.org",
+          "mangatop.org",
+          "manhuatop.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_topmanhua.js",
+      "sha256": "fb1976f6fa9dc2c96fd43b6a33c6584978060ffce8f432c6cdad387e26654766"
+    },
+    {
+      "manifest": {
         "id": "en_tritiniascans",
         "name": "TritiniaScans",
         "version": 4,
@@ -1166,6 +1327,28 @@
     },
     {
       "manifest": {
+        "id": "en_yakshacomics",
+        "name": "YakshaComics",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "YakshaComics – Dive into fan-translated Manhua & Manhwa. Explore action, romance, fantasy & more. Updated chapters posted regularly!",
+        "author": "kaizokuDono",
+        "icon": "Y",
+        "hosts": [
+          "*.yakshacomics.com",
+          "yakshacomics.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_yakshacomics.js",
+      "sha256": "852f5eef92d13c23b0f898e970cc2a638568768abcfa1f3464435dbcea8a9d1c"
+    },
+    {
+      "manifest": {
         "id": "es_apollcomics",
         "name": "ApollComics",
         "version": 3,
@@ -1194,6 +1377,58 @@
       },
       "script": "built/es_apollcomics.js",
       "sha256": "336d95d7a58e25c38762649a938bcf2e637dd9e9e6fb57631ad09d36b912a29f"
+    },
+    {
+      "manifest": {
+        "id": "es_asialotus",
+        "name": "Asia Lotus",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "https://asialotuss.com",
+        "status": "outdated",
+        "statusNote": "Some chapters open with no pages in them.",
+        "author": "kaizokuDono",
+        "icon": "A",
+        "hosts": [
+          "*.asialotuss.com",
+          "*.gopar.dev",
+          "*.imageshack.com",
+          "asialotuss.com",
+          "imagizer.imageshack.com",
+          "img.gopar.dev"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_asialotus.js",
+      "sha256": "8f1009a2bfdc076b2b5620f6d962b66632e830bce8f275badcb35dff506cbe25"
+    },
+    {
+      "manifest": {
+        "id": "es_bymichiscan",
+        "name": "Bymichi Scan",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "https://bymichiby.com",
+        "author": "kaizokuDono",
+        "icon": "B",
+        "hosts": [
+          "*.bymichiby.com",
+          "bymichiby.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_bymichiscan.js",
+      "sha256": "dcf2587944f4fac830880aad12eb9b2ecbdeb6445a9e53550c64c1f5a1e1daff"
     },
     {
       "manifest": {
@@ -1355,6 +1590,30 @@
     },
     {
       "manifest": {
+        "id": "es_nekoscans",
+        "name": "NekoScans",
+        "version": 8,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "Cruzando los muros del amor contigo",
+        "author": "kaizokuDono",
+        "icon": "N",
+        "hosts": [
+          "*.nekoproject.org",
+          "*.wp.com",
+          "i0.wp.com",
+          "nekoproject.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_nekoscans.js",
+      "sha256": "fdbbc7fefabb97cc68c0709d1f817e88e58c3fa551627bb097fc11fb08a6b6da"
+    },
+    {
+      "manifest": {
         "id": "es_ragnarokscanlation",
         "name": "Ragnarok Scanlation",
         "version": 4,
@@ -1398,6 +1657,50 @@
       },
       "script": "built/es_rakuentranslations.js",
       "sha256": "7a00edb31df83ed5add8304f537c31f4c29cb7c39b89bfab27a6ea1c2e8117d1"
+    },
+    {
+      "manifest": {
+        "id": "es_richtoscan",
+        "name": "RichtoScan",
+        "version": 5,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "https://r1.richtoon.top",
+        "author": "kaizokuDono",
+        "icon": "R",
+        "hosts": [
+          "*.richtoon.top",
+          "r1.richtoon.top"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_richtoscan.js",
+      "sha256": "3251c8f4d16aabb35f6c39f1c85afb09ba934f343949a05a01c1267a0ceda056"
+    },
+    {
+      "manifest": {
+        "id": "es_uchuujinprojects",
+        "name": "Uchuujin Projects",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "https://uchuujinmangas.com",
+        "author": "kaizokuDono",
+        "icon": "U",
+        "hosts": [
+          "*.uchuujinmangas.com",
+          "uchuujinmangas.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_uchuujinprojects.js",
+      "sha256": "0d53209b1d13cb41fdeacc3fc03a789e214069d88811a348a523b32da825387d"
     },
     {
       "manifest": {
@@ -1490,6 +1793,28 @@
     },
     {
       "manifest": {
+        "id": "fr_sushiscan",
+        "name": "Sushi-Scan",
+        "version": 20,
+        "apiVersion": 1,
+        "language": "fr",
+        "types": [
+          "manga"
+        ],
+        "description": "Accédez à une immense bibliothèque de mangas, manhuas, manhwas, comics et BD en ligne. Lisez en illimité sur Sushiscan, votre plateforme de lecture numérique !",
+        "author": "kaizokuDono",
+        "icon": "S",
+        "hosts": [
+          "*.sushiscan.net",
+          "sushiscan.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/fr_sushiscan.js",
+      "sha256": "a3ca1e2a8099c1f72a9222eabb03dffdc7367f4bfddd4065c3d3747ec0edfcac"
+    },
+    {
+      "manifest": {
         "id": "he_mangashelf",
         "name": "MangaShelf",
         "version": 1,
@@ -1511,6 +1836,35 @@
       },
       "script": "built/he_mangashelf.js",
       "sha256": "d6a171e78e5694247b74c8464b689443cd154aa3cf413f1e82e3b0b4dba2f9c1"
+    },
+    {
+      "manifest": {
+        "id": "id_dojingnet",
+        "name": "Dojing.net",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "manga"
+        ],
+        "description": "Situs baca komik hentai bahasa Indonesia, download komik manga hentai sub indo, komik sex 18+, komik hentai xxx, komik doujinshi, komik porno.",
+        "author": "kaizokuDono",
+        "icon": "D",
+        "hosts": [
+          "*.dojing.net",
+          "*.hozt.top",
+          "*.ibb.co",
+          "*.komik.me",
+          "dojing.net",
+          "hozt.top",
+          "i.ibb.co",
+          "manga.komik.me"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/id_dojingnet.js",
+      "sha256": "8de868957802b52c7b48b4a40937b6235f3d22c7755dc4f513663d21f029f8a8"
     },
     {
       "manifest": {
@@ -1547,6 +1901,39 @@
     },
     {
       "manifest": {
+        "id": "id_komikindo",
+        "name": "Komikindo",
+        "version": 12,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "manga"
+        ],
+        "description": "Baca Komik Manga Bahasa Indonesia, KomikIndo merupakan situs baca komik online dengan koleksi terlengkap dan terupdate. Kamu bisa membaca ribuan koleksi komik yang kami update setiap hari secara gratis.",
+        "status": "outdated",
+        "statusNote": "Most chapters fail to load their images.",
+        "author": "kaizokuDono",
+        "icon": "K",
+        "hosts": [
+          "*.cdnfgo.xyz",
+          "*.fajarsumatera.com",
+          "*.komikindo.blog",
+          "*.linksaya.com",
+          "*.wp.com",
+          "cdnfgo.xyz",
+          "i0.wp.com",
+          "img8.linksaya.com",
+          "komik.fajarsumatera.com",
+          "komikindo.blog"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/id_komikindo.js",
+      "sha256": "3071223e624eedbccbd1d3461e82934d9520b4e22620bd83d4b052d0334e5c49"
+    },
+    {
+      "manifest": {
         "id": "id_komikmu",
         "name": "Komikmu",
         "version": 1,
@@ -1573,6 +1960,37 @@
       },
       "script": "built/id_komikmu.js",
       "sha256": "f90ce59fb3e89e0ab6aa21fa157d7da44b5f4639a6df8d5c161e860558c22f92"
+    },
+    {
+      "manifest": {
+        "id": "id_komiktap",
+        "name": "Komiktap",
+        "version": 5,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "manga"
+        ],
+        "description": "Komiktap | Tempat Baca Manhwa dan Doujin Gratis Dan Terupdate",
+        "author": "kaizokuDono",
+        "icon": "K",
+        "hosts": [
+          "*.cdnfgo.xyz",
+          "*.komikindo.info",
+          "*.komiktap.info",
+          "*.ktser.xyz",
+          "*.uqni.net",
+          "cdn-2.uqni.net",
+          "cdn.komikindo.info",
+          "cdnfgo.xyz",
+          "komiktap.info",
+          "ktser.xyz"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/id_komiktap.js",
+      "sha256": "6fabfc08dc3ad6e8569f1088ebfcc663f7d3a8aa46f7c08f0c24c5f565a98c6c"
     },
     {
       "manifest": {
@@ -1651,6 +2069,34 @@
     },
     {
       "manifest": {
+        "id": "id_rosyscans",
+        "name": "Rosyscans",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "manga"
+        ],
+        "description": "Baca manga, manhwa, dan manhua bahasa Indonesia gratis tanpa iklan. Nikmati ribuan judul komik populer dengan update terbaru dan pengalaman baca yang nyaman.",
+        "author": "kaizokuDono",
+        "icon": "R",
+        "hosts": [
+          "*.rosyscans.com",
+          "*.rosyscans.id",
+          "*.rosyscans.online",
+          "*.wp.com",
+          "i0.wp.com",
+          "img.rosyscans.id",
+          "rosyscans.com",
+          "rosyscans.online"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/id_rosyscans.js",
+      "sha256": "6686102de587b6da85dd2fb23a0b07b3509d5b9b1297c45a2e3d5597227aa959"
+    },
+    {
+      "manifest": {
         "id": "id_sasangeyou",
         "name": "Sasangeyou",
         "version": 1,
@@ -1722,6 +2168,28 @@
     },
     {
       "manifest": {
+        "id": "it_shinobiscans",
+        "name": "Shinobi Scans",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "it",
+        "types": [
+          "manga"
+        ],
+        "description": "https://shinobiscans.com",
+        "author": "kaizokuDono",
+        "icon": "S",
+        "hosts": [
+          "*.shinobiscans.com",
+          "shinobiscans.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/it_shinobiscans.js",
+      "sha256": "9b9420a9ba55167131864b415bdabb26889266341c30e9455f9751ec2df55626"
+    },
+    {
+      "manifest": {
         "id": "ka_manraku",
         "name": "Manraku",
         "version": 1,
@@ -1767,6 +2235,50 @@
     },
     {
       "manifest": {
+        "id": "pt_borutoexplorer",
+        "name": "Boruto Explorer",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "manga"
+        ],
+        "description": "https://leitor.borutoexplorer.com.br",
+        "author": "kaizokuDono",
+        "icon": "B",
+        "hosts": [
+          "*.com.br",
+          "leitor.borutoexplorer.com.br"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_borutoexplorer.js",
+      "sha256": "533bdae45b0d837cf890fd670b423d91c8f66458e8eab5ffa2806d099d7bc63f"
+    },
+    {
+      "manifest": {
+        "id": "pt_cafecomyaoi",
+        "name": "Café com Yaoi",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "manga"
+        ],
+        "description": "https://cafecomyaoi.com.br",
+        "author": "kaizokuDono",
+        "icon": "C",
+        "hosts": [
+          "*.com.br",
+          "cafecomyaoi.com.br"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_cafecomyaoi.js",
+      "sha256": "708124811732f35bc44328e9239927bba99d29186a259e36746f6cc2678b1405"
+    },
+    {
+      "manifest": {
         "id": "pt_euphoriascan",
         "name": "Euphoria Scan",
         "version": 1,
@@ -1790,6 +2302,29 @@
     },
     {
       "manifest": {
+        "id": "pt_fleurblanche",
+        "name": "Fleur Blanche",
+        "version": 7,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "manga"
+        ],
+        "description": "O Fleur Blanche Scan foi criado para reunir todas as obras yaoi em um só lugar, incluindo Manhwa Yaoi, Mangá Yaoi e Manhua Yaoi.",
+        "author": "kaizokuDono",
+        "icon": "F",
+        "hosts": [
+          "*.squadxfbs.com",
+          "squadxfbs.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pt_fleurblanche.js",
+      "sha256": "116f551dacf3894667308e5b3bdfded23b7291901ede2600938cad2b59e57bd9"
+    },
+    {
+      "manifest": {
         "id": "pt_hentaiteca",
         "name": "Hentai Teca",
         "version": 1,
@@ -1810,6 +2345,96 @@
       },
       "script": "built/pt_hentaiteca.js",
       "sha256": "8cc436bb71b1676b0785345b791c9e651b3bc333603517d755de3cc818dc8128"
+    },
+    {
+      "manifest": {
+        "id": "pt_hotcabaretscan",
+        "name": "Hot Cabaret Scan",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "manga"
+        ],
+        "description": "Liberte a vadia que há dentro de você",
+        "author": "kaizokuDono",
+        "icon": "H",
+        "hosts": [
+          "*.hotcabaretscan.com",
+          "hotcabaretscan.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_hotcabaretscan.js",
+      "sha256": "97c708e13ce5cb6d68ec2df785bbf3fce1aa2cb15a40c74869e66c769bb712d5"
+    },
+    {
+      "manifest": {
+        "id": "pt_kamisamaexplorer",
+        "name": "Kami Sama Explorer",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "manga"
+        ],
+        "description": "Leitor de mangás de Dragon Ball em Português",
+        "author": "kaizokuDono",
+        "icon": "K",
+        "hosts": [
+          "*.com.br",
+          "leitor.kamisama.com.br"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_kamisamaexplorer.js",
+      "sha256": "6338ebe102c95617fb4acfa66ebdec2c0e07ce461b2ad817c4d0e9619fea8653"
+    },
+    {
+      "manifest": {
+        "id": "pt_nebulosascan",
+        "name": "Nebulosa Scan",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "manga"
+        ],
+        "description": "https://nebulosascan.com",
+        "author": "kaizokuDono",
+        "icon": "N",
+        "hosts": [
+          "*.nebulosascan.com",
+          "nebulosascan.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_nebulosascan.js",
+      "sha256": "87f181e72435a531bf3d73fbe28a153e6c87a51c660ce10f5a0d1261227a0d83"
+    },
+    {
+      "manifest": {
+        "id": "pt_tsundokutraducoes",
+        "name": "Tsundoku Traduções",
+        "version": 11,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "manga"
+        ],
+        "description": "Tradução de Light Novels, Web Novels e Mangás com qualidade",
+        "author": "kaizokuDono",
+        "icon": "T",
+        "hosts": [
+          "*.com.br",
+          "*.wp.com",
+          "i0.wp.com",
+          "tsundoku.com.br"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_tsundokutraducoes.js",
+      "sha256": "2f9c12f5355a5ed31281aace400c93114813d9cb1602028459dba922ac2607af"
     },
     {
       "manifest": {
@@ -2071,6 +2696,56 @@
       },
       "script": "built/th_gomanga.js",
       "sha256": "1f5f71b08a5c39123b4fc0781be6baf89db23660d7f12dfcc184dc0046ba66fa"
+    },
+    {
+      "manifest": {
+        "id": "th_mangakimi",
+        "name": "MangaKimi",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "th",
+        "types": [
+          "manga"
+        ],
+        "description": "อ่านการ์ตูน อ่านมังงะ การ์ตูน มังงะแปลไทย มังฮวา มันฮัว",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.inu-manga.com",
+          "*.mangakimi.com",
+          "img2.inu-manga.com",
+          "www.mangakimi.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/th_mangakimi.js",
+      "sha256": "19af961954385a44df2dc3ff77210f339a045bbce7e5ef8bf6e464cc4ec15402"
+    },
+    {
+      "manifest": {
+        "id": "th_mangalc",
+        "name": "Manga-Lc",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "th",
+        "types": [
+          "manga"
+        ],
+        "description": "https://manga-lc.net",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.images-delivery.com",
+          "*.manga-gg.com",
+          "*.manga-lc.net",
+          "images-delivery.com",
+          "manga-gg.com",
+          "manga-lc.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/th_mangalc.js",
+      "sha256": "1923d07b1a361169caef0a8de88adac2b0b99cbadf49cca23b1ffe92a2d377e4"
     },
     {
       "manifest": {
@@ -2427,6 +3102,34 @@
     },
     {
       "manifest": {
+        "id": "tr_ghosthentai",
+        "name": "GhosToon",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "tr",
+        "types": [
+          "manga"
+        ],
+        "description": "https://ghostoon.com",
+        "status": "outdated",
+        "statusNote": "Some chapters fail to load their images.",
+        "author": "kaizokuDono",
+        "icon": "G",
+        "hosts": [
+          "*.ghostoon.com",
+          "*.laviniafansub.mom",
+          "*.melek.mom",
+          "ghostoon.com",
+          "laviniafansub.mom",
+          "s300.melek.mom"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/tr_ghosthentai.js",
+      "sha256": "4d362c57ecea6c8b67677740e27dcc6ae5b7fe5c0356bc23b8ef3cb5835bac14"
+    },
+    {
+      "manifest": {
         "id": "tr_koreliscans",
         "name": "Koreli Scans",
         "version": 20,
@@ -2449,6 +3152,33 @@
     },
     {
       "manifest": {
+        "id": "tr_moondaisyscans",
+        "name": "Moon Daisy Scans",
+        "version": 7,
+        "apiVersion": 1,
+        "language": "tr",
+        "types": [
+          "manga"
+        ],
+        "description": "https://moondaisyscans.xyz",
+        "status": "outdated",
+        "statusNote": "Most chapters open with no pages in them.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.mng1.lol",
+          "*.moondaisyscans.xyz",
+          "c.mng1.lol",
+          "moondaisyscans.xyz"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/tr_moondaisyscans.js",
+      "sha256": "f3465dab44c49111acac43d8bd4e2cf9ec85e80f86681765127165ebe47dda10"
+    },
+    {
+      "manifest": {
         "id": "tr_nonafansub",
         "name": "Nona Fansub",
         "version": 1,
@@ -2468,6 +3198,32 @@
       },
       "script": "built/tr_nonafansub.js",
       "sha256": "b51744da715156062eeb3a8277c862f4bbeb76cddcc380f275751524acb8cb33"
+    },
+    {
+      "manifest": {
+        "id": "tr_ruyamanga",
+        "name": "Rüya Manga",
+        "version": 5,
+        "apiVersion": 1,
+        "language": "tr",
+        "types": [
+          "manga"
+        ],
+        "description": "Rüya Manga'da yüzlerce Türkçe manga ve webtoon serisi ücretsiz oku. Hızlı güncellemeler ve reklamsız okuma keyfi seni bekliyor!",
+        "author": "kaizokuDono",
+        "icon": "R",
+        "hosts": [
+          "*.cdnformanga.xyz",
+          "*.ruyamanga2.com",
+          "*.wp.com",
+          "cdn1.cdnformanga.xyz",
+          "i0.wp.com",
+          "www.ruyamanga2.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/tr_ruyamanga.js",
+      "sha256": "c074241dce5584f758d468a7569cdcdcdcb662b41543b670d59e5b4f92b29283"
     },
     {
       "manifest": {
@@ -2516,6 +3272,28 @@
       },
       "script": "built/tr_tarotscans.js",
       "sha256": "6b9f59cbc451bcc3333d51fb4cfb23f82c54830350d90bbbe1a061876fe84adb"
+    },
+    {
+      "manifest": {
+        "id": "tr_tonizutoon",
+        "name": "TonizuToon",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "tr",
+        "types": [
+          "manga"
+        ],
+        "description": "https://tonizu.top",
+        "author": "kaizokuDono",
+        "icon": "T",
+        "hosts": [
+          "*.tonizu.top",
+          "tonizu.top"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/tr_tonizutoon.js",
+      "sha256": "0194fde503cf006ef040ed841c3c7e546f41bd187e05c15167dacbca497a849f"
     },
     {
       "manifest": {

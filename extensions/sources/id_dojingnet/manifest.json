@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_dojingnet",
+  "name": "Dojing.net",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Situs baca komik hentai bahasa Indonesia, download komik manga hentai sub indo, komik sex 18+, komik hentai xxx, komik doujinshi, komik porno.",
+  "author": "kaizokuDono",
+  "icon": "D",
+  "hosts": [
+    "*.dojing.net",
+    "*.hozt.top",
+    "*.ibb.co",
+    "*.komik.me",
+    "dojing.net",
+    "hozt.top",
+    "i.ibb.co",
+    "manga.komik.me"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

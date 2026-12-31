@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_hotcabaretscan",
+  "name": "Hot Cabaret Scan",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Liberte a vadia que há dentro de você",
+  "author": "kaizokuDono",
+  "icon": "H",
+  "hosts": [
+    "*.hotcabaretscan.com",
+    "hotcabaretscan.com"
+  ],
+  "minRequestIntervalMs": 500
+}

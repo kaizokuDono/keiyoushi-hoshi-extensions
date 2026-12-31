@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_ruyamanga",
+  "name": "Rüya Manga",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Rüya Manga'da yüzlerce Türkçe manga ve webtoon serisi ücretsiz oku. Hızlı güncellemeler ve reklamsız okuma keyfi seni bekliyor!",
+  "author": "kaizokuDono",
+  "icon": "R",
+  "hosts": [
+    "*.cdnformanga.xyz",
+    "*.ruyamanga2.com",
+    "*.wp.com",
+    "cdn1.cdnformanga.xyz",
+    "i0.wp.com",
+    "www.ruyamanga2.com"
+  ],
+  "minRequestIntervalMs": 500
+}

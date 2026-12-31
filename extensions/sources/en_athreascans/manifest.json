@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_athreascans",
+  "name": "Athrea Scans",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "https://athreascans.com",
+  "author": "kaizokuDono",
+  "icon": "A",
+  "hosts": [
+    "*.athreascans.com",
+    "athreascans.com"
+  ],
+  "minRequestIntervalMs": 500
+}

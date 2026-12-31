@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_gakamangas",
+  "name": "GakaMangas",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "The home of fan mangas",
+  "author": "kaizokuDono",
+  "icon": "G",
+  "hosts": [
+    "*.gakamangas.com",
+    "gakamangas.com"
+  ],
+  "minRequestIntervalMs": 500
+}

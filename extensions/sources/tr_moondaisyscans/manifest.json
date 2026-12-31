@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_moondaisyscans",
+  "name": "Moon Daisy Scans",
+  "version": 7,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "https://moondaisyscans.xyz",
+  "status": "outdated",
+  "statusNote": "Most chapters open with no pages in them.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.mng1.lol",
+    "*.moondaisyscans.xyz",
+    "c.mng1.lol",
+    "moondaisyscans.xyz"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

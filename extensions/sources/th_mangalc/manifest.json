@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_mangalc",
+  "name": "Manga-Lc",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "https://manga-lc.net",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.images-delivery.com",
+    "*.manga-gg.com",
+    "*.manga-lc.net",
+    "images-delivery.com",
+    "manga-gg.com",
+    "manga-lc.net"
+  ],
+  "minRequestIntervalMs": 500
+}

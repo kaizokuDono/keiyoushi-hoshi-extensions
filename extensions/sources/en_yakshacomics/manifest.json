@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_yakshacomics",
+  "name": "YakshaComics",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "YakshaComics – Dive into fan-translated Manhua & Manhwa. Explore action, romance, fantasy & more. Updated chapters posted regularly!",
+  "author": "kaizokuDono",
+  "icon": "Y",
+  "hosts": [
+    "*.yakshacomics.com",
+    "yakshacomics.com"
+  ],
+  "minRequestIntervalMs": 500
+}

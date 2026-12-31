@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_cafecomyaoi",
+  "name": "Café com Yaoi",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "https://cafecomyaoi.com.br",
+  "author": "kaizokuDono",
+  "icon": "C",
+  "hosts": [
+    "*.com.br",
+    "cafecomyaoi.com.br"
+  ],
+  "minRequestIntervalMs": 500
+}
