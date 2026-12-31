@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_snscoeur",
+  "name": "SNSCOEUR",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Tükçe Yaoi ve Yuri Oku",
+  "author": "kaizokuDono",
+  "icon": "S",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "snscoeurturkey.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

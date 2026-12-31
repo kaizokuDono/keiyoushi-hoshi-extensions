@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_iniotaku",
+  "name": "IniOtaku",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Baca Komik & Novel Online ternyaman dan tercepat",
+  "author": "kaizokuDono",
+  "icon": "I",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "*.iniotaku2.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "www.iniotaku2.com"
+  ],
+  "minRequestIntervalMs": 500
+}

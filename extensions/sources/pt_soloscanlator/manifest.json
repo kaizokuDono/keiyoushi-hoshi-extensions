@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_soloscanlator",
+  "name": "Solo Scanlator",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Solo Comics, Uma Scanlator de Traduções de Manhwas, Manhuas e Mangas para PTBR.",
+  "author": "kaizokuDono",
+  "icon": "S",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "solooscan.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

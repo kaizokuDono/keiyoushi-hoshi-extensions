@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_hanmokkuscan",
+  "name": "Hanmokku Scan",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "https://hanmokkuscan.blogspot.com",
+  "author": "kaizokuDono",
+  "icon": "H",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "hanmokkuscan.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

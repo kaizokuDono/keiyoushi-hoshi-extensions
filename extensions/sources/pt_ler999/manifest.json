@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_ler999",
+  "name": "Ler 999",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Ler Comics Em Portuguese",
+  "author": "kaizokuDono",
+  "icon": "L",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "ler999.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

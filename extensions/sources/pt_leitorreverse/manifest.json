@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_leitorreverse",
+  "name": "Leitor Reverse",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "https://leitorreverse.blogspot.com",
+  "author": "kaizokuDono",
+  "icon": "L",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "*.iconify.design",
+    "api.iconify.design",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "leitorreverse.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

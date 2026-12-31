@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_xsanomanga",
+  "name": "XSano Manga",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "موقع نشر و ترجمة اعمال المانجا المميزة و الاكثر شهرة.",
+  "author": "kaizokuDono",
+  "icon": "X",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "*.xsano-manga.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "www.xsano-manga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

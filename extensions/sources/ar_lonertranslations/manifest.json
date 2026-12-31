@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_lonertranslations",
+  "name": "Loner Translations",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "قراءة مانجا مترجمة باللغة العربية",
+  "author": "kaizokuDono",
+  "icon": "L",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "loner-tl.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

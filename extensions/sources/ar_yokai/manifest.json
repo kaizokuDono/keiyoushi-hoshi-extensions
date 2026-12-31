@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_yokai",
+  "name": "Yokai",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "https://yokai-team.blogspot.com",
+  "author": "kaizokuDono",
+  "icon": "Y",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "yokai-team.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

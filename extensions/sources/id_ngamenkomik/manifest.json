@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_ngamenkomik",
+  "name": "NgamenKomik",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Baca Komik Bahasa Indonesia",
+  "author": "kaizokuDono",
+  "icon": "N",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "ngamenkomik05.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_pinkrosa",
+  "name": "Pink Rosa",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "https://scanpinkrosa.blogspot.com",
+  "author": "kaizokuDono",
+  "icon": "P",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "*.iconify.design",
+    "api.iconify.design",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "scanpinkrosa.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

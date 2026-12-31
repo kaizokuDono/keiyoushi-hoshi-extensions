@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_apenasumafa",
+  "name": "Apenas Uma Fã",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "https://apenasuma-fa.blogspot.com",
+  "author": "kaizokuDono",
+  "icon": "A",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.catbox.moe",
+    "*.googleusercontent.com",
+    "*.iconify.design",
+    "apenasuma-fa.blogspot.com",
+    "api.iconify.design",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "files.catbox.moe"
+  ],
+  "minRequestIntervalMs": 500
+}

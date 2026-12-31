@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_yurimoonsub",
+  "name": "Yuri Moon Sub",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "https://yurimoonsub.blogspot.com",
+  "status": "outdated",
+  "statusNote": "Some chapters open with no pages in them.",
+  "author": "kaizokuDono",
+  "icon": "Y",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "yurimoonsub.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

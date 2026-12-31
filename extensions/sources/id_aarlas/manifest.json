@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_aarlas",
+  "name": "Aarlas",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Baca Komik Bahasa Indonesia",
+  "author": "kaizokuDono",
+  "icon": "A",
+  "hosts": [
+    "*.arlas.online",
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "www.arlas.online"
+  ],
+  "minRequestIntervalMs": 500
+}

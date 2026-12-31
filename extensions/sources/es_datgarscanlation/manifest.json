@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_datgarscanlation",
+  "name": "Dat-Gar Scan",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "https://datgarscanlation.blogspot.com",
+  "author": "kaizokuDono",
+  "icon": "D",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "datgarscanlation.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

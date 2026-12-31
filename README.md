@@ -27,7 +27,14 @@ JavaScript source.
 | `all_miauscan` | leer.lectovela.com |  |
 | `all_seraphicdeviltry` | seraphic-deviltry.com |  |
 | `ar_arabtaku` | arabtaku.com |  |
+| `ar_comicverse` | arcomixverse.blogspot.com |  |
 | `ar_hizomanga` | hizomanga.net |  |
+| `ar_lonertranslations` | blogger.googleusercontent.com |  |
+| `ar_mangaailand` | blogger.googleusercontent.com |  |
+| `ar_manhatok` | blogger.googleusercontent.com | Outdated |
+| `ar_xsanomanga` | blogger.googleusercontent.com |  |
+| `ar_yokai` | blogger.googleusercontent.com |  |
+| `ar_yurimoonsub` | blogger.googleusercontent.com | Outdated |
 | `en_akazascans` | akazascans.org |  |
 | `en_allporncomicio` | allporncomic.io |  |
 | `en_apcomics` | apcomics.org |  |
@@ -80,9 +87,13 @@ JavaScript source.
 | `es_bymichiscan` | bymichiby.com |  |
 | `es_capibaracomic` | capibaracomic.com |  |
 | `es_cerberusseries` | i0.wp.com |  |
+| `es_darkroomfansub` | blogger.googleusercontent.com |  |
+| `es_datgarscanlation` | blogger.googleusercontent.com |  |
 | `es_hadesnofansub` | lectorhades.latamtoon.com |  |
 | `es_houseofotakus` | houseofotakusv2.xyz |  |
 | `es_inmortalscan` | scan-inmortal.com |  |
+| `es_jentranslation` | api.iconify.design |  |
+| `es_kokkokuteiscankt` | blogger.googleusercontent.com |  |
 | `es_marmota` | marmota.me |  |
 | `es_monopolyscan` | monopolymanhua.com |  |
 | `es_nekoscans` | i0.wp.com |  |
@@ -96,29 +107,42 @@ JavaScript source.
 | `fr_mangascantrad` | manga-scantrad.com |  |
 | `fr_sushiscan` | sushiscan.net |  |
 | `he_mangashelf` | mangashelf.co.il |  |
+| `id_aarlas` | blogger.googleusercontent.com |  |
 | `id_dojingnet` | dojing.net |  |
+| `id_iniotaku` | blogger.googleusercontent.com |  |
 | `id_kanzenin` | cdn.uqni.net |  |
 | `id_komikindo` | cdnfgo.xyz | Outdated |
 | `id_komikmu` | blogger.googleusercontent.com |  |
 | `id_komiktap` | cdn-2.uqni.net |  |
+| `id_lepoytl` | blogger.googleusercontent.com |  |
+| `id_lightsaberscanlation` | blogger.googleusercontent.com |  |
 | `id_mihentai` | i0.wp.com |  |
+| `id_ngamenkomik` | blogger.googleusercontent.com |  |
 | `id_ngomik` | 02.ngomik.cc |  |
 | `id_noromax` | blogger.googleusercontent.com |  |
 | `id_rosyscans` | i0.wp.com |  |
 | `id_sasangeyou` | cdn.sasangeyouku.com |  |
+| `id_shiyurasub` | blogger.googleusercontent.com |  |
 | `it_animeshinigami` | www.animeshinigami.com |  |
 | `it_beyondtheataraxia` | www.beyondtheataraxia.com |  |
 | `it_shinobiscans` | shinobiscans.com |  |
 | `ka_manraku` | manraku.ge |  |
 | `ko_manga24` | ko.manga24.net |  |
+| `pt_apenasumafa` | apenasuma-fa.blogspot.com |  |
 | `pt_borutoexplorer` | leitor.borutoexplorer.com.br |  |
 | `pt_cafecomyaoi` | cafecomyaoi.com.br |  |
+| `pt_duoscans` | blogger.googleusercontent.com |  |
 | `pt_euphoriascan` | euphoriascan.com |  |
 | `pt_fleurblanche` | squadxfbs.com |  |
+| `pt_hanmokkuscan` | blogger.googleusercontent.com |  |
 | `pt_hentaiteca` | hentaiteca.online |  |
 | `pt_hotcabaretscan` | hotcabaretscan.com |  |
 | `pt_kamisamaexplorer` | leitor.kamisama.com.br |  |
+| `pt_leitorreverse` | api.iconify.design |  |
+| `pt_ler999` | blogger.googleusercontent.com |  |
 | `pt_nebulosascan` | nebulosascan.com |  |
+| `pt_pinkrosa` | api.iconify.design |  |
+| `pt_soloscanlator` | blogger.googleusercontent.com |  |
 | `pt_tsundokutraducoes` | i0.wp.com |  |
 | `ro_romanga` | reader.romanga.ro |  |
 | `th_cat300` | cat-300.com |  |
@@ -154,6 +178,7 @@ JavaScript source.
 | `tr_nonafansub` | nonafansub.com |  |
 | `tr_ruyamanga` | cdn1.cdnformanga.xyz |  |
 | `tr_sereinscan` | blogger.googleusercontent.com |  |
+| `tr_snscoeur` | blogger.googleusercontent.com |  |
 | `tr_tarotscans` | cdn1.cdnformanga.xyz |  |
 | `tr_tonizutoon` | tonizu.top |  |
 | `tr_tortugaceviri` | c.mng1.lol |  |
@@ -189,9 +214,11 @@ compares where they came from against what it declared. Several of these sites
 keep their pages on a separate CDN, and a few hand out a different subdomain
 every time, which is why some manifests list a wildcard.
 
-Most of these come from two shared templates, one per Keiyoushi theme:
-`madara` and `mangathemesia`. The hand-written ones are `all_mangadex`,
-`en_flamecomics`, `en_mangahere`, `en_mangahubio` and `en_mangapill`.
+Most of these come from three shared templates, one per Keiyoushi theme:
+`madara` and `mangathemesia`, which are WordPress, and `zeistmanga`, which is
+Blogger — a title there is a post labelled Manga or Manhwa, and each chapter is
+a post of its own. The hand-written ones are `all_mangadex`, `en_flamecomics`,
+`en_mangahere`, `en_mangahubio` and `en_mangapill`.
 
 ## Labels
 

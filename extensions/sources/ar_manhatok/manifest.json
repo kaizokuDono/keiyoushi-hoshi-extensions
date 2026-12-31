@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_manhatok",
+  "name": "Manhatok",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "Baca Komik Bahasa Indonesia",
+  "status": "outdated",
+  "statusNote": "Some chapters open with no pages in them.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "manhatok.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

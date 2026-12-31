@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_mangaailand",
+  "name": "Manga Ai Land",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "فريق جزيرة المانجا لترجمة أعمال المانجا التي لم تلقَ حقها عند العرب. وشعار الفريق هو المثالية أهم من السرعة",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "manga-ai-land.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

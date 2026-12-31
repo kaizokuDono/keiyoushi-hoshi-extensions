@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_darkroomfansub",
+  "name": "Dark Room Fansub",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "https://lector-darkroomfansub.blogspot.com",
+  "author": "kaizokuDono",
+  "icon": "D",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "lector-darkroomfansub.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

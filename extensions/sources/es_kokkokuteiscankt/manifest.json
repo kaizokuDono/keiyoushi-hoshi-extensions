@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_kokkokuteiscankt",
+  "name": "Kokkokutei Scan KT",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "https://kokkokuteisukyankt.blogspot.com",
+  "author": "kaizokuDono",
+  "icon": "K",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com",
+    "kokkokuteisukyankt.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}

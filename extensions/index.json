@@ -230,6 +230,32 @@
     },
     {
       "manifest": {
+        "id": "ar_comicverse",
+        "name": "Comic Verse",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "manga"
+        ],
+        "description": "مارفل مترجم فيرس كوميكس",
+        "author": "kaizokuDono",
+        "icon": "C",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "arcomixverse.blogspot.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_comicverse.js",
+      "sha256": "e6fa6fc41e683aa2128e0c223f33c6e5ed18f32f17c1b2162d4b9bfafff0930b"
+    },
+    {
+      "manifest": {
         "id": "ar_hizomanga",
         "name": "HizoManga",
         "version": 1,
@@ -249,6 +275,168 @@
       },
       "script": "built/ar_hizomanga.js",
       "sha256": "7e8d0f2196d2421959adb7aea1765e37c0d0fad962a85b45164bc80d5704efcd"
+    },
+    {
+      "manifest": {
+        "id": "ar_lonertranslations",
+        "name": "Loner Translations",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "manga"
+        ],
+        "description": "قراءة مانجا مترجمة باللغة العربية",
+        "author": "kaizokuDono",
+        "icon": "L",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "loner-tl.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_lonertranslations.js",
+      "sha256": "98cf48ac333cd06c19faaf48d0a2b8b8b75e70e2ca63384d0c82ea844ba702d0"
+    },
+    {
+      "manifest": {
+        "id": "ar_mangaailand",
+        "name": "Manga Ai Land",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "manga"
+        ],
+        "description": "فريق جزيرة المانجا لترجمة أعمال المانجا التي لم تلقَ حقها عند العرب. وشعار الفريق هو المثالية أهم من السرعة",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "manga-ai-land.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_mangaailand.js",
+      "sha256": "c1cc04766f53cf05e7afd4cfc2168feafb947352e7e4d6406022def370b429ab"
+    },
+    {
+      "manifest": {
+        "id": "ar_manhatok",
+        "name": "Manhatok",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "manga"
+        ],
+        "description": "Baca Komik Bahasa Indonesia",
+        "status": "outdated",
+        "statusNote": "Some chapters open with no pages in them.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "manhatok.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_manhatok.js",
+      "sha256": "c96d3458447b4012b16997077d5a2d4e315d003dd582ef00de50a33fb0f7af07"
+    },
+    {
+      "manifest": {
+        "id": "ar_xsanomanga",
+        "name": "XSano Manga",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "manga"
+        ],
+        "description": "موقع نشر و ترجمة اعمال المانجا المميزة و الاكثر شهرة.",
+        "author": "kaizokuDono",
+        "icon": "X",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "*.xsano-manga.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "www.xsano-manga.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_xsanomanga.js",
+      "sha256": "28981b3685646a7ceffeaef9ed96801b373b1db227bd6a06a2e30e6ad5395d22"
+    },
+    {
+      "manifest": {
+        "id": "ar_yokai",
+        "name": "Yokai",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "manga"
+        ],
+        "description": "https://yokai-team.blogspot.com",
+        "author": "kaizokuDono",
+        "icon": "Y",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "yokai-team.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_yokai.js",
+      "sha256": "2973093565ff2a48118679e7968d38469152759a9a8b3ed5b9fd9d2545c3e4a3"
+    },
+    {
+      "manifest": {
+        "id": "ar_yurimoonsub",
+        "name": "Yuri Moon Sub",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "manga"
+        ],
+        "description": "https://yurimoonsub.blogspot.com",
+        "status": "outdated",
+        "statusNote": "Some chapters open with no pages in them.",
+        "author": "kaizokuDono",
+        "icon": "Y",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "yurimoonsub.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/ar_yurimoonsub.js",
+      "sha256": "3825da81f98770947c3342c887f520870e09222e9c7244904b539e933d1227e7"
     },
     {
       "manifest": {
@@ -1478,6 +1666,59 @@
     },
     {
       "manifest": {
+        "id": "es_darkroomfansub",
+        "name": "Dark Room Fansub",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "https://lector-darkroomfansub.blogspot.com",
+        "author": "kaizokuDono",
+        "icon": "D",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "lector-darkroomfansub.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_darkroomfansub.js",
+      "sha256": "24969a5b25a4e16102a6b69e1684b910c77d6694035492e9cad005e9ba539b42"
+    },
+    {
+      "manifest": {
+        "id": "es_datgarscanlation",
+        "name": "Dat-Gar Scan",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "https://datgarscanlation.blogspot.com",
+        "author": "kaizokuDono",
+        "icon": "D",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "datgarscanlation.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_datgarscanlation.js",
+      "sha256": "b60b7ee62bf0993bc7aa38fa1e294b1cec0f2bd780aedab9ed0b96832a414064"
+    },
+    {
+      "manifest": {
         "id": "es_hadesnofansub",
         "name": "Hades no Fansub",
         "version": 5,
@@ -1543,6 +1784,61 @@
       },
       "script": "built/es_inmortalscan.js",
       "sha256": "7dfe2b8abda8d403e3672d6e66ff28decb854f8be67bd413ec4dcf63cc76c035"
+    },
+    {
+      "manifest": {
+        "id": "es_jentranslation",
+        "name": "JenTranslation",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "https://jentranslation11.blogspot.com",
+        "author": "kaizokuDono",
+        "icon": "J",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "*.iconify.design",
+          "api.iconify.design",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "jentranslation11.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_jentranslation.js",
+      "sha256": "0454c1ec31730db1905746415f9a114a74c51ed0d8d0ebdac42d154461e94a2e"
+    },
+    {
+      "manifest": {
+        "id": "es_kokkokuteiscankt",
+        "name": "Kokkokutei Scan KT",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "https://kokkokuteisukyankt.blogspot.com",
+        "author": "kaizokuDono",
+        "icon": "K",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "kokkokuteisukyankt.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_kokkokuteiscankt.js",
+      "sha256": "0a61c6af9289be7af15501d10cd342e38db6786241721d85dca4c32f5932d9e4"
     },
     {
       "manifest": {
@@ -1839,6 +2135,33 @@
     },
     {
       "manifest": {
+        "id": "id_aarlas",
+        "name": "Aarlas",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "manga"
+        ],
+        "description": "Baca Komik Bahasa Indonesia",
+        "author": "kaizokuDono",
+        "icon": "A",
+        "hosts": [
+          "*.arlas.online",
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "www.arlas.online"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/id_aarlas.js",
+      "sha256": "9bab0af28b5a2e3f0ecf7271ed961aa1ebc56d14b195448b26fc304064182c1f"
+    },
+    {
+      "manifest": {
         "id": "id_dojingnet",
         "name": "Dojing.net",
         "version": 1,
@@ -1865,6 +2188,33 @@
       },
       "script": "built/id_dojingnet.js",
       "sha256": "8de868957802b52c7b48b4a40937b6235f3d22c7755dc4f513663d21f029f8a8"
+    },
+    {
+      "manifest": {
+        "id": "id_iniotaku",
+        "name": "IniOtaku",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "manga"
+        ],
+        "description": "Baca Komik & Novel Online ternyaman dan tercepat",
+        "author": "kaizokuDono",
+        "icon": "I",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "*.iniotaku2.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "www.iniotaku2.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/id_iniotaku.js",
+      "sha256": "2c061954d6284b78f73284a077efdda4218c87c27682a8f8b23577e9e60ff67d"
     },
     {
       "manifest": {
@@ -1994,6 +2344,60 @@
     },
     {
       "manifest": {
+        "id": "id_lepoytl",
+        "name": "LepoyTL",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "manga"
+        ],
+        "description": "https://www.lepoytl.my.id",
+        "author": "kaizokuDono",
+        "icon": "L",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "*.my.id",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "www.lepoytl.my.id"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/id_lepoytl.js",
+      "sha256": "3034f70d498fd2052cbc2f23fad37ea4ac0d101605858e711933ee00fd07e36b"
+    },
+    {
+      "manifest": {
+        "id": "id_lightsaberscanlation",
+        "name": "Lightsaber Scanlation",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "manga"
+        ],
+        "description": "Baca Komik Bahasa Indonesia",
+        "author": "kaizokuDono",
+        "icon": "L",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "lsscanlation.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/id_lightsaberscanlation.js",
+      "sha256": "7cc29c711890dd002c35fcdc4c09e51096250849cfc285c379c324832321730a"
+    },
+    {
+      "manifest": {
         "id": "id_mihentai",
         "name": "Mihentai",
         "version": 3,
@@ -2016,6 +2420,32 @@
       },
       "script": "built/id_mihentai.js",
       "sha256": "5b8f1739af3bb2a1603d86a972454959dfbb313b033d26546076c6909a3869a9"
+    },
+    {
+      "manifest": {
+        "id": "id_ngamenkomik",
+        "name": "NgamenKomik",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "manga"
+        ],
+        "description": "Baca Komik Bahasa Indonesia",
+        "author": "kaizokuDono",
+        "icon": "N",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "ngamenkomik05.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/id_ngamenkomik.js",
+      "sha256": "7175e45768f655f0f47995415326c218b73ecf05d56585a6d93c9b2d108c3243"
     },
     {
       "manifest": {
@@ -2121,6 +2551,32 @@
       },
       "script": "built/id_sasangeyou.js",
       "sha256": "c394c9678883a958afb2e8ea1e4fd59b5616062f70fe85f98079cc2adf4914b8"
+    },
+    {
+      "manifest": {
+        "id": "id_shiyurasub",
+        "name": "ShiyuraSub",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "manga"
+        ],
+        "description": "Baca Komik Bahasa Indonesia",
+        "author": "kaizokuDono",
+        "icon": "S",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "shiyurasub.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/id_shiyurasub.js",
+      "sha256": "0e9b1b30321222ddfc3ddeff3553eaf54501235dfb0e644c2c557b58fcd5b809"
     },
     {
       "manifest": {
@@ -2235,6 +2691,36 @@
     },
     {
       "manifest": {
+        "id": "pt_apenasumafa",
+        "name": "Apenas Uma Fã",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "manga"
+        ],
+        "description": "https://apenasuma-fa.blogspot.com",
+        "author": "kaizokuDono",
+        "icon": "A",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.catbox.moe",
+          "*.googleusercontent.com",
+          "*.iconify.design",
+          "apenasuma-fa.blogspot.com",
+          "api.iconify.design",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "files.catbox.moe"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_apenasumafa.js",
+      "sha256": "0aaf7ada325b27232d4259406e396a4caa1be8ea82132ce2b90808db5f06a705"
+    },
+    {
+      "manifest": {
         "id": "pt_borutoexplorer",
         "name": "Boruto Explorer",
         "version": 2,
@@ -2276,6 +2762,32 @@
       },
       "script": "built/pt_cafecomyaoi.js",
       "sha256": "708124811732f35bc44328e9239927bba99d29186a259e36746f6cc2678b1405"
+    },
+    {
+      "manifest": {
+        "id": "pt_duoscans",
+        "name": "Duo Scans",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "manga"
+        ],
+        "description": "Official Site - DuoScans",
+        "author": "kaizokuDono",
+        "icon": "D",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "duoscanlators.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_duoscans.js",
+      "sha256": "67b28c4b73930ba42f7e4dc8e9ffd8119a650d831c30892b9a6a9af082cd2d6e"
     },
     {
       "manifest": {
@@ -2322,6 +2834,32 @@
       },
       "script": "built/pt_fleurblanche.js",
       "sha256": "116f551dacf3894667308e5b3bdfded23b7291901ede2600938cad2b59e57bd9"
+    },
+    {
+      "manifest": {
+        "id": "pt_hanmokkuscan",
+        "name": "Hanmokku Scan",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "manga"
+        ],
+        "description": "https://hanmokkuscan.blogspot.com",
+        "author": "kaizokuDono",
+        "icon": "H",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "hanmokkuscan.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_hanmokkuscan.js",
+      "sha256": "d31a4af978b7c7b4c929714f128f859af9a1b309e7adb890098a92f2af1118bd"
     },
     {
       "manifest": {
@@ -2392,6 +2930,60 @@
     },
     {
       "manifest": {
+        "id": "pt_leitorreverse",
+        "name": "Leitor Reverse",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "manga"
+        ],
+        "description": "https://leitorreverse.blogspot.com",
+        "author": "kaizokuDono",
+        "icon": "L",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "*.iconify.design",
+          "api.iconify.design",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "leitorreverse.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_leitorreverse.js",
+      "sha256": "0632ffcb462b5ee02da55f16718709c32eeefcd046bc73e52c40d9b4b75566b9"
+    },
+    {
+      "manifest": {
+        "id": "pt_ler999",
+        "name": "Ler 999",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "manga"
+        ],
+        "description": "Ler Comics Em Portuguese",
+        "author": "kaizokuDono",
+        "icon": "L",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "ler999.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_ler999.js",
+      "sha256": "f897d3f2b73222296cf30a8a6bb513bb0ee6dac2788e1109fed9fcfc8bbb3415"
+    },
+    {
+      "manifest": {
         "id": "pt_nebulosascan",
         "name": "Nebulosa Scan",
         "version": 1,
@@ -2411,6 +3003,60 @@
       },
       "script": "built/pt_nebulosascan.js",
       "sha256": "87f181e72435a531bf3d73fbe28a153e6c87a51c660ce10f5a0d1261227a0d83"
+    },
+    {
+      "manifest": {
+        "id": "pt_pinkrosa",
+        "name": "Pink Rosa",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "manga"
+        ],
+        "description": "https://scanpinkrosa.blogspot.com",
+        "author": "kaizokuDono",
+        "icon": "P",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "*.iconify.design",
+          "api.iconify.design",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "scanpinkrosa.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_pinkrosa.js",
+      "sha256": "501c207b8d7ed08769ba7726052b58f357ef579be55fddf35bcb2f4e0f1dffc6"
+    },
+    {
+      "manifest": {
+        "id": "pt_soloscanlator",
+        "name": "Solo Scanlator",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "manga"
+        ],
+        "description": "Solo Comics, Uma Scanlator de Traduções de Manhwas, Manhuas e Mangas para PTBR.",
+        "author": "kaizokuDono",
+        "icon": "S",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "solooscan.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_soloscanlator.js",
+      "sha256": "930b4f7e13f6050a13e572f89aab5553957195a969e5e14544b6675afee89975"
     },
     {
       "manifest": {
@@ -3248,6 +3894,32 @@
       },
       "script": "built/tr_sereinscan.js",
       "sha256": "b2a31ad91b68b0606e8945f0b9878b6cd0a1a1eee80253213a2272f6fd60d83f"
+    },
+    {
+      "manifest": {
+        "id": "tr_snscoeur",
+        "name": "SNSCOEUR",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "tr",
+        "types": [
+          "manga"
+        ],
+        "description": "Tükçe Yaoi ve Yuri Oku",
+        "author": "kaizokuDono",
+        "icon": "S",
+        "hosts": [
+          "*.blogspot.com",
+          "*.bp.blogspot.com",
+          "*.googleusercontent.com",
+          "blogger.googleusercontent.com",
+          "blogspot.com",
+          "snscoeurturkey.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/tr_snscoeur.js",
+      "sha256": "b405223aea26cb971b48a19dd8b78268128ee5204ca583cd39ea4b48d8b970a2"
     },
     {
       "manifest": {

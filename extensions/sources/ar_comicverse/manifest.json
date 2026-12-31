@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_comicverse",
+  "name": "Comic Verse",
+  "version": 4,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "مارفل مترجم فيرس كوميكس",
+  "author": "kaizokuDono",
+  "icon": "C",
+  "hosts": [
+    "*.blogspot.com",
+    "*.bp.blogspot.com",
+    "*.googleusercontent.com",
+    "arcomixverse.blogspot.com",
+    "blogger.googleusercontent.com",
+    "blogspot.com"
+  ],
+  "minRequestIntervalMs": 500
+}
