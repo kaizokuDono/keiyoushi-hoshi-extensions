@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_manhwatop",
+  "name": "Manhwatop",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Reading free manhwa, manhua and manga online is updated daily. Read manga comics online free on ManhwaTop and request faster update for you.",
+  "status": "outdated",
+  "statusNote": "Some chapters, mostly the newest, fail to load their images.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.manhwatop.com",
+    "manhwatop.com"
+  ],
+  "minRequestIntervalMs": 500
+}

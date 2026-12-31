@@ -3,6 +3,29 @@
   "extensions": [
     {
       "manifest": {
+        "id": "all_mangacrazy",
+        "name": "MangaCrazy",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "manga"
+        ],
+        "description": "Read Free and Latest Adult Manhwa, Manhua online, we provide Adult Manhwa English Sub, Spanish Sub, Japanese Sub, Korean translation.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.mangacrazy.net",
+          "mangacrazy.net"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_mangacrazy.js",
+      "sha256": "46b89cee6d2201bb77a7b0122d890874e311617f475bbddd032a9f29ce56f8da"
+    },
+    {
+      "manifest": {
         "id": "all_mangadex",
         "name": "MangaDex",
         "version": 106009,
@@ -87,7 +110,7 @@
         "minRequestIntervalMs": 500
       },
       "script": "built/all_mangadex.js",
-      "sha256": "1a48cd237207da8807547f63595acaf9e85c058142591d6dd715b0e6eefa62ee"
+      "sha256": "b0afb533976e255c4adcdd850e8850781e0e6d60b5e9dedcf87be486044f1720"
     },
     {
       "manifest": {
@@ -109,7 +132,7 @@
         "minRequestIntervalMs": 500
       },
       "script": "built/en_flamecomics.js",
-      "sha256": "4e38ee03eda6805c9900210d7c2c7f5ad878710c4f0e04ee5fc34a110cad8348"
+      "sha256": "f9e5f45c2ab62c121b84f83aa019aa81e7ef352fa77e434dbe14ac262a1050b2"
     },
     {
       "manifest": {
@@ -182,7 +205,7 @@
         "minRequestIntervalMs": 500
       },
       "script": "built/en_mangapill.js",
-      "sha256": "ea10fec6be9051afab631e5c8c17e3c3ebeefad559bec74876311b0b04088231"
+      "sha256": "334a41d9c05890137d0b02a71aecf32a6ec5588848c80c00ec1bfd5e1ea1d7ca"
     },
     {
       "manifest": {
@@ -204,6 +227,188 @@
       },
       "script": "built/en_mangareadorg.js",
       "sha256": "1b237eef8bda45126346d3bfe53c0be9676b4a1ffba8d479ede2e5ff2b09e957"
+    },
+    {
+      "manifest": {
+        "id": "en_mangasushi",
+        "name": "Mangasushi",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "May or may not contain fish",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.mangasushi.org",
+          "mangasushi.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_mangasushi.js",
+      "sha256": "b50befc54961470b85e506d3c0d507e214118c62aae3aa4e1138a3a0789834ef"
+    },
+    {
+      "manifest": {
+        "id": "en_manhwareads",
+        "name": "Manhwa Reads",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Read the latest manhwa and manga chapters online for free. Updated daily with top romance, action, and fantasy series.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.manhwareads.com",
+          "manhwareads.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_manhwareads.js",
+      "sha256": "8e3f5dc6bb8b81c79ba3a3830a539769c2f0f73043a6e2569c30bd1fb912d696"
+    },
+    {
+      "manifest": {
+        "id": "en_manhwatop",
+        "name": "Manhwatop",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Reading free manhwa, manhua and manga online is updated daily. Read manga comics online free on ManhwaTop and request faster update for you.",
+        "status": "outdated",
+        "statusNote": "Some chapters, mostly the newest, fail to load their images.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.manhwatop.com",
+          "manhwatop.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_manhwatop.js",
+      "sha256": "41ca3920069ba58d29d188bb671d72f893c0bddbde2e985026a63621f58366e9"
+    },
+    {
+      "manifest": {
+        "id": "en_tritiniascans",
+        "name": "TritiniaScans",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Quality and Quantity",
+        "author": "kaizokuDono",
+        "icon": "T",
+        "hosts": [
+          "*.tritinia.org",
+          "tritinia.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_tritiniascans.js",
+      "sha256": "458a2cf614b7d00431a3ea4612d6a641a9e0bf7436ddc36f318e3725bcdaa923"
+    },
+    {
+      "manifest": {
+        "id": "en_wearehunger",
+        "name": "KokoMangas",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "https://kokomangas.com",
+        "author": "kaizokuDono",
+        "icon": "K",
+        "hosts": [
+          "*.kokomangas.com",
+          "kokomangas.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_wearehunger.js",
+      "sha256": "e0101cf33d06e3894b29c08780af5a4fe02fa434c2d291605c8af8768358429d"
+    },
+    {
+      "manifest": {
+        "id": "es_apollcomics",
+        "name": "ApollComics",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "Sitio para ver manhwa",
+        "status": "outdated",
+        "statusNote": "A few of the oldest chapters fail to load their images.",
+        "author": "kaizokuDono",
+        "icon": "A",
+        "hosts": [
+          "*.apollcomics.es",
+          "apollcomics.es"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_apollcomics.js",
+      "sha256": "60716684fcdd8ebd036e9b32cacd1d904f162e958535be574009d29e18fd7343"
+    },
+    {
+      "manifest": {
+        "id": "pt_euphoriascan",
+        "name": "Euphoria Scan",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "manga"
+        ],
+        "description": "https://euphoriascan.com",
+        "author": "kaizokuDono",
+        "icon": "E",
+        "hosts": [
+          "*.euphoriascan.com",
+          "euphoriascan.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pt_euphoriascan.js",
+      "sha256": "3da9c66603f89c02cc9245999d03074cc84645152e90333c6f45997cf728aade"
+    },
+    {
+      "manifest": {
+        "id": "tr_diamondfansub",
+        "name": "DiamondFansub",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "tr",
+        "types": [
+          "manga"
+        ],
+        "description": "Webtoon/Manhwa Okuma Sitesi",
+        "author": "kaizokuDono",
+        "icon": "D",
+        "hosts": [
+          "*.diamondfansub.com",
+          "diamondfansub.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/tr_diamondfansub.js",
+      "sha256": "82754bfccd745ba20519f67c598c76e594bf3329d6fe3a152ed3b4f047ab47cd"
     }
   ]
 }

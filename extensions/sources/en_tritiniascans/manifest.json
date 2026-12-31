@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_tritiniascans",
+  "name": "TritiniaScans",
+  "version": 4,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Quality and Quantity",
+  "author": "kaizokuDono",
+  "icon": "T",
+  "hosts": [
+    "*.tritinia.org",
+    "tritinia.org"
+  ],
+  "minRequestIntervalMs": 500
+}

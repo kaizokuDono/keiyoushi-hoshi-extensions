@@ -173,14 +173,43 @@ registerSource({
     };
   },
 
-  search: async function ({ query, page }) {
+  /**
+   * Kotlin has no filter list for this site, but it does not need one: the whole
+   * catalogue arrives in browse.json, and every row carries its type and
+   * status. Both are offered here and applied the same way the title match is.
+   */
+  filters: async function () {
+    const body = await data('browse.json');
+    const series = (body.pageProps || {}).series || [];
+    const types = [];
+    const statuses = [];
+    for (const row of series) {
+      if (row.type && types.indexOf(row.type) < 0) types.push(row.type);
+      if (row.status && statuses.indexOf(row.status) < 0) statuses.push(row.status);
+    }
+    types.sort();
+    statuses.sort();
+    return [
+      { key: 'type', title: 'Type', kind: 'many', options: types },
+      { key: 'status', title: 'Status', kind: 'many', options: statuses },
+    ];
+  },
+
+  search: async function ({ query, page, filters }) {
     // The site has no search endpoint; Kotlin downloads the whole catalogue
     // and matches titles itself, so there is only ever one page.
     if (page > 1) return { entries: [], hasNextPage: false };
+    const chosen = filters || {};
+    const wantedTypes = chosen.type || [];
+    const wantedStatuses = chosen.status || [];
     const wanted = normalizeTitle(query);
+
     const body = await data('browse.json');
     const series = ((body.pageProps || {}).series || []).filter(function (s) {
-      return normalizeTitle(s.title).indexOf(wanted) >= 0;
+      if (normalizeTitle(s.title).indexOf(wanted) < 0) return false;
+      if (wantedTypes.length && wantedTypes.indexOf(s.type) < 0) return false;
+      if (wantedStatuses.length && wantedStatuses.indexOf(s.status) < 0) return false;
+      return true;
     });
     return { entries: entriesOf(series), hasNextPage: false };
   },

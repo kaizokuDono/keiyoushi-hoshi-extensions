@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_mangasushi",
+  "name": "Mangasushi",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "May or may not contain fish",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.mangasushi.org",
+    "mangasushi.org"
+  ],
+  "minRequestIntervalMs": 500
+}

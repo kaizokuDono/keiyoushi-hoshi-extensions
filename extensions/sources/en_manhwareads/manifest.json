@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_manhwareads",
+  "name": "Manhwa Reads",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read the latest manhwa and manga chapters online for free. Updated daily with top romance, action, and fantasy series.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.manhwareads.com",
+    "manhwareads.com"
+  ],
+  "minRequestIntervalMs": 500
+}

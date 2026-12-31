@@ -256,7 +256,7 @@ registerSource({
     var descEl = doc.selectOne('p.text--secondary');
 
     // Kotlin: document.select("#chapters > div > a"), newest first.
-    var units = [];
+    let units = [];
     var chapters = doc.select('#chapters > div > a');
     for (var c = 0; c < chapters.length; c++) {
       var href = chapters[c].attr('href');
@@ -267,7 +267,14 @@ registerSource({
       if (number !== undefined) unit.number = number;
       units.push(unit);
     }
+    // Newest first on the page, so reversing is the base order. Some titles
+    // list a second scanlation group's chapters after the first, which breaks
+    // that order, so the numbered ones are sorted and the rest keep their place.
     units.reverse();
+    const numbered = units.filter(function (u) { return typeof u.number === 'number'; });
+    const unnumbered = units.filter(function (u) { return typeof u.number !== 'number'; });
+    numbered.sort(function (a, b) { return a.number - b.number; });
+    units = numbered.concat(unnumbered);
 
     return {
       id: id,

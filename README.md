@@ -5,9 +5,7 @@ hand from [Keiyoushi's](https://github.com/keiyoushi/extensions) Kotlin sources.
 
 Keiyoushi extensions are compiled Android APKs written in Kotlin, so nothing can
 be converted automatically — each one has to be read and rewritten as a Hoshi
-JavaScript source. Everything in this repository was checked against the live
-site: browse, search, details and chapter pages all return real data, and the
-first image of a chapter was fetched to confirm it loads.
+JavaScript source.
 
 ## Using in Hoshi
 
@@ -20,30 +18,58 @@ first image of a chapter was fetched to confirm it loads.
 
 ## What is in here
 
-| Extension | Site | Ported from |
-| --- | --- | --- |
-| `all_mangadex` | mangadex.org | `src/all/mangadex/MangaDex.kt` |
-| `en_flamecomics` | flamecomics.xyz | `src/en/flamecomics/FlameComics.kt`, `Dto.kt` |
-| `en_mangahere` | mangahere.cc | `src/en/mangahere/Mangahere.kt`, `Filters.kt` |
-| `en_mangahubio` | mangahub.io | `lib-multisrc/mangahub` + `src/en/mangahubio` |
-| `en_mangapill` | mangapill.com | `src/en/mangapill/MangaPill.kt`, `Filters.kt` |
-| `en_mangareadorg` | mangaread.org | `lib-multisrc/madara` + `src/en/mangareadorg` |
+| Extension | Site | Ported from | Label |
+| --- | --- | --- | --- |
+| `all_mangacrazy` | mangacrazy.net | madara theme + `src/all/mangacrazy` | |
+| `all_mangadex` | mangadex.org | `src/all/mangadex` | |
+| `en_flamecomics` | flamecomics.xyz | `src/en/flamecomics` | |
+| `en_mangahere` | mangahere.cc | `src/en/mangahere` | |
+| `en_mangahubio` | mangahub.io | mangahub theme + `src/en/mangahubio` | |
+| `en_mangapill` | mangapill.com | `src/en/mangapill` | |
+| `en_mangareadorg` | mangaread.org | madara theme + `src/en/mangareadorg` | |
+| `en_mangasushi` | mangasushi.org | madara theme + `src/en/mangasushi` | |
+| `en_manhwareads` | manhwareads.com | madara theme + `src/en/manhwareads` | |
+| `en_manhwatop` | manhwatop.com | madara theme + `src/en/manhwatop` | Outdated |
+| `en_tritiniascans` | tritinia.org | madara theme + `src/en/tritiniascans` | |
+| `en_wearehunger` | kokomangas.com | madara theme + `src/en/wearehunger` | |
+| `es_apollcomics` | apollcomics.es | madara theme + `src/es/apollcomics` | Outdated |
+| `pt_euphoriascan` | euphoriascan.com | madara theme + `src/pt/euphoriascan` | |
+| `tr_diamondfansub` | diamondfansub.com | madara theme + `src/tr/diamondfansub` | |
 
-Each `main.js` opens with a comment mapping the Kotlin methods onto Hoshi's, and
-marks the places where the port deliberately differs — for example Kotlin hands
-its chapters over newest first, while Hoshi's `Details.units` is documented
-"First episode or chapter first", so the ports reverse them.
+## How each one was checked
 
-Two limits worth knowing:
+Nothing goes in here on the strength of its code reading correctly. Every
+extension is run against the live site and has to pass each of these:
 
-- **MangaHub** reads its catalogue from a GraphQL API that needs an
-  `mhub_access` key, which the site only hands out as a cookie on a chapter
-  page. If it ever turns its page-list encryption (`enc:v1`, AES-GCM) back on,
-  `pages()` says so rather than failing obscurely — Hoshi's sandbox has no
-  crypto.
-- **MangaDex** lists many licensed titles whose chapters are external links with
-  no pages hosted on MangaDex. Those come back with an empty chapter list,
-  which is correct: there is nothing there to read.
+| Stage | What has to happen |
+| --- | --- |
+| browse | both the popular and the latest listing return titles |
+| search | a title the site just listed can be found again by name |
+| filters | the filters are well formed, and a filtered search returns titles |
+| details | a title gives its name and its chapters, first chapter first |
+| content | the first, middle and last chapter each return a page list |
+| play | the first image of each of those three really arrives, as an image |
+| locate | a pasted address resolves to the id the details use |
+
+The two labelled **Outdated** pass every stage but `play`, and only for some
+chapters: the site still has the chapter, but its own image host answers an
+error for it. Everything else reads normally, and the label says so in the app.
+
+## Labels
+
+An extension can say how well it works, and Hoshi 0.19.1 and newer show that as
+a label in the list, on the extension's page and next to the titles that use it:
+
+```json
+"status": "outdated",
+"statusNote": "Some chapters, mostly the newest, fail to load their images."
+```
+
+`outdated` means the site changed and some things fail; `broken` means what
+people install it for does not work; `obsolete` means it will not be fixed.
+Leave both out when everything works. The label is read from this repository,
+so changing it reaches everybody without an update — `version` only goes up when
+the code does.
 
 ## Repository structure
 
@@ -64,6 +90,7 @@ Two limits worth knowing:
     └── sources/
         └── <id>/
             ├── manifest.json
+            ├── icon.png       # square, 128 px, under 30 kB
             └── main.js
 ```
 

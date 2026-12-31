@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_apollcomics",
+  "name": "ApollComics",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Sitio para ver manhwa",
+  "status": "outdated",
+  "statusNote": "A few of the oldest chapters fail to load their images.",
+  "author": "kaizokuDono",
+  "icon": "A",
+  "hosts": [
+    "*.apollcomics.es",
+    "apollcomics.es"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

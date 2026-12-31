@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_mangacrazy",
+  "name": "MangaCrazy",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "all",
+  "types": [
+    "manga"
+  ],
+  "description": "Read Free and Latest Adult Manhwa, Manhua online, we provide Adult Manhwa English Sub, Spanish Sub, Japanese Sub, Korean translation.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.mangacrazy.net",
+    "mangacrazy.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}
