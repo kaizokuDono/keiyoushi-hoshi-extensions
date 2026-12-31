@@ -13,6 +13,8 @@
   "icon": "M",
   "hosts": [
     "*.mangacrazy.net",
+    "*.mangadistrict.com",
+    "cdn.mangadistrict.com",
     "mangacrazy.net"
   ],
   "minRequestIntervalMs": 500,

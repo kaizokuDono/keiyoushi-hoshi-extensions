@@ -12,6 +12,7 @@
   "author": "kaizokuDono",
   "icon": "M",
   "hosts": [
+    "*.mangaread.org",
     "www.mangaread.org"
   ],
   "minRequestIntervalMs": 500

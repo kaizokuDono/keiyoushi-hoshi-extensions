@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_amangaplanet",
+  "name": "Amanga Planet",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Amanga Planet'te binlerce manga ve webtoonu ücretsiz Türkçe oku. Hızlı yükleme, yüksek kaliteli görseller, düzenli yeni bölümler.",
+  "author": "kaizokuDono",
+  "icon": "A",
+  "hosts": [
+    "*.com.tr",
+    "www.amangaplanet.com.tr"
+  ],
+  "minRequestIntervalMs": 500
+}

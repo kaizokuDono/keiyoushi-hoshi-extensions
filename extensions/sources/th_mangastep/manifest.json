@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_mangastep",
+  "name": "Mangastep",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "เว็บอ่านมังงะ อ่านการ์ตูน Mangastep อ่าน manga168 การ์ตูนมังงะสนุกๆ ยอดนิยม โดจิน Manga Manhwa อัพเดทล่าสุดทั้งจาก KAKAO WEBTOON รวบรวมความมันส์เอาไว้ที่นี่แล้ว",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.mangastep.com",
+    "*.webtoon168.com",
+    "bbb.webtoon168.com",
+    "mangastep.com"
+  ],
+  "minRequestIntervalMs": 500
+}

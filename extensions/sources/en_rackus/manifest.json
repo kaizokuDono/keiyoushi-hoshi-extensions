@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_rackus",
+  "name": "Rackus",
+  "version": 7,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "https://rackusreads.com",
+  "author": "kaizokuDono",
+  "icon": "R",
+  "hosts": [
+    "*.rackusreads.com",
+    "rackusreads.com"
+  ],
+  "minRequestIntervalMs": 500
+}

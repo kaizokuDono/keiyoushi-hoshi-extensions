@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_gaiatoon",
+  "name": "Gaiatoon",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "GAIATOON — Manga dünyasının yeni adresi! En popüler, güncel ve ücretsiz manga serilerini keşfet. Her gün yenilenen içerikler, yüksek kalite çeviriler ve favori seriler tek adreste!",
+  "status": "outdated",
+  "statusNote": "Some chapters open with no pages in them.",
+  "author": "kaizokuDono",
+  "icon": "G",
+  "hosts": [
+    "*.gaiatoon.com",
+    "gaiatoon.com"
+  ],
+  "minRequestIntervalMs": 500
+}

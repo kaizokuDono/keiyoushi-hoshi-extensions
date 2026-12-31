@@ -76,10 +76,11 @@
   "author": "kaizokuDono",
   "icon": "M",
   "hosts": [
-    "mangadex.org",
+    "*.mangadex.network",
+    "*.mangadex.org",
     "api.mangadex.org",
-    "uploads.mangadex.org",
-    "*.mangadex.network"
+    "mangadex.org",
+    "uploads.mangadex.org"
   ],
   "minRequestIntervalMs": 500
 }

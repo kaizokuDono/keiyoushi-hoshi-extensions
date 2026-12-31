@@ -14,8 +14,14 @@
   "author": "kaizokuDono",
   "icon": "A",
   "hosts": [
+    "*.apollcomics.com",
     "*.apollcomics.es",
-    "apollcomics.es"
+    "*.apollshort.xyz",
+    "*.vermanhwa.com",
+    "apollcomics.es",
+    "cdn1.apollcomics.com",
+    "cdn2.vermanhwa.com",
+    "www.apollshort.xyz"
   ],
   "minRequestIntervalMs": 500,
   "adult": true

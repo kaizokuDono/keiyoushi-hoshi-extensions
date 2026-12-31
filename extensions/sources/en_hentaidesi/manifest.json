@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_hentaidesi",
+  "name": "Hentai Desi",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "HACKED BY TRENGGALEK6ETAR cb7tf7",
+  "author": "kaizokuDono",
+  "icon": "H",
+  "hosts": [
+    "*.hentai1.io",
+    "*.hentaidesi.com",
+    "hentaidesi.com",
+    "img.hentai1.io"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

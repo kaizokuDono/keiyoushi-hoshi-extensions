@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_sasangeyou",
+  "name": "Sasangeyou",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Tempat Baca dan Download Doujin Terjemahan Bahasa Indonesia Lengkap dan Gratis. sasangeyou surganya Doujin Indonesia, temukan beragam genre seru untuk menemani harimu, dengan koleksi yang mudah didownload untuk menemani waktumu.",
+  "author": "kaizokuDono",
+  "icon": "S",
+  "hosts": [
+    "*.sasangeyou.net",
+    "*.sasangeyouku.com",
+    "*.wp.com",
+    "cdn.sasangeyouku.com",
+    "i0.wp.com",
+    "sasangeyou.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

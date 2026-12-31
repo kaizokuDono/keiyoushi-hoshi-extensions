@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_upmanga",
+  "name": "Up-Manga",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "เว็บอ่าน Manga แปลไทย มังงะจีน เกาหลี ญี่ปุ่น อัพเดทใหม่ทุกวัน รวมมังงะทุกเรื่อง Manhwa Manhua มังงะออนไลน์ อ่านการ์ตูนบนแอพ IOS Android และบนมือถืออ่านออนไลน์ฟรี",
+  "author": "kaizokuDono",
+  "icon": "U",
+  "hosts": [
+    "*.up-manga.com",
+    "www.up-manga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

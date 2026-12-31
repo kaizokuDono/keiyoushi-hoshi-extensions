@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_rakuentranslations",
+  "name": "Rakuen Translations",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "https://rakuentranslations.com",
+  "author": "kaizokuDono",
+  "icon": "R",
+  "hosts": [
+    "*.rakuentranslations.com",
+    "rakuentranslations.com"
+  ],
+  "minRequestIntervalMs": 500
+}

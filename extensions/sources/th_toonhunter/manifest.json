@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_toonhunter",
+  "name": "ToonHunter",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "เว็บอ่านโดจินแปลไทย Manhwa มังงะ Manga มังฮวา18+ Hentai เฮ็นไท โดจินภาพสี โดจินเกาหลี แอพอ่านฟรี",
+  "author": "kaizokuDono",
+  "icon": "T",
+  "hosts": [
+    "*.toonhunter.com",
+    "*.webtoon168.com",
+    "bbb.webtoon168.com",
+    "toonhunter.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

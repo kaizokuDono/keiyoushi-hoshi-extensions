@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_pornhwaz",
+  "name": "Pornhwaz",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read uncensored 18+ adult manhwa and pornhwa online in high-quality English for free on Pornhwaz. Fast daily updates, full chapters, and trending webtoons.",
+  "author": "kaizokuDono",
+  "icon": "P",
+  "hosts": [
+    "*.pornhwaz.com",
+    "www.pornhwaz.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

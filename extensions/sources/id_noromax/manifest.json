@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_noromax",
+  "name": "Noromax",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "https://noromax02.my.id",
+  "author": "kaizokuDono",
+  "icon": "N",
+  "hosts": [
+    "*.googleusercontent.com",
+    "*.my.id",
+    "blogger.googleusercontent.com",
+    "noromax02.my.id"
+  ],
+  "minRequestIntervalMs": 500
+}

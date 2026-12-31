@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_hentaiteca",
+  "name": "Hentai Teca",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "manga"
+  ],
+  "description": "Encontre Aqui a Maior Galeria Hentai de Mangás Hentai Traduzidos em Português. Leia Online Grátis Hentai com MILFs, Harém, Comédia e Mais!",
+  "author": "kaizokuDono",
+  "icon": "H",
+  "hosts": [
+    "*.hentaiteca.online",
+    "hentaiteca.online"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

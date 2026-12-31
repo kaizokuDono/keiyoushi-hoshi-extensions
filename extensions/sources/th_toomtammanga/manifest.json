@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_toomtammanga",
+  "name": "ToomTam-Manga",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "https://toomtam-manga.com",
+  "author": "kaizokuDono",
+  "icon": "T",
+  "hosts": [
+    "*.toomtam-manga.com",
+    "toomtam-manga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

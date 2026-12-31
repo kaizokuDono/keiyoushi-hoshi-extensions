@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_yurionline",
+  "name": "Yuri-Online",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "https://yuri-online.com",
+  "author": "kaizokuDono",
+  "icon": "Y",
+  "hosts": [
+    "*.yuri-online.com",
+    "yuri-online.com"
+  ],
+  "minRequestIntervalMs": 500
+}

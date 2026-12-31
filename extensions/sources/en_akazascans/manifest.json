@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_akazascans",
+  "name": "Akaza Scans",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "https://akazascans.org",
+  "author": "kaizokuDono",
+  "icon": "A",
+  "hosts": [
+    "*.akazascans.org",
+    "akazascans.org"
+  ],
+  "minRequestIntervalMs": 500
+}

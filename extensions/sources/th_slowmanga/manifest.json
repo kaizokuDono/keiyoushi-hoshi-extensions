@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_slowmanga",
+  "name": "Slow Manga",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "https://www.slowmanga.net",
+  "status": "outdated",
+  "statusNote": "Some chapters fail to load their images.",
+  "author": "kaizokuDono",
+  "icon": "S",
+  "hosts": [
+    "*.sing-manga.com",
+    "*.slowmanga.net",
+    "img3.sing-manga.com",
+    "www.slowmanga.net"
+  ],
+  "minRequestIntervalMs": 500
+}

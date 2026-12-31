@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_kanzenin",
+  "name": "Kanzenin",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "https://kanzenin.info",
+  "author": "kaizokuDono",
+  "icon": "K",
+  "hosts": [
+    "*.cdnasu.xyz",
+    "*.cdnfgo.xyz",
+    "*.cdnime.xyz",
+    "*.cdnmeta.xyz",
+    "*.kanzenin.info",
+    "*.uqni.net",
+    "cdn.uqni.net",
+    "cdnasu.xyz",
+    "cdnfgo.xyz",
+    "cdnime.xyz",
+    "cdnmeta.xyz",
+    "kanzenin.info"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

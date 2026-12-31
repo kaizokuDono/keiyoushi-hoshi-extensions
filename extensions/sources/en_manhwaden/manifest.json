@@ -12,7 +12,15 @@
   "author": "kaizokuDono",
   "icon": "M",
   "hosts": [
+    "*.ibb.co",
     "*.manhwaden.com",
+    "*.manhwamint.com",
+    "*.pawmanga.com",
+    "*.remanhwa.me",
+    "i.ibb.co",
+    "image2.pawmanga.com",
+    "manhwamint.com",
+    "remanhwa.me",
     "www.manhwaden.com"
   ],
   "minRequestIntervalMs": 500,

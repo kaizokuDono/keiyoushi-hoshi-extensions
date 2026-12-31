@@ -12,7 +12,9 @@
   "author": "kaizokuDono",
   "icon": "T",
   "hosts": [
+    "*.cdnformanga.xyz",
     "*.tarotscans.com",
+    "cdn1.cdnformanga.xyz",
     "www.tarotscans.com"
   ],
   "minRequestIntervalMs": 500

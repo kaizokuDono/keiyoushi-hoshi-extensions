@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_tortugaceviri",
+  "name": "Tortuga Ceviri",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Türkçe Manga Çeviri Ekibi",
+  "author": "kaizokuDono",
+  "icon": "T",
+  "hosts": [
+    "*.mng1.lol",
+    "*.tortugaceviri.com",
+    "c.mng1.lol",
+    "tortugaceviri.com"
+  ],
+  "minRequestIntervalMs": 500
+}

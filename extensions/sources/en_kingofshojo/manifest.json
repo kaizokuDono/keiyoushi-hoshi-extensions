@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_kingofshojo",
+  "name": "King of Shojo",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "The Best Website For Reading Shoujo and Romance in English.",
+  "author": "kaizokuDono",
+  "icon": "K",
+  "hosts": [
+    "*.ibb.co",
+    "*.kingofshojo.com",
+    "*.wp.com",
+    "i.ibb.co",
+    "i0.wp.com",
+    "kingofshojo.com"
+  ],
+  "minRequestIntervalMs": 500
+}

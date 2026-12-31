@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_cerberusseries",
+  "name": "Cerberus Series",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "https://legionscans.com/wp",
+  "author": "kaizokuDono",
+  "icon": "C",
+  "hosts": [
+    "*.legionscans.com",
+    "*.wp.com",
+    "i0.wp.com",
+    "legionscans.com"
+  ],
+  "minRequestIntervalMs": 500
+}

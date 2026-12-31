@@ -12,9 +12,10 @@
   "author": "kaizokuDono",
   "icon": "M",
   "hosts": [
+    "*.mghcdn.com",
+    "imgx.mghcdn.com",
     "mangahub.io",
-    "thumb.mghcdn.com",
-    "imgx.mghcdn.com"
+    "thumb.mghcdn.com"
   ],
   "minRequestIntervalMs": 500
 }

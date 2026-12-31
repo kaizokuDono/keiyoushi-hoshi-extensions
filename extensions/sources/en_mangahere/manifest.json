@@ -12,14 +12,16 @@
   "author": "kaizokuDono",
   "icon": "M",
   "hosts": [
-    "www.mangahere.cc",
-    "mangahere.cc",
     "*.mangahere.cc",
-    "www.mangahere.co",
     "*.mangahere.co",
-    "zjcdn.mangahere.org",
+    "*.mangahere.com",
+    "*.mangahere.org",
     "fmcdn.mangahere.com",
-    "static.mangahere.cc"
+    "mangahere.cc",
+    "static.mangahere.cc",
+    "www.mangahere.cc",
+    "www.mangahere.co",
+    "zjcdn.mangahere.org"
   ],
   "minRequestIntervalMs": 500
 }

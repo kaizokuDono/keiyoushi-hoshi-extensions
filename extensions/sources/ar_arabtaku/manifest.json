@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_arabtaku",
+  "name": "Arabtaku",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "اكتشف أفضل مانهوا هنتاي المترجمة للعربية، واستمتع بقراءة أحدث فصول الهنتاي الكورية أون لاين بجودة عالية.",
+  "author": "kaizokuDono",
+  "icon": "A",
+  "hosts": [
+    "*.arabtaku.com",
+    "arabtaku.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

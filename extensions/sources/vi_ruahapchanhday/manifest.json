@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_ruahapchanhday",
+  "name": "Rùa Hấp Chanh Dây",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Welcome to RHCD 2 <3",
+  "author": "kaizokuDono",
+  "icon": "R",
+  "hosts": [
+    "*.ruahapchanhday2.com",
+    "ruahapchanhday2.com"
+  ],
+  "minRequestIntervalMs": 500
+}

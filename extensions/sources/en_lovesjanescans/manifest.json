@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_lovesjanescans",
+  "name": "Lovesjane Scans",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read the latest manhwas translations for free on Lovesjane Scans!",
+  "author": "kaizokuDono",
+  "icon": "L",
+  "hosts": [
+    "*.lovesjane.site",
+    "lovesjane.site"
+  ],
+  "minRequestIntervalMs": 500
+}

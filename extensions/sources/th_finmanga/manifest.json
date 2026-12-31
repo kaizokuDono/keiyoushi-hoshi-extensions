@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_finmanga",
+  "name": "Fin Manga",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "ฟินมังงะ รวมมังงะรัก อ่านการ์ตูนโรแมนติกหวานซึ้ง รักวัยใส รวมการ์ตูนรักวัยเรียน ความรักดราม่า เจ้าหญิงและเจ้าชาย ความสัมพันธ์สุดอบอุ่น มากกว่า 50000 เรื่อง Fin-Manga.com",
+  "author": "kaizokuDono",
+  "icon": "F",
+  "hosts": [
+    "*.fin-manga.com",
+    "www.fin-manga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

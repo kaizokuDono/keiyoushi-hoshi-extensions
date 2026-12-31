@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_novatoon",
+  "name": "Novatoon",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read Manga, Manhwa & Manhua Online",
+  "author": "kaizokuDono",
+  "icon": "N",
+  "hosts": [
+    "*.novatoon.com",
+    "novatoon.com"
+  ],
+  "minRequestIntervalMs": 500
+}

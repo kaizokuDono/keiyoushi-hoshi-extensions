@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_manganeko",
+  "name": "Manga-Neko",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "อ่านมังงะแปลไทย Manga อ่านการ์ตูนออนไลน์ แอพอ่านมังงะออนไลน์ มังงะจีน เกาหลี ญี่ปุ่น อัพเดทล่าสุด มังงะมากกว่า 1000 เรื่อง อ่านได้บนมือถือ Android และ IOS โหลดเร็ว ภาพไม่หาย",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.manga-neko.com",
+    "manga-neko.com"
+  ],
+  "minRequestIntervalMs": 500
+}

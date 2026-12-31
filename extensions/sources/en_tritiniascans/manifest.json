@@ -12,7 +12,9 @@
   "author": "kaizokuDono",
   "icon": "T",
   "hosts": [
+    "*.catbox.moe",
     "*.tritinia.org",
+    "files.catbox.moe",
     "tritinia.org"
   ],
   "minRequestIntervalMs": 500

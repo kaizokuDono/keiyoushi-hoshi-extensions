@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_asterscans",
+  "name": "Aster Scans",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "https://asterscans.com",
+  "author": "kaizokuDono",
+  "icon": "A",
+  "hosts": [
+    "*.asterscans.com",
+    "*.wp.com",
+    "asterscans.com",
+    "i0.wp.com"
+  ],
+  "minRequestIntervalMs": 500
+}

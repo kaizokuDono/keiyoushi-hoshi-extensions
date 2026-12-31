@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_komikmu",
+  "name": "Komikmu",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "Baca komik hentai lokal, manga, manhwa dan komik western gratis full HD",
+  "author": "kaizokuDono",
+  "icon": "K",
+  "hosts": [
+    "*.googleusercontent.com",
+    "*.komikmu.top",
+    "*.warungkomikcdn.icu",
+    "*.wp.com",
+    "blogger.googleusercontent.com",
+    "i0.wp.com",
+    "komikmu.top",
+    "warungkomikcdn.icu"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}
