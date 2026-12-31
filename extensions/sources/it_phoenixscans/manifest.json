@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_phoenixscans",
+  "name": "Phoenix Scans",
+  "version": 4,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "manga"
+  ],
+  "description": "Il sito di uno dei migliori team di scanlation italiani. Oshi no Ko, Spy x Family, Sono Bisque Doll wa Koi wo Suru e molte altre serie vengono tradotte da noi.",
+  "author": "kaizokuDono",
+  "icon": "P",
+  "hosts": [
+    "*.phoenixscans.com",
+    "www.phoenixscans.com"
+  ],
+  "minRequestIntervalMs": 500
+}

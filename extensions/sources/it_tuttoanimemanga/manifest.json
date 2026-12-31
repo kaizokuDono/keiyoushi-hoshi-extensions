@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_tuttoanimemanga",
+  "name": "TuttoAnimeManga",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "manga"
+  ],
+  "description": "https://tuttoanimemanga.net",
+  "author": "kaizokuDono",
+  "icon": "T",
+  "hosts": [
+    "*.tuttoanimemanga.net",
+    "tuttoanimemanga.net"
+  ],
+  "minRequestIntervalMs": 500
+}

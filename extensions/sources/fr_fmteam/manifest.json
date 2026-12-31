@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_fmteam",
+  "name": "FMTEAM",
+  "version": 4,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "manga"
+  ],
+  "description": "FMTeam — Lecteur manga en ligne, scans et traductions francaises.",
+  "author": "kaizokuDono",
+  "icon": "F",
+  "hosts": [
+    "*.fmteam.fr",
+    "fmteam.fr"
+  ],
+  "minRequestIntervalMs": 500
+}

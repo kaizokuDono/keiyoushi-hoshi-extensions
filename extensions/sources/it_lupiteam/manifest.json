@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_lupiteam",
+  "name": "LupiTeam",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "manga"
+  ],
+  "description": "Sito ufficiale dei LupiTeam - traduzioni manga in italiano (One Piece, Hunter x Hunter, Berserk)",
+  "author": "kaizokuDono",
+  "icon": "L",
+  "hosts": [
+    "*.lupiteam.net",
+    "lupiteam.net"
+  ],
+  "minRequestIntervalMs": 500
+}

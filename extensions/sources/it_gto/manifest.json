@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_gto",
+  "name": "GTO The Great Site",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "manga"
+  ],
+  "description": "Leggi online i manga del GTO TGS Team!",
+  "author": "kaizokuDono",
+  "icon": "G",
+  "hosts": [
+    "*.gtothegreatsite.net",
+    "reader.gtothegreatsite.net"
+  ],
+  "minRequestIntervalMs": 500
+}

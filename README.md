@@ -108,7 +108,9 @@ JavaScript source.
 | `es_uchuujinprojects` | uchuujinmangas.com |  |
 | `es_undertranslations` | undertranslations.com |  |
 | `es_yurionline` | yuri-online.com |  |
+| `fr_fmteam` | fmteam.fr |  |
 | `fr_hentaiscantrad` | hentai-scantrad.org |  |
+| `fr_mangacorporation` | cdn.imgchest.com |  |
 | `fr_mangascantrad` | manga-scantrad.com |  |
 | `fr_sushiscan` | sushiscan.net |  |
 | `he_mangashelf` | mangashelf.co.il |  |
@@ -130,7 +132,11 @@ JavaScript source.
 | `id_shiyurasub` | blogger.googleusercontent.com |  |
 | `it_animeshinigami` | www.animeshinigami.com |  |
 | `it_beyondtheataraxia` | www.beyondtheataraxia.com |  |
+| `it_gto` | reader.gtothegreatsite.net |  |
+| `it_lupiteam` | lupiteam.net |  |
+| `it_phoenixscans` | www.phoenixscans.com |  |
 | `it_shinobiscans` | shinobiscans.com |  |
+| `it_tuttoanimemanga` | tuttoanimemanga.net |  |
 | `ka_manraku` | manraku.ge |  |
 | `ko_manga24` | ko.manga24.net |  |
 | `pt_apenasumafa` | apenasuma-fa.blogspot.com |  |
@@ -219,13 +225,20 @@ compares where they came from against what it declared. Several of these sites
 keep their pages on a separate CDN, and a few hand out a different subdomain
 every time, which is why some manifests list a wildcard.
 
-Most of these come from four shared templates, one per Keiyoushi theme:
+Most of these come from five shared templates, one per Keiyoushi theme:
 `madara` and `mangathemesia`, which are WordPress; `zeistmanga`, which is
 Blogger — a title there is a post labelled Manga or Manhwa, and each chapter is
 a post of its own; and `keyoapp` version 2, which answers small AJAX requests on
-its own root and hands back HTML wrapped in JSON. The hand-written ones are
+its own root and hands back HTML wrapped in JSON; and `pizzareader`, which is a
+plain JSON API and the easiest of the lot. The hand-written ones are
 `all_mangadex`, `en_flamecomics`, `en_mangahere`, `en_mangahubio` and
 `en_mangapill`.
+
+Two themes were looked at and left alone. `gigaviewer`, which covers nineteen
+Japanese official readers, scrambles its page images: the Kotlin decodes each
+one and puts the pixel blocks back in order before showing it, and an extension
+here can only hand over an address. Of `comiciviewer`'s thirty sites, one still
+answers.
 
 ## Labels
 

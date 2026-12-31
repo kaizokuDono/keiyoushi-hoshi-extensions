@@ -2176,6 +2176,28 @@
     },
     {
       "manifest": {
+        "id": "fr_fmteam",
+        "name": "FMTEAM",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "fr",
+        "types": [
+          "manga"
+        ],
+        "description": "FMTeam — Lecteur manga en ligne, scans et traductions francaises.",
+        "author": "kaizokuDono",
+        "icon": "F",
+        "hosts": [
+          "*.fmteam.fr",
+          "fmteam.fr"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/fr_fmteam.js",
+      "sha256": "55a045094279432ae5c1eef048fa4521888ca6601be860f15de2f80b68e4e25c"
+    },
+    {
+      "manifest": {
         "id": "fr_hentaiscantrad",
         "name": "Hentai-Scantrad",
         "version": 3,
@@ -2196,6 +2218,30 @@
       },
       "script": "built/fr_hentaiscantrad.js",
       "sha256": "b77ff677af1d3754c4d6b201652b2e6cd5607cd513b7901ff623e58806fd2fa1"
+    },
+    {
+      "manifest": {
+        "id": "fr_mangacorporation",
+        "name": "Manga-Corporation",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "fr",
+        "types": [
+          "manga"
+        ],
+        "description": "Manga-Corporation est une team de scantrad française : lisez en ligne et gratuitement nos traductions de mangas et webtoons en VF (scans en français).",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.imgchest.com",
+          "*.manga-corporation.com",
+          "cdn.imgchest.com",
+          "manga-corporation.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/fr_mangacorporation.js",
+      "sha256": "1be59159ba2bdbe0ee01842285aeb6c7fe694c96449f36a8e3ad373735f9400e"
     },
     {
       "manifest": {
@@ -2756,6 +2802,72 @@
     },
     {
       "manifest": {
+        "id": "it_gto",
+        "name": "GTO The Great Site",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "it",
+        "types": [
+          "manga"
+        ],
+        "description": "Leggi online i manga del GTO TGS Team!",
+        "author": "kaizokuDono",
+        "icon": "G",
+        "hosts": [
+          "*.gtothegreatsite.net",
+          "reader.gtothegreatsite.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/it_gto.js",
+      "sha256": "ae9210353f7dd33ccaff3df7e8efde9252a098ef10a2c41e8fe759f1e5b62ebc"
+    },
+    {
+      "manifest": {
+        "id": "it_lupiteam",
+        "name": "LupiTeam",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "it",
+        "types": [
+          "manga"
+        ],
+        "description": "Sito ufficiale dei LupiTeam - traduzioni manga in italiano (One Piece, Hunter x Hunter, Berserk)",
+        "author": "kaizokuDono",
+        "icon": "L",
+        "hosts": [
+          "*.lupiteam.net",
+          "lupiteam.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/it_lupiteam.js",
+      "sha256": "56e823b0a07be899f4d977151d30204a9e0677fdf29a639e8993dfe8714db69a"
+    },
+    {
+      "manifest": {
+        "id": "it_phoenixscans",
+        "name": "Phoenix Scans",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "it",
+        "types": [
+          "manga"
+        ],
+        "description": "Il sito di uno dei migliori team di scanlation italiani. Oshi no Ko, Spy x Family, Sono Bisque Doll wa Koi wo Suru e molte altre serie vengono tradotte da noi.",
+        "author": "kaizokuDono",
+        "icon": "P",
+        "hosts": [
+          "*.phoenixscans.com",
+          "www.phoenixscans.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/it_phoenixscans.js",
+      "sha256": "3d8f3fed947115bd2ccc90cf552c9e19598a65b490f98bed7cdca550c9629695"
+    },
+    {
+      "manifest": {
         "id": "it_shinobiscans",
         "name": "Shinobi Scans",
         "version": 1,
@@ -2775,6 +2887,28 @@
       },
       "script": "built/it_shinobiscans.js",
       "sha256": "9b9420a9ba55167131864b415bdabb26889266341c30e9455f9751ec2df55626"
+    },
+    {
+      "manifest": {
+        "id": "it_tuttoanimemanga",
+        "name": "TuttoAnimeManga",
+        "version": 5,
+        "apiVersion": 1,
+        "language": "it",
+        "types": [
+          "manga"
+        ],
+        "description": "https://tuttoanimemanga.net",
+        "author": "kaizokuDono",
+        "icon": "T",
+        "hosts": [
+          "*.tuttoanimemanga.net",
+          "tuttoanimemanga.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/it_tuttoanimemanga.js",
+      "sha256": "8ddc8442352ec640151770aa55e760c36cf20465a37c6906756d882e8ed07171"
     },
     {
       "manifest": {
