@@ -46,10 +46,12 @@ JavaScript source.
 | `en_decadencescans` | reader.decadencescans.com |  |
 | `en_erosscans` | i0.wp.com |  |
 | `en_flamecomics` | cdn.flamecomics.xyz |  |
+| `en_fourporncomic` | 4porncomic.com |  |
 | `en_frierenonline` | img.spoilerhat.com |  |
 | `en_gakamangas` | gakamangas.com |  |
 | `en_galaxydegenscans` | gdscans.com |  |
 | `en_genztoons` | cdn.meowing.org | Outdated |
+| `en_hentai20lol` | hentai20.lol |  |
 | `en_hentaideck` | hentaideck.com |  |
 | `en_hentaidesi` | hentaidesi.com |  |
 | `en_hunlightcomics` | hunlightcomics.com |  |
@@ -67,11 +69,17 @@ JavaScript source.
 | `en_mangasushi` | mangasushi.org |  |
 | `en_manhuanext` | manhuanext.com |  |
 | `en_manhuaplus` | anhanh1221.files.wordpress.com | Outdated |
+| `en_manhwa18tx` | manhwa18tx.com |  |
+| `en_manhwabuddy` | manhwabuddy.com |  |
+| `en_manhwaddict` | manhwaddict.com |  |
 | `en_manhwaden` | i.ibb.co |  |
+| `en_manhwagalaxy` | manhwagalaxy.com |  |
 | `en_manhwahubto` | manhwahub.to |  |
+| `en_manhwaonline` | manhwaonline.org |  |
 | `en_manhwareads` | manhwareads.com |  |
 | `en_manhwatop` | manhwatop.com | Outdated |
 | `en_mistscans` | cdn.meowing.org |  |
+| `en_myreadingcomic` | myreadingcomic.com |  |
 | `en_novatoon` | novatoon.com |  |
 | `en_nyraxmanga` | nyraxmanga.com |  |
 | `en_orchisasia` | www.orchisasia.org |  |
@@ -81,12 +89,14 @@ JavaScript source.
 | `en_rokaricomics` | rokaricomics.com |  |
 | `en_sirenscans` | cdn.meowing.org |  |
 | `en_timelesstoons` | cdn.meowing.org |  |
+| `en_toongodcc` | toongod.cc |  |
 | `en_toonizy` | toonizy.com |  |
 | `en_topmanhua` | mangatop.org |  |
 | `en_tritiniascans` | files.catbox.moe |  |
 | `en_wearehunger` | kokomangas.com |  |
 | `en_webtoonscan` | webtoonscan.org |  |
 | `en_yakshacomics` | yakshacomics.com |  |
+| `en_yaoiscanme` | yaoiscan.me |  |
 | `es_apollcomics` | apollcomics.es | Outdated |
 | `es_asialotus` | asialotuss.com | Outdated |
 | `es_bymichiscan` | bymichiby.com |  |
@@ -99,12 +109,14 @@ JavaScript source.
 | `es_inmortalscan` | scan-inmortal.com |  |
 | `es_jentranslation` | api.iconify.design |  |
 | `es_kokkokuteiscankt` | blogger.googleusercontent.com |  |
+| `es_leermanhwas` | leermanhwas.com |  |
 | `es_marmota` | marmota.me |  |
 | `es_monopolyscan` | monopolymanhua.com |  |
 | `es_nekoscans` | i0.wp.com |  |
 | `es_ragnarokscanlation` | ragnarokscanlation.org | Outdated |
 | `es_rakuentranslations` | rakuentranslations.com |  |
 | `es_richtoscan` | r1.richtoon.top |  |
+| `es_tmomanhwa` | tmomanhwa.com |  |
 | `es_uchuujinprojects` | uchuujinmangas.com |  |
 | `es_undertranslations` | undertranslations.com |  |
 | `es_yurionline` | yuri-online.com |  |
@@ -225,12 +237,13 @@ compares where they came from against what it declared. Several of these sites
 keep their pages on a separate CDN, and a few hand out a different subdomain
 every time, which is why some manifests list a wildcard.
 
-Most of these come from five shared templates, one per Keiyoushi theme:
+Most of these come from six shared templates, one per Keiyoushi theme:
 `madara` and `mangathemesia`, which are WordPress; `zeistmanga`, which is
 Blogger — a title there is a post labelled Manga or Manhwa, and each chapter is
 a post of its own; and `keyoapp` version 2, which answers small AJAX requests on
 its own root and hands back HTML wrapped in JSON; and `pizzareader`, which is a
-plain JSON API and the easiest of the lot. The hand-written ones are
+plain JSON API and the easiest of the lot; and `yiimanga`, which keeps its page
+number in the path and writes each title's facts beside a heading. The hand-written ones are
 `all_mangadex`, `en_flamecomics`, `en_mangahere`, `en_mangahubio` and
 `en_mangapill`.
 
