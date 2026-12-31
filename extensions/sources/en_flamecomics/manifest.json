@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_flamecomics",
+  "name": "Flame Comics",
+  "version": 106004,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Manga from Flame Comics (https://flamecomics.xyz). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.flamecomics v1.6.4 with a working Hoshi JS implementation.",
+  "author": "kaizokuDono",
+  "icon": "F",
+  "hosts": [
+    "flamecomics.xyz",
+    "cdn.flamecomics.xyz"
+  ],
+  "minRequestIntervalMs": 500
+}

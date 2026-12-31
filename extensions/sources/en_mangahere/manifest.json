@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_mangahere",
+  "name": "Mangahere",
+  "version": 106005,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Manga from Mangahere (https://www.mangahere.cc). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangahere v1.6.5 with a working Hoshi JS implementation.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "www.mangahere.cc",
+    "mangahere.cc",
+    "*.mangahere.cc",
+    "www.mangahere.co",
+    "*.mangahere.co",
+    "zjcdn.mangahere.org",
+    "fmcdn.mangahere.com",
+    "static.mangahere.cc"
+  ],
+  "minRequestIntervalMs": 500
+}

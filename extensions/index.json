@@ -1,0 +1,209 @@
+{
+  "name": "Keiyoushi (Hoshi format)",
+  "extensions": [
+    {
+      "manifest": {
+        "id": "all_mangadex",
+        "name": "MangaDex",
+        "version": 106009,
+        "apiVersion": 1,
+        "language": "all",
+        "languages": [
+          "all",
+          "af",
+          "sq",
+          "ar",
+          "az",
+          "eu",
+          "be",
+          "bn",
+          "bg",
+          "my",
+          "ca",
+          "zh-hans",
+          "zh-hant",
+          "cv",
+          "hr",
+          "cs",
+          "da",
+          "nl",
+          "en",
+          "eo",
+          "et",
+          "fil",
+          "fi",
+          "fr",
+          "ka",
+          "de",
+          "el",
+          "he",
+          "hi",
+          "hu",
+          "ga",
+          "id",
+          "it",
+          "ja",
+          "jv",
+          "kk",
+          "ko",
+          "la",
+          "lt",
+          "ms",
+          "mn",
+          "ne",
+          "no",
+          "fa",
+          "pl",
+          "pt-br",
+          "pt",
+          "ro",
+          "ru",
+          "sr",
+          "sk",
+          "es-419",
+          "es",
+          "sv",
+          "ta",
+          "te",
+          "th",
+          "tr",
+          "uk",
+          "ur",
+          "uz",
+          "vi"
+        ],
+        "types": [
+          "manga"
+        ],
+        "description": "Manga from MangaDex (https://mangadex.org). Converted from Keiyoushi eu.kanade.tachiyomi.extension.all.mangadex v1.6.9 with a working Hoshi JS implementation.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "mangadex.org",
+          "api.mangadex.org",
+          "uploads.mangadex.org",
+          "*.mangadex.network"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_mangadex.js",
+      "sha256": "1a48cd237207da8807547f63595acaf9e85c058142591d6dd715b0e6eefa62ee"
+    },
+    {
+      "manifest": {
+        "id": "en_flamecomics",
+        "name": "Flame Comics",
+        "version": 106004,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Manga from Flame Comics (https://flamecomics.xyz). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.flamecomics v1.6.4 with a working Hoshi JS implementation.",
+        "author": "kaizokuDono",
+        "icon": "F",
+        "hosts": [
+          "flamecomics.xyz",
+          "cdn.flamecomics.xyz"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_flamecomics.js",
+      "sha256": "4e38ee03eda6805c9900210d7c2c7f5ad878710c4f0e04ee5fc34a110cad8348"
+    },
+    {
+      "manifest": {
+        "id": "en_mangahere",
+        "name": "Mangahere",
+        "version": 106005,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Manga from Mangahere (https://www.mangahere.cc). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangahere v1.6.5 with a working Hoshi JS implementation.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "www.mangahere.cc",
+          "mangahere.cc",
+          "*.mangahere.cc",
+          "www.mangahere.co",
+          "*.mangahere.co",
+          "zjcdn.mangahere.org",
+          "fmcdn.mangahere.com",
+          "static.mangahere.cc"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_mangahere.js",
+      "sha256": "ddf7826a324afec9e84e469393582c06bd6a8c74b0b751c10f8b3a3c6314d513"
+    },
+    {
+      "manifest": {
+        "id": "en_mangahubio",
+        "name": "MangaHub",
+        "version": 106052,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Manga from MangaHub (https://mangahub.io). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangahubio v1.6.52 with a working Hoshi JS implementation.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "mangahub.io",
+          "thumb.mghcdn.com",
+          "imgx.mghcdn.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_mangahubio.js",
+      "sha256": "43250cf3f10090c5d3fa972c48a0db8d37419b25005e8ad55aa06f575d3fb1d7"
+    },
+    {
+      "manifest": {
+        "id": "en_mangapill",
+        "name": "MangaPill",
+        "version": 106001,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Manga from MangaPill (https://mangapill.com). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangapill v1.6.1 with a working Hoshi JS implementation.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "mangapill.com",
+          "cdn.readdetectiveconan.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_mangapill.js",
+      "sha256": "ea10fec6be9051afab631e5c8c17e3c3ebeefad559bec74876311b0b04088231"
+    },
+    {
+      "manifest": {
+        "id": "en_mangareadorg",
+        "name": "MangaRead.org",
+        "version": 106072,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Manga from MangaRead.org (https://www.mangaread.org). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangareadorg v1.6.72 with a working Hoshi JS implementation.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "www.mangaread.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_mangareadorg.js",
+      "sha256": "1b237eef8bda45126346d3bfe53c0be9676b4a1ffba8d479ede2e5ff2b09e957"
+    }
+  ]
+}

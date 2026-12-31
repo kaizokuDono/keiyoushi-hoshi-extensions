@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_mangapill",
+  "name": "MangaPill",
+  "version": 106001,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Manga from MangaPill (https://mangapill.com). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangapill v1.6.1 with a working Hoshi JS implementation.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "mangapill.com",
+    "cdn.readdetectiveconan.com"
+  ],
+  "minRequestIntervalMs": 500
+}
