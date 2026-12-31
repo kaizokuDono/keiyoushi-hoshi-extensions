@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ro_romanga",
+  "name": "RoManga",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "ro",
+  "types": [
+    "manga"
+  ],
+  "description": "Manga în limba română",
+  "author": "kaizokuDono",
+  "icon": "R",
+  "hosts": [
+    "*.romanga.ro",
+    "reader.romanga.ro"
+  ],
+  "minRequestIntervalMs": 500
+}

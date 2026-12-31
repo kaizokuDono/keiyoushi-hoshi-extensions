@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_gomanga",
+  "name": "Go Manga",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "รวมมังงะใหม่ Manga อ่านฟรี แอพอ่านการ์ตูนออนไลน์ จีน เกาหลี ญี่ปุ่น มังงะแปลไทยอัพเดทใหม่ทุกวัน มังงะมากมายกว่า 9000 เรื่อง อ่านบนมือถือ Android หรือ IOS โหลดไวภาพไม่เสีย",
+  "author": "kaizokuDono",
+  "icon": "G",
+  "hosts": [
+    "*.go-mangax.com",
+    "www.go-mangax.com"
+  ],
+  "minRequestIntervalMs": 500
+}

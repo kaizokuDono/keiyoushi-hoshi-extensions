@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_frierenonline",
+  "name": "Frieren Online",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Frieren: Beyond Journey's End Manga, Read the latest Chapters of Frieren: Beyond Journey's End Manga Online in English With High Quality for Free. at frieren.online",
+  "author": "kaizokuDono",
+  "icon": "F",
+  "hosts": [
+    "*.frieren.online",
+    "*.spoilerhat.com",
+    "img.spoilerhat.com",
+    "www.frieren.online"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -13,6 +13,10 @@
   "icon": "T",
   "hosts": [
     "*.toomtam-manga.com",
+    "*.webtoon168.com",
+    "*.wp.com",
+    "bbb.webtoon168.com",
+    "i0.wp.com",
     "toomtam-manga.com"
   ],
   "minRequestIntervalMs": 500

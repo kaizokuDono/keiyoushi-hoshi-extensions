@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_kissmangain",
+  "name": "Kissmanga.in",
+  "version": 4,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read manga online in high quality on Kissmanga for free, fast update, daily update. Unique reading type: All pages - just need to scroll to read next page, and many more",
+  "author": "kaizokuDono",
+  "icon": "K",
+  "hosts": [
+    "*.imgcdn.co",
+    "*.kissmanga.in",
+    "dist-01est.imgcdn.co",
+    "kissmanga.in"
+  ],
+  "minRequestIntervalMs": 500
+}

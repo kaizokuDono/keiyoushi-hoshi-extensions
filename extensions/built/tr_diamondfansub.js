@@ -26,6 +26,7 @@
 // --- what this particular site needs -------------------------------------
 const site = {
   "base": "https://diamondfansub.com",
+  "origin": "https://diamondfansub.com",
   "mangaSubString": "seri",
   "chapterMode": "MangaAjax",
   "genreDirectory": "manga-genre",
@@ -48,11 +49,15 @@ const site = {
 };
 
 const base = site.base;
+// An id is a path from the root of the host, and WordPress keeps admin-ajax.php
+// at the root too. A site served under a path of its own (fastestmanga.com/en)
+// would otherwise be asked for /en/wp-admin/admin-ajax.php, which is not there.
+const origin = site.origin || base;
 const pageSize = 25; // Madara.kt: pageSize
 const ajaxTemplate = site.ajaxTemplate || 'madara-core/content/content-archive';
 // WordPress serves the covers itself and wants to see the page they are on.
-const fileHeaders = { Referer: base + '/' };
-const xhrHeaders = { 'X-Requested-With': 'XMLHttpRequest', Referer: base + '/' };
+const fileHeaders = { Referer: origin + '/' };
+const xhrHeaders = { 'X-Requested-With': 'XMLHttpRequest', Referer: origin + '/' };
 
 // ---------------------------------------------------------------------------
 // The admin-ajax archive
@@ -87,7 +92,7 @@ function sortBy(form, key) {
 }
 
 async function archive(form) {
-  const response = await http.post(base + '/wp-admin/admin-ajax.php', {
+  const response = await http.post(origin + '/wp-admin/admin-ajax.php', {
     form: form,
     headers: xhrHeaders,
   });
@@ -328,10 +333,10 @@ function postIdOf(doc, html) {
  */
 async function fetchChapters(path, detailsDoc, detailsHtml) {
   let doc = detailsDoc;
-  const referer = base + '/' + path + '/';
+  const referer = origin + '/' + path + '/';
 
   if (site.chapterMode === 'MangaAjax' || site.chapterMode === 'MangaAjaxPaginated') {
-    const response = await http.post(base + '/' + path + '/ajax/chapters/', {
+    const response = await http.post(origin + '/' + path + '/ajax/chapters/', {
       body: '',
       headers: { 'X-Requested-With': 'XMLHttpRequest', Referer: referer },
       allowErrors: true,
@@ -341,7 +346,7 @@ async function fetchChapters(path, detailsDoc, detailsHtml) {
     const postId = postIdOf(detailsDoc, detailsHtml);
     if (postId) {
       const getChapters = site.chapterMode === 'AdminAjaxGetChapters';
-      const response = await http.post(base + '/wp-admin/admin-ajax.php', {
+      const response = await http.post(origin + '/wp-admin/admin-ajax.php', {
         form: getChapters
           ? { action: 'wp-manga-get-chapters', manga_id: postId, offset: '0' }
           : { action: 'manga_get_chapters', manga: postId },
@@ -354,7 +359,7 @@ async function fetchChapters(path, detailsDoc, detailsHtml) {
           try {
             const body = response.json();
             const html = (body.data || {}).html;
-            if (html) doc = parseHtml(html, base);
+            if (html) doc = parseHtml(html, origin);
           } catch (e) {
             log('Could not read the chapter list: ' + e.message);
           }
@@ -614,7 +619,7 @@ registerSource({
   },
 
   details: async function ({ id }) {
-    const response = await http.get(base + '/' + id + '/');
+    const response = await http.get(origin + '/' + id + '/');
     const doc = response.document();
 
     // MadaraBase: mangaDetailsSelectorTitle, …Thumbnail, …Genre, …Description.
@@ -678,7 +683,7 @@ registerSource({
       author: author || undefined,
       genres: genres.length ? genres : undefined,
       status: statusOf(statusText),
-      webUrl: base + '/' + id + '/',
+      webUrl: origin + '/' + id + '/',
       units: await fetchChapters(id, doc, response.text),
     };
   },

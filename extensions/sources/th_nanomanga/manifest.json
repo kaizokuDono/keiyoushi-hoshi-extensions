@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_nanomanga",
+  "name": "Nano-Manga",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "เว็บอ่านการ์ตูนออนไลน์ มังงะแปลไทย มังงะมาใหม่ 2026 อ่านฟรี แอพอ่านบนมือถือ Android iOS มีทั้ง มังงะจีน เกาหลี มังฮวา Manhwa อัพเดทไวก่อนใครมีครบทุกตอนอ่านก่อนล่วงหน้า",
+  "author": "kaizokuDono",
+  "icon": "N",
+  "hosts": [
+    "*.nano-manga.com",
+    "nano-manga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

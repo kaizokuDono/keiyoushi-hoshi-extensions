@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_battleinfivesecondsaftermeeting",
+  "name": "Battle In 5 Seconds After Meeting",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Battle in 5 Seconds After Meeting Manga, Read the latest Chapters of Battle in 5 Seconds After Meeting Manga Online in English With High Quality for Free. at deatte5.com",
+  "author": "kaizokuDono",
+  "icon": "B",
+  "hosts": [
+    "*.deatte5.com",
+    "*.spoilerhat.com",
+    "img.spoilerhat.com",
+    "www.deatte5.com"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_webtoonscan",
+  "name": "WebtoonScan",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read manhwa online updated every day at Webtoonscan. A place created just for the Manhwa Readers so they can enjoy high quality webtoons for free.",
+  "author": "kaizokuDono",
+  "icon": "W",
+  "hosts": [
+    "*.webtoonscan.org",
+    "webtoonscan.org"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

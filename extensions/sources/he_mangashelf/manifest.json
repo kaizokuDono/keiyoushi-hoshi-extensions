@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "he_mangashelf",
+  "name": "MangaShelf",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "he",
+  "types": [
+    "manga"
+  ],
+  "description": "מדף המנגה הדיגיטלי שלכם!",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.byethost18.com",
+    "*.co.il",
+    "mangashelf.co.il",
+    "mangashelfnaruto.byethost18.com"
+  ],
+  "minRequestIntervalMs": 500
+}

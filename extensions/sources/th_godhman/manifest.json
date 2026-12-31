@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_godhman",
+  "name": "GodhMan",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "https://www.godhman.net",
+  "author": "kaizokuDono",
+  "icon": "G",
+  "hosts": [
+    "*.godhman.net",
+    "*.wp.com",
+    "i1.wp.com",
+    "www.godhman.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_ngomik",
+  "name": "Ngomik (unoriginal)",
+  "version": 6,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "https://02.ngomik.cc",
+  "author": "kaizokuDono",
+  "icon": "N",
+  "hosts": [
+    "*.bid-cdn.cloud",
+    "*.googleusercontent.com",
+    "*.ngomik.cc",
+    "02.ngomik.cc",
+    "blogger.googleusercontent.com",
+    "srvr1.bid-cdn.cloud"
+  ],
+  "minRequestIntervalMs": 500
+}

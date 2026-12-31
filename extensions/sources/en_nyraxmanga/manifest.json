@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_nyraxmanga",
+  "name": "Nyrax Manga",
+  "version": 28,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "The Best Platform For Reading Manga, Manhwa and Manhua In English, With The Highest Quality Translation And Fastest Releases.",
+  "author": "kaizokuDono",
+  "icon": "N",
+  "hosts": [
+    "*.nyraxmanga.com",
+    "nyraxmanga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

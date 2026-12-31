@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ka_manraku",
+  "name": "Manraku",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "ka",
+  "types": [
+    "manga"
+  ],
+  "description": "წაიკითხე მანგა და მანჰვა ქართულად Manraku-ზე. ნახე ახალი თავები და მოძებნე სერიები სახელით ან ჟანრით.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.manraku.ge",
+    "manraku.ge"
+  ],
+  "minRequestIntervalMs": 500
+}

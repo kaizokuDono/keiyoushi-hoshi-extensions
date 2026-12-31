@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_sodsaime",
+  "name": "Sodsaime",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "สดใสเมะ มังงะ การ์ตูน อัพเดทคลูๆ",
+  "author": "kaizokuDono",
+  "icon": "S",
+  "hosts": [
+    "*.xn--l3c0azab5a2gta.com",
+    "www.xn--l3c0azab5a2gta.com"
+  ],
+  "minRequestIntervalMs": 500
+}

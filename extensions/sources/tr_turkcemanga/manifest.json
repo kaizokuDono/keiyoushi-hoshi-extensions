@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_turkcemanga",
+  "name": "Türkçe Manga",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Türkçe Manga: Türkçe Manga Oku/ Webtoon Oku/ Manwha Manhua ve dahası",
+  "author": "kaizokuDono",
+  "icon": "T",
+  "hosts": [
+    "*.turkcemanga.com",
+    "turkcemanga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

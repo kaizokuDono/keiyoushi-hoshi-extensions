@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_hizomanga",
+  "name": "HizoManga",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "manga"
+  ],
+  "description": "أحدث الفصول | , أفضل مكتبة عربية لنشر القصص المصورة : مانجا , مانها و مانهوا وأيضا القصص المكتوبة من روايات مؤلفة أو المترجمة للعربية",
+  "author": "kaizokuDono",
+  "icon": "H",
+  "hosts": [
+    "*.hizomanga.net",
+    "hizomanga.net"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -20,19 +20,29 @@ JavaScript source.
 
 | Extension | Site | Label |
 | --- | --- | --- |
+| `all_grabberzone` | grabber.zone |  |
 | `all_mangacrazy` | cdn.mangadistrict.com |  |
 | `all_mangadex` | api.mangadex.org |  |
+| `all_miauscan` | leer.lectovela.com |  |
 | `ar_arabtaku` | arabtaku.com |  |
+| `ar_hizomanga` | hizomanga.net |  |
 | `en_akazascans` | akazascans.org |  |
+| `en_apcomics` | apcomics.org |  |
 | `en_asterscans` | asterscans.com |  |
+| `en_battleinfivesecondsaftermeeting` | img.spoilerhat.com |  |
+| `en_bunmanga` | bunmanga.com | Outdated |
 | `en_decadencescans` | reader.decadencescans.com |  |
 | `en_flamecomics` | cdn.flamecomics.xyz |  |
+| `en_frierenonline` | img.spoilerhat.com |  |
+| `en_galaxydegenscans` | gdscans.com |  |
 | `en_hentaideck` | hentaideck.com |  |
 | `en_hentaidesi` | hentaidesi.com |  |
 | `en_hunlightcomics` | hunlightcomics.com |  |
 | `en_kingofshojo` | i.ibb.co |  |
+| `en_kissmangain` | dist-01est.imgcdn.co |  |
 | `en_ksgroupscans` | ksgroupscans.com |  |
 | `en_lovesjanescans` | lovesjane.site |  |
+| `en_mangagg` | mangagg.com | Outdated |
 | `en_mangahere` | fmcdn.mangahere.com |  |
 | `en_mangahubio` | imgx.mghcdn.com |  |
 | `en_mangaowlio` | mangaowl.io |  |
@@ -40,50 +50,82 @@ JavaScript source.
 | `en_mangapill` | cdn.readdetectiveconan.com |  |
 | `en_mangareadorg` | www.mangaread.org |  |
 | `en_mangasushi` | mangasushi.org |  |
+| `en_manhuanext` | manhuanext.com |  |
+| `en_manhuaplus` | anhanh1221.files.wordpress.com | Outdated |
 | `en_manhwaden` | i.ibb.co |  |
 | `en_manhwahubto` | manhwahub.to |  |
 | `en_manhwareads` | manhwareads.com |  |
 | `en_manhwatop` | manhwatop.com | Outdated |
 | `en_novatoon` | novatoon.com |  |
+| `en_nyraxmanga` | nyraxmanga.com |  |
 | `en_orchisasia` | www.orchisasia.org |  |
 | `en_paritehaber` | www.paritehaber.com |  |
 | `en_pornhwaz` | www.pornhwaz.com |  |
 | `en_rackus` | rackusreads.com |  |
+| `en_rokaricomics` | rokaricomics.com |  |
 | `en_toonizy` | toonizy.com |  |
 | `en_tritiniascans` | files.catbox.moe |  |
 | `en_wearehunger` | kokomangas.com |  |
+| `en_webtoonscan` | webtoonscan.org |  |
 | `es_apollcomics` | apollcomics.es | Outdated |
+| `es_capibaracomic` | capibaracomic.com |  |
 | `es_cerberusseries` | i0.wp.com |  |
 | `es_hadesnofansub` | lectorhades.latamtoon.com |  |
 | `es_houseofotakus` | houseofotakusv2.xyz |  |
+| `es_inmortalscan` | scan-inmortal.com |  |
 | `es_marmota` | marmota.me |  |
 | `es_monopolyscan` | monopolymanhua.com |  |
+| `es_ragnarokscanlation` | ragnarokscanlation.org | Outdated |
 | `es_rakuentranslations` | rakuentranslations.com |  |
 | `es_undertranslations` | undertranslations.com |  |
 | `es_yurionline` | yuri-online.com |  |
+| `fr_hentaiscantrad` | hentai-scantrad.org |  |
+| `fr_mangascantrad` | manga-scantrad.com |  |
+| `he_mangashelf` | mangashelf.co.il |  |
 | `id_kanzenin` | cdn.uqni.net |  |
 | `id_komikmu` | blogger.googleusercontent.com |  |
+| `id_mihentai` | i0.wp.com |  |
+| `id_ngomik` | 02.ngomik.cc |  |
 | `id_noromax` | blogger.googleusercontent.com |  |
 | `id_sasangeyou` | cdn.sasangeyouku.com |  |
 | `it_animeshinigami` | www.animeshinigami.com |  |
+| `it_beyondtheataraxia` | www.beyondtheataraxia.com |  |
+| `ka_manraku` | manraku.ge |  |
+| `ko_manga24` | ko.manga24.net |  |
 | `pt_euphoriascan` | euphoriascan.com |  |
 | `pt_hentaiteca` | hentaiteca.online |  |
+| `ro_romanga` | reader.romanga.ro |  |
+| `th_cat300` | cat-300.com |  |
+| `th_doujinlc` | doujin-lc.net |  |
+| `th_doujinmoon` | doujinmoon.com |  |
+| `th_doujinxh` | doujinx-h.com |  |
 | `th_doujinza` | doujinza.com |  |
 | `th_finmanga` | www.fin-manga.com |  |
+| `th_flashmanga` | img3.flash-manga.com | Outdated |
+| `th_goddoujin` | bbb.webtoon168.com |  |
+| `th_godhman` | i1.wp.com |  |
+| `th_gomanga` | www.go-mangax.com |  |
 | `th_manganeko` | manga-neko.com |  |
 | `th_mangastep` | bbb.webtoon168.com |  |
+| `th_nanomanga` | nano-manga.com |  |
+| `th_ntrmanga` | img.108read.com |  |
 | `th_one08read` | www.108read.com |  |
+| `th_singmanga` | img.slow-manga.com |  |
 | `th_slowmanga` | img3.sing-manga.com | Outdated |
-| `th_toomtammanga` | toomtam-manga.com |  |
+| `th_sodsaime` | www.xn--l3c0azab5a2gta.com |  |
+| `th_toomtammanga` | bbb.webtoon168.com |  |
 | `th_toonhunter` | bbb.webtoon168.com |  |
 | `th_upmanga` | www.up-manga.com |  |
 | `tr_amangaplanet` | www.amangaplanet.com.tr |  |
 | `tr_anikiga` | anikiga.com |  |
 | `tr_diamondfansub` | diamondfansub.com |  |
 | `tr_gaiatoon` | gaiatoon.com | Outdated |
+| `tr_koreliscans` | www.nabicix.com |  |
+| `tr_nonafansub` | nonafansub.com |  |
 | `tr_sereinscan` | blogger.googleusercontent.com |  |
 | `tr_tarotscans` | cdn1.cdnformanga.xyz |  |
 | `tr_tortugaceviri` | c.mng1.lol |  |
+| `tr_turkcemanga` | turkcemanga.com |  |
 | `tr_turkcemangaoku` | trmangaoku.com |  |
 | `tr_webtoonia` | webtoonia.fun | Not working |
 | `vi_ruahapchanhday` | ruahapchanhday2.com |  |

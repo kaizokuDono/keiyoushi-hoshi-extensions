@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_bunmanga",
+  "name": "Bun Manga",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "https://bunmanga.com",
+  "status": "outdated",
+  "statusNote": "Some chapters cannot be opened.",
+  "author": "kaizokuDono",
+  "icon": "B",
+  "hosts": [
+    "*.bunmanga.com",
+    "bunmanga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_galaxydegenscans",
+  "name": "GalaxyDegenScans",
+  "version": 4,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "https://gdscans.com",
+  "author": "kaizokuDono",
+  "icon": "G",
+  "hosts": [
+    "*.gdscans.com",
+    "gdscans.com"
+  ],
+  "minRequestIntervalMs": 500
+}

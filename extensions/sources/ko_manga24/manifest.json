@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ko_manga24",
+  "name": "Manga24",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "ko",
+  "types": [
+    "manga"
+  ],
+  "description": "무료 만화책 성인만화 헨타이 망가 소설",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.manga24.net",
+    "ko.manga24.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

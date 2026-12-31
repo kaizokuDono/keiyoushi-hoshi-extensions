@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_rokaricomics",
+  "name": "RokariComics",
+  "version": 6,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Immerse Yourself in Comics, Manga, Manhua, and Manhwa — Rokari: Where Stories Come to Life.",
+  "author": "kaizokuDono",
+  "icon": "R",
+  "hosts": [
+    "*.rokaricomics.com",
+    "rokaricomics.com"
+  ],
+  "minRequestIntervalMs": 500
+}

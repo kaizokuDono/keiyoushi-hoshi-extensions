@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_beyondtheataraxia",
+  "name": "Beyond The Ataraxia",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "manga"
+  ],
+  "description": "Beyond The Ataraxia  (o in breve BTA) è gruppo di traduttori che si occupa di portare al pubblico italiano le opere dei brand che amiamo, e non solo! Amanti di tutto quello che intrattiene il pubblico,  traduciamo una vastità di opere, dagli anime ai manga, dai manhwa ai videogiochi.  Il gruppo BTA è una famiglia in costante...Continue Reading &rarr;",
+  "author": "kaizokuDono",
+  "icon": "B",
+  "hosts": [
+    "*.beyondtheataraxia.com",
+    "www.beyondtheataraxia.com"
+  ],
+  "minRequestIntervalMs": 500
+}

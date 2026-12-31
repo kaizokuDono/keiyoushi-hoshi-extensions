@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_koreliscans",
+  "name": "Koreli Scans",
+  "version": 20,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Nabicix'te Türkçe manga, manhwa ve webtoon serilerini keşfet. Konulara ve bölüm listelerine göz at; Shounen ve Shoujo portallarında yeni hikâyeler bul.",
+  "author": "kaizokuDono",
+  "icon": "K",
+  "hosts": [
+    "*.nabicix.com",
+    "www.nabicix.com"
+  ],
+  "minRequestIntervalMs": 500
+}

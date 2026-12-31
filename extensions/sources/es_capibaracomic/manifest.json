@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_capibaracomic",
+  "name": "Capibara Comic",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "https://capibaracomic.com",
+  "author": "kaizokuDono",
+  "icon": "C",
+  "hosts": [
+    "*.capibaracomic.com",
+    "capibaracomic.com"
+  ],
+  "minRequestIntervalMs": 500
+}

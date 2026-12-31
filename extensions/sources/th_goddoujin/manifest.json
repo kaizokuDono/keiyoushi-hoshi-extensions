@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_goddoujin",
+  "name": "God-Doujin",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "https://god-doujin.com",
+  "author": "kaizokuDono",
+  "icon": "G",
+  "hosts": [
+    "*.god-doujin.com",
+    "*.webtoon168.com",
+    "bbb.webtoon168.com",
+    "god-doujin.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

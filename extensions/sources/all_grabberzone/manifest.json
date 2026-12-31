@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_grabberzone",
+  "name": "Grabber Zone",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "all",
+  "types": [
+    "manga"
+  ],
+  "description": "Sonic the Hedgehog comics and manga online collection. Read IDW comics, Archie comics, Fleetway comics, fanmade comics and other stuff!",
+  "author": "kaizokuDono",
+  "icon": "G",
+  "hosts": [
+    "*.grabber.zone",
+    "grabber.zone"
+  ],
+  "minRequestIntervalMs": 500
+}

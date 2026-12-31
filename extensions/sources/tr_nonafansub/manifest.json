@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_nonafansub",
+  "name": "Nona Fansub",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "Nona Fansub Kaliteli Webtoon Okumak İsteyenlerin Mekanı. Webtoon oku, yaoi ve yuri oku, türkçe manga okuma adresiniz",
+  "author": "kaizokuDono",
+  "icon": "N",
+  "hosts": [
+    "*.nonafansub.com",
+    "nonafansub.com"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -2,13 +2,13 @@
   "$schema": "../../schema/manifest.schema.json",
   "id": "en_mangareadorg",
   "name": "MangaRead.org",
-  "version": 106072,
+  "version": 3,
   "apiVersion": 1,
   "language": "en",
   "types": [
     "manga"
   ],
-  "description": "Manga from MangaRead.org (https://www.mangaread.org). Converted from Keiyoushi eu.kanade.tachiyomi.extension.en.mangareadorg v1.6.72 with a working Hoshi JS implementation.",
+  "description": "Welcome to the world of manga. The latest novelties of manga, manhwa, manhua online. Updates every day. Read with us.",
   "author": "kaizokuDono",
   "icon": "M",
   "hosts": [

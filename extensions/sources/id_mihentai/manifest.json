@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_mihentai",
+  "name": "Mihentai",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "manga"
+  ],
+  "description": "https://mihentai.net",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.mihentai.net",
+    "*.wp.com",
+    "i0.wp.com",
+    "mihentai.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

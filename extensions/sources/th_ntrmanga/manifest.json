@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_ntrmanga",
+  "name": "NTR-Manga",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "https://www.ntr-manga.net",
+  "author": "kaizokuDono",
+  "icon": "N",
+  "hosts": [
+    "*.108read.com",
+    "*.ntr-manga.com",
+    "*.ntr-manga.net",
+    "img.108read.com",
+    "img.ntr-manga.com",
+    "www.ntr-manga.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

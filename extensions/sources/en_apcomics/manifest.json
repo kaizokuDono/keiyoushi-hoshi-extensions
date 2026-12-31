@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_apcomics",
+  "name": "AP Comics",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Free HD Porn Comics you want to Read is Here , We Update all the Comics , Here with Huge Database of Porn Comics Genre focused Mainly on : INCEST , MOTHER .",
+  "author": "kaizokuDono",
+  "icon": "A",
+  "hosts": [
+    "*.apcomics.org",
+    "apcomics.org"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

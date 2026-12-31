@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_doujinlc",
+  "name": "Doujin-Lc",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "อ่าน โดจิน Manhwa เกาหลี ญี่ปุ่น จีน เรามีครบ คัดมาให้เน้นๆ โดจิน 18+ รับประกันความฟินโดย Doujin Lc",
+  "author": "kaizokuDono",
+  "icon": "D",
+  "hosts": [
+    "*.doujin-lc.net",
+    "*.manga-gg.com",
+    "*.mangaclaw.com",
+    "doujin-lc.net",
+    "manga-gg.com",
+    "mangaclaw.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

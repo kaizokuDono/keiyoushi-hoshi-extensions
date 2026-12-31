@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_mangagg",
+  "name": "MangaGG",
+  "version": 4,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "https://mangagg.com",
+  "status": "outdated",
+  "statusNote": "Most chapters fail to load their images.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.mangagg.com",
+    "mangagg.com"
+  ],
+  "minRequestIntervalMs": 500
+}

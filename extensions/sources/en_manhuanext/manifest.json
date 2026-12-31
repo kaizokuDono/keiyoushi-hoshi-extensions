@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_manhuanext",
+  "name": "Manhuanext",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read Your Favorite Manhuas Here -",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.manhuanext.com",
+    "manhuanext.com"
+  ],
+  "minRequestIntervalMs": 500
+}

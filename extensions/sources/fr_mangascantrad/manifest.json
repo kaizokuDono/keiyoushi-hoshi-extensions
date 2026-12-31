@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_mangascantrad",
+  "name": "Manga-Scantrad",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "manga"
+  ],
+  "description": "Retrouvez les derniers Chapitres de vos Mangas préférées sur Manga-Scantrad avec en exclusivité des chapitres disponibles nulle part ailleurs !",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.manga-scantrad.com",
+    "manga-scantrad.com"
+  ],
+  "minRequestIntervalMs": 500
+}

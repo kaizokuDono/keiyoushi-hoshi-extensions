@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "th_flashmanga",
+  "name": "Flash-Manga",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "th",
+  "types": [
+    "manga"
+  ],
+  "description": "https://www.flash-manga.net",
+  "status": "outdated",
+  "statusNote": "Most chapters fail to load their images.",
+  "author": "kaizokuDono",
+  "icon": "F",
+  "hosts": [
+    "*.flash-manga.com",
+    "*.flash-manga.net",
+    "img3.flash-manga.com",
+    "www.flash-manga.net"
+  ],
+  "minRequestIntervalMs": 500
+}
