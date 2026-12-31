@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_anikiga",
+  "name": "Anikiga",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "https://anikiga.com",
+  "author": "kaizokuDono",
+  "icon": "A",
+  "hosts": [
+    "*.anikiga.com",
+    "anikiga.com"
+  ],
+  "minRequestIntervalMs": 500
+}

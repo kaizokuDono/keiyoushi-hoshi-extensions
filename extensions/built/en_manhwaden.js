@@ -307,19 +307,65 @@ function unitOf(item) {
 }
 
 /**
- * The chapters of a title. Kotlin picks between these with `chapterMode`:
- *   MangaPage  - they are already in the details page
- *   MangaAjax  - an empty POST to <manga>/ajax/chapters/ returns them
+ * The WordPress post id of a title, which the admin-ajax chapter calls need.
+ * MadaraBase reads it from [data-post-id]; sites that do not write that still
+ * carry it in the body class WordPress puts there, as "postid-1646".
  */
-async function fetchChapters(path, detailsDoc) {
+function postIdOf(doc, html) {
+  const marked = doc.selectOne('[data-post-id]');
+  if (marked) {
+    const id = marked.attr('data-post-id');
+    if (id) return id;
+  }
+  const fromBody = /postid-(\d+)/.exec(html || '');
+  return fromBody ? fromBody[1] : null;
+}
+
+/**
+ * The chapters of a title. Kotlin picks between these with `chapterMode`:
+ *   MangaPage             they are already in the details page
+ *   MangaAjax             an empty POST to <manga>/ajax/chapters/ returns them
+ *   AdminAjax             admin-ajax.php, action=manga_get_chapters
+ *   AdminAjaxGetChapters  admin-ajax.php, action=wp-manga-get-chapters, which
+ *                         answers JSON with the list inside
+ */
+async function fetchChapters(path, detailsDoc, detailsHtml) {
   let doc = detailsDoc;
-  if (site.chapterMode === 'MangaAjax') {
+  const referer = base + '/' + path + '/';
+
+  if (site.chapterMode === 'MangaAjax' || site.chapterMode === 'MangaAjaxPaginated') {
     const response = await http.post(base + '/' + path + '/ajax/chapters/', {
       body: '',
-      headers: { 'X-Requested-With': 'XMLHttpRequest', Referer: base + '/' + path + '/' },
+      headers: { 'X-Requested-With': 'XMLHttpRequest', Referer: referer },
       allowErrors: true,
     });
     if (response.ok) doc = response.document();
+  } else if (site.chapterMode === 'AdminAjax' || site.chapterMode === 'AdminAjaxGetChapters') {
+    const postId = postIdOf(detailsDoc, detailsHtml);
+    if (postId) {
+      const getChapters = site.chapterMode === 'AdminAjaxGetChapters';
+      const response = await http.post(base + '/wp-admin/admin-ajax.php', {
+        form: getChapters
+          ? { action: 'wp-manga-get-chapters', manga_id: postId, offset: '0' }
+          : { action: 'manga_get_chapters', manga: postId },
+        headers: { 'X-Requested-With': 'XMLHttpRequest', Referer: referer },
+        allowErrors: true,
+      });
+      if (response.ok) {
+        if (getChapters) {
+          // This one wraps the list in JSON: { data: { html: "<li>…" } }
+          try {
+            const body = response.json();
+            const html = (body.data || {}).html;
+            if (html) doc = parseHtml(html, base);
+          } catch (e) {
+            log('Could not read the chapter list: ' + e.message);
+          }
+        } else {
+          doc = response.document();
+        }
+      }
+    }
   }
 
   const units = [];
@@ -571,7 +617,8 @@ registerSource({
   },
 
   details: async function ({ id }) {
-    const doc = (await http.get(base + '/' + id + '/')).document();
+    const response = await http.get(base + '/' + id + '/');
+    const doc = response.document();
 
     // MadaraBase: mangaDetailsSelectorTitle, …Thumbnail, …Genre, …Description.
     let titleEl = null;
@@ -635,7 +682,7 @@ registerSource({
       genres: genres.length ? genres : undefined,
       status: statusOf(statusText),
       webUrl: base + '/' + id + '/',
-      units: await fetchChapters(id, doc),
+      units: await fetchChapters(id, doc, response.text),
     };
   },
 

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_ksgroupscans",
+  "name": "KSGroupScans",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "https://ksgroupscans.com",
+  "author": "kaizokuDono",
+  "icon": "K",
+  "hosts": [
+    "*.ksgroupscans.com",
+    "ksgroupscans.com"
+  ],
+  "minRequestIntervalMs": 500
+}

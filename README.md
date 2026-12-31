@@ -22,9 +22,12 @@ JavaScript source.
 | --- | --- | --- |
 | `all_mangacrazy` | mangacrazy.net |  |
 | `all_mangadex` | mangadex.org |  |
+| `en_decadencescans` | reader.decadencescans.com |  |
 | `en_flamecomics` | flamecomics.xyz |  |
+| `en_ksgroupscans` | ksgroupscans.com |  |
 | `en_mangahere` | www.mangahere.cc |  |
 | `en_mangahubio` | mangahub.io |  |
+| `en_mangaowlio` | mangaowl.io |  |
 | `en_mangapill` | mangapill.com |  |
 | `en_mangareadorg` | www.mangaread.org |  |
 | `en_mangasushi` | mangasushi.org |  |
@@ -32,17 +35,23 @@ JavaScript source.
 | `en_manhwahubto` | manhwahub.to |  |
 | `en_manhwareads` | manhwareads.com |  |
 | `en_manhwatop` | manhwatop.com | Outdated |
+| `en_orchisasia` | www.orchisasia.org |  |
 | `en_toonizy` | toonizy.com |  |
 | `en_tritiniascans` | tritinia.org |  |
 | `en_wearehunger` | kokomangas.com |  |
 | `es_apollcomics` | apollcomics.es | Outdated |
+| `es_hadesnofansub` | lectorhades.latamtoon.com |  |
+| `es_houseofotakus` | houseofotakusv2.xyz |  |
 | `es_marmota` | marmota.me |  |
 | `es_monopolyscan` | monopolymanhua.com |  |
 | `it_animeshinigami` | www.animeshinigami.com |  |
 | `pt_euphoriascan` | euphoriascan.com |  |
+| `th_doujinza` | doujinza.com |  |
+| `tr_anikiga` | anikiga.com |  |
 | `tr_diamondfansub` | diamondfansub.com |  |
 | `tr_tarotscans` | www.tarotscans.com |  |
 | `tr_webtoonia` | webtoonia.fun | Not working |
+| `vi_truyentranhdammy` | truyentranhdammy.site |  |
 
 ## How each one was checked
 

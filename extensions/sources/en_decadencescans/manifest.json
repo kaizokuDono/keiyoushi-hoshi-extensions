@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_decadencescans",
+  "name": "Decadence Scans",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Deliciously sweet manga just for you",
+  "author": "kaizokuDono",
+  "icon": "D",
+  "hosts": [
+    "*.decadencescans.com",
+    "reader.decadencescans.com"
+  ],
+  "minRequestIntervalMs": 500
+}

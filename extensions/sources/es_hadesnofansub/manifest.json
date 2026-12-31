@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_hadesnofansub",
+  "name": "Hades no Fansub",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "https://lectorhades.latamtoon.com",
+  "author": "kaizokuDono",
+  "icon": "H",
+  "hosts": [
+    "*.latamtoon.com",
+    "lectorhades.latamtoon.com"
+  ],
+  "minRequestIntervalMs": 500
+}

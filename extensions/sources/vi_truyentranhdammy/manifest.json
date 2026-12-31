@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "vi_truyentranhdammy",
+  "name": "Truyen tranh dam my",
+  "version": 4,
+  "apiVersion": 1,
+  "language": "vi",
+  "types": [
+    "manga"
+  ],
+  "description": "Đọc truyện tranh đam mỹ, boylove hay và mới nhất tại Meomeoteam. Cập nhật chap mới thường xuyên, đa dạng thể loại, có truyện hot và truyện hoàn.",
+  "author": "kaizokuDono",
+  "icon": "T",
+  "hosts": [
+    "*.truyentranhdammy.site",
+    "truyentranhdammy.site"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

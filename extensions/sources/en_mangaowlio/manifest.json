@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_mangaowlio",
+  "name": "MangaOwl.io (unoriginal)",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Mangaowl is a wesbite where you can read your favorite manga manhwa and manhua online for free without any ADs. Start reading now!",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.mangaowl.io",
+    "mangaowl.io"
+  ],
+  "minRequestIntervalMs": 500
+}
