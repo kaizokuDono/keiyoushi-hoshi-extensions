@@ -22,7 +22,7 @@
         "adult": true
       },
       "script": "built/all_mangacrazy.js",
-      "sha256": "46b89cee6d2201bb77a7b0122d890874e311617f475bbddd032a9f29ce56f8da"
+      "sha256": "2400b820bb6861567a9f034f5812ab28d94d87184bd06761262a4e5f72fae999"
     },
     {
       "manifest": {
@@ -248,7 +248,53 @@
         "minRequestIntervalMs": 500
       },
       "script": "built/en_mangasushi.js",
-      "sha256": "b50befc54961470b85e506d3c0d507e214118c62aae3aa4e1138a3a0789834ef"
+      "sha256": "cbd1fedf2b9527bb900141bf16f664a5d2635928611487eb4270ee63415a3dca"
+    },
+    {
+      "manifest": {
+        "id": "en_manhwaden",
+        "name": "ManhwaDen",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Read Free Hottest manhwa series online with our extensive collection of titles. From romance to fantasy, our library has something for everyone.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.manhwaden.com",
+          "www.manhwaden.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_manhwaden.js",
+      "sha256": "68cce4488b2516628da9ed459d10734b052bc58d6b9a501431d14311e8a65aba"
+    },
+    {
+      "manifest": {
+        "id": "en_manhwahubto",
+        "name": "ManhwaHub.to",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Read 18+ manhwa, adult webtoons, and uncensored Korean comics online for free at ManhwaHub. Fast English updates and mobile-friendly reading.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.manhwahub.to",
+          "manhwahub.to"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_manhwahubto.js",
+      "sha256": "698069ae53ab822747be33b7d775768e000c441baf59d7322f1368c2f362ecc5"
     },
     {
       "manifest": {
@@ -270,7 +316,7 @@
         "minRequestIntervalMs": 500
       },
       "script": "built/en_manhwareads.js",
-      "sha256": "8e3f5dc6bb8b81c79ba3a3830a539769c2f0f73043a6e2569c30bd1fb912d696"
+      "sha256": "58b2fa070d47b77674a51cef5d8bb04f5aacdca37f4f2db441cf9d075b0ce5fc"
     },
     {
       "manifest": {
@@ -294,7 +340,29 @@
         "minRequestIntervalMs": 500
       },
       "script": "built/en_manhwatop.js",
-      "sha256": "41ca3920069ba58d29d188bb671d72f893c0bddbde2e985026a63621f58366e9"
+      "sha256": "23b340a538174c47315187241d616c28e07df121945c9560239333009256f448"
+    },
+    {
+      "manifest": {
+        "id": "en_toonizy",
+        "name": "Toonizy",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "manga"
+        ],
+        "description": "Easy Read Free English Korean Manhwa",
+        "author": "kaizokuDono",
+        "icon": "T",
+        "hosts": [
+          "*.toonizy.com",
+          "toonizy.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_toonizy.js",
+      "sha256": "e451c2192bcdf91be836c4d50bd10de0c2325b9e90418ec28e40ea7e3e2283fd"
     },
     {
       "manifest": {
@@ -316,7 +384,7 @@
         "minRequestIntervalMs": 500
       },
       "script": "built/en_tritiniascans.js",
-      "sha256": "458a2cf614b7d00431a3ea4612d6a641a9e0bf7436ddc36f318e3725bcdaa923"
+      "sha256": "302e4a16a903ff890cfe3f5c6772ee1baa2c80fdbfd6b02168c8a9cd74fd92a1"
     },
     {
       "manifest": {
@@ -338,7 +406,7 @@
         "minRequestIntervalMs": 500
       },
       "script": "built/en_wearehunger.js",
-      "sha256": "e0101cf33d06e3894b29c08780af5a4fe02fa434c2d291605c8af8768358429d"
+      "sha256": "08ea3a782215d0bb73616509020aecc205fe505326f133af00a8efc4b3c2cea7"
     },
     {
       "manifest": {
@@ -363,7 +431,73 @@
         "adult": true
       },
       "script": "built/es_apollcomics.js",
-      "sha256": "60716684fcdd8ebd036e9b32cacd1d904f162e958535be574009d29e18fd7343"
+      "sha256": "9e4a8e5db453db5c37b79519c14bce81d399e6123aae296b82225a3c4afca9f3"
+    },
+    {
+      "manifest": {
+        "id": "es_marmota",
+        "name": "Marmota",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "Leer comics Online en Español. Las mejores historias cómics americanos se encuentran disponibles aquí.",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.marmota.me",
+          "marmota.me"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_marmota.js",
+      "sha256": "635d5e4783d4c08a7c5ae8cfdf7229d2f08dcc82bde3a6935e84b4e449efe315"
+    },
+    {
+      "manifest": {
+        "id": "es_monopolyscan",
+        "name": "Monopoly Scan",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "manga"
+        ],
+        "description": "Lee manhuas en español",
+        "author": "kaizokuDono",
+        "icon": "M",
+        "hosts": [
+          "*.monopolymanhua.com",
+          "monopolymanhua.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_monopolyscan.js",
+      "sha256": "f262be9540dad5b9f724d9a2adc109cfb1e11f68826e2a47c8adbc9cab3f5d45"
+    },
+    {
+      "manifest": {
+        "id": "it_animeshinigami",
+        "name": "AnimeShinigami",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "it",
+        "types": [
+          "manga"
+        ],
+        "description": "https://www.animeshinigami.com",
+        "author": "kaizokuDono",
+        "icon": "A",
+        "hosts": [
+          "*.animeshinigami.com",
+          "www.animeshinigami.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/it_animeshinigami.js",
+      "sha256": "1f992a8446397529bc65841de8123dc30818e20ef3df8801b0c51753761f09a7"
     },
     {
       "manifest": {
@@ -386,7 +520,7 @@
         "adult": true
       },
       "script": "built/pt_euphoriascan.js",
-      "sha256": "3da9c66603f89c02cc9245999d03074cc84645152e90333c6f45997cf728aade"
+      "sha256": "edd1d8fc5abda99f00c78bbae3a43a5ab1993b95d98c3b4a92a82dc18e3ad0d2"
     },
     {
       "manifest": {
@@ -408,7 +542,54 @@
         "minRequestIntervalMs": 500
       },
       "script": "built/tr_diamondfansub.js",
-      "sha256": "82754bfccd745ba20519f67c598c76e594bf3329d6fe3a152ed3b4f047ab47cd"
+      "sha256": "00a5d70f67cffbd839a6e0829ce5cd114b9e8985e8a112d83a621390d3f504e3"
+    },
+    {
+      "manifest": {
+        "id": "tr_tarotscans",
+        "name": "Tarot Scans",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "tr",
+        "types": [
+          "manga"
+        ],
+        "description": "Manga Scans - Manga Read - Read Comics",
+        "author": "kaizokuDono",
+        "icon": "T",
+        "hosts": [
+          "*.tarotscans.com",
+          "www.tarotscans.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/tr_tarotscans.js",
+      "sha256": "82bc5bb3b95ea05842b365a0f2e262ac81ee14483ed87bdcc77d01e5af5fd0ff"
+    },
+    {
+      "manifest": {
+        "id": "tr_webtoonia",
+        "name": "Webtoonia",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "tr",
+        "types": [
+          "manga"
+        ],
+        "description": "https://webtoonia.fun",
+        "status": "broken",
+        "statusNote": "Most chapters are for site members only, and cannot be read here.",
+        "author": "kaizokuDono",
+        "icon": "W",
+        "hosts": [
+          "*.webtoonia.fun",
+          "webtoonia.fun"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/tr_webtoonia.js",
+      "sha256": "a52498e4cf1ab1986ec93ee15b746b08e2c016c954333b28d0a349be0a790e4b"
     }
   ]
 }

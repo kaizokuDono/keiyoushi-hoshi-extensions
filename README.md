@@ -18,23 +18,31 @@ JavaScript source.
 
 ## What is in here
 
-| Extension | Site | Ported from | Label |
-| --- | --- | --- | --- |
-| `all_mangacrazy` | mangacrazy.net | madara theme + `src/all/mangacrazy` | |
-| `all_mangadex` | mangadex.org | `src/all/mangadex` | |
-| `en_flamecomics` | flamecomics.xyz | `src/en/flamecomics` | |
-| `en_mangahere` | mangahere.cc | `src/en/mangahere` | |
-| `en_mangahubio` | mangahub.io | mangahub theme + `src/en/mangahubio` | |
-| `en_mangapill` | mangapill.com | `src/en/mangapill` | |
-| `en_mangareadorg` | mangaread.org | madara theme + `src/en/mangareadorg` | |
-| `en_mangasushi` | mangasushi.org | madara theme + `src/en/mangasushi` | |
-| `en_manhwareads` | manhwareads.com | madara theme + `src/en/manhwareads` | |
-| `en_manhwatop` | manhwatop.com | madara theme + `src/en/manhwatop` | Outdated |
-| `en_tritiniascans` | tritinia.org | madara theme + `src/en/tritiniascans` | |
-| `en_wearehunger` | kokomangas.com | madara theme + `src/en/wearehunger` | |
-| `es_apollcomics` | apollcomics.es | madara theme + `src/es/apollcomics` | Outdated |
-| `pt_euphoriascan` | euphoriascan.com | madara theme + `src/pt/euphoriascan` | |
-| `tr_diamondfansub` | diamondfansub.com | madara theme + `src/tr/diamondfansub` | |
+| Extension | Site | Label |
+| --- | --- | --- |
+| `all_mangacrazy` | mangacrazy.net |  |
+| `all_mangadex` | mangadex.org |  |
+| `en_flamecomics` | flamecomics.xyz |  |
+| `en_mangahere` | www.mangahere.cc |  |
+| `en_mangahubio` | mangahub.io |  |
+| `en_mangapill` | mangapill.com |  |
+| `en_mangareadorg` | www.mangaread.org |  |
+| `en_mangasushi` | mangasushi.org |  |
+| `en_manhwaden` | www.manhwaden.com |  |
+| `en_manhwahubto` | manhwahub.to |  |
+| `en_manhwareads` | manhwareads.com |  |
+| `en_manhwatop` | manhwatop.com | Outdated |
+| `en_toonizy` | toonizy.com |  |
+| `en_tritiniascans` | tritinia.org |  |
+| `en_wearehunger` | kokomangas.com |  |
+| `es_apollcomics` | apollcomics.es | Outdated |
+| `es_marmota` | marmota.me |  |
+| `es_monopolyscan` | monopolymanhua.com |  |
+| `it_animeshinigami` | www.animeshinigami.com |  |
+| `pt_euphoriascan` | euphoriascan.com |  |
+| `tr_diamondfansub` | diamondfansub.com |  |
+| `tr_tarotscans` | www.tarotscans.com |  |
+| `tr_webtoonia` | webtoonia.fun | Not working |
 
 ## How each one was checked
 
@@ -51,9 +59,14 @@ extension is run against the live site and has to pass each of these:
 | play | the first image of each of those three really arrives, as an image |
 | locate | a pasted address resolves to the id the details use |
 
-The two labelled **Outdated** pass every stage but `play`, and only for some
-chapters: the site still has the chapter, but its own image host answers an
-error for it. Everything else reads normally, and the label says so in the app.
+The labelled ones pass every stage but `play`. The two **Outdated** still read
+normally except for some chapters whose images their own host no longer serves.
+**Webtoonia** is **Not working** because most of its chapters are for site
+members only. Each label carries a sentence saying so, which Hoshi shows.
+
+Most of these sit on Keiyoushi's `madara` theme and come from one shared
+template: `all_mangadex`, `en_flamecomics`, `en_mangahere`, `en_mangahubio`
+and `en_mangapill` are the hand-written ones.
 
 ## Labels
 

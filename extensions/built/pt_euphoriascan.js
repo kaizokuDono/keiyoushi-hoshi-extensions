@@ -107,13 +107,24 @@ async function archive(form) {
  * title in the link's `title`; the cover is lazy-loaded, so it is in data-src.
  */
 function entry(card) {
-  const link = card.selectOne('a[href*="/' + site.mangaSubString + '/"]');
+  // MadaraBase's archiveUrlSelector is ".post-title a", which is the series
+  // itself; the other link on a card is its newest chapter.
+  let link = card.selectOne('.post-title a');
+  if (!link) link = card.selectOne('a[href*="/' + site.mangaSubString + '/"]');
   if (!link) return null;
+
+  // The id is the site's own path, taken from the address rather than built
+  // from mangaSubString: a site can be moved to /comic/ or /seri/ without the
+  // Kotlin saying so, and then a guessed path matches nothing.
   const href = link.attr('href') || '';
-  const match = new RegExp('/' + site.mangaSubString + '/([^/?#]+)').exec(href);
+  const match = /^(?:https?:\/\/[^/]+)?\/([^?#]*)/.exec(href);
   if (!match) return null;
+  const id = match[1].replace(/\/+$/, '');
+  // <something>/<slug>, so a chapter link cannot be mistaken for a series.
+  if (!id || id.split('/').length !== 2) return null;
 
   let title = (link.attr('title') || '').trim();
+  if (!title) title = link.text;
   if (!title) {
     const titleEl = card.selectOne('.post-title');
     title = titleEl ? titleEl.text : '';
@@ -123,7 +134,7 @@ function entry(card) {
   const img = card.selectOne('img');
   const cover = img ? img.attr('data-src') || img.attr('data-lazy-src') || img.absUrl('src') : null;
 
-  const result = { id: site.mangaSubString + '/' + match[1], type: 'manga', title: title };
+  const result = { id: id, type: 'manga', title: title };
   if (cover) result.cover = { url: cover, headers: fileHeaders };
   return result;
 }
@@ -666,8 +677,8 @@ registerSource({
 
   locate: function ({ url }) {
     const match = new RegExp(
-      '^https?://[^/]*' + site.hostPattern + '/' + site.mangaSubString + '/([^/?#]+)',
+      '^https?://[^/]*' + site.hostPattern + '/([^/?#]+)/([^/?#]+)',
     ).exec(url || '');
-    return match ? { id: site.mangaSubString + '/' + match[1], type: 'manga' } : null;
+    return match ? { id: match[1] + '/' + match[2], type: 'manga' } : null;
   },
 });

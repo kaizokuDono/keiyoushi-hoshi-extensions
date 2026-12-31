@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_monopolyscan",
+  "name": "Monopoly Scan",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Lee manhuas en español",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.monopolymanhua.com",
+    "monopolymanhua.com"
+  ],
+  "minRequestIntervalMs": 500
+}

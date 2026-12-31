@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_animeshinigami",
+  "name": "AnimeShinigami",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "manga"
+  ],
+  "description": "https://www.animeshinigami.com",
+  "author": "kaizokuDono",
+  "icon": "A",
+  "hosts": [
+    "*.animeshinigami.com",
+    "www.animeshinigami.com"
+  ],
+  "minRequestIntervalMs": 500
+}

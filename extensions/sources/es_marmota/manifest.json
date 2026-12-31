@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_marmota",
+  "name": "Marmota",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "manga"
+  ],
+  "description": "Leer comics Online en Español. Las mejores historias cómics americanos se encuentran disponibles aquí.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.marmota.me",
+    "marmota.me"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_manhwahubto",
+  "name": "ManhwaHub.to",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read 18+ manhwa, adult webtoons, and uncensored Korean comics online for free at ManhwaHub. Fast English updates and mobile-friendly reading.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.manhwahub.to",
+    "manhwahub.to"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

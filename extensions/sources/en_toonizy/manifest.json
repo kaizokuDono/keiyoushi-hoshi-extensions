@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_toonizy",
+  "name": "Toonizy",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Easy Read Free English Korean Manhwa",
+  "author": "kaizokuDono",
+  "icon": "T",
+  "hosts": [
+    "*.toonizy.com",
+    "toonizy.com"
+  ],
+  "minRequestIntervalMs": 500
+}

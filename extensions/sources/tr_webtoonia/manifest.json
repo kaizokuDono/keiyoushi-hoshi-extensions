@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "tr_webtoonia",
+  "name": "Webtoonia",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "tr",
+  "types": [
+    "manga"
+  ],
+  "description": "https://webtoonia.fun",
+  "status": "broken",
+  "statusNote": "Most chapters are for site members only, and cannot be read here.",
+  "author": "kaizokuDono",
+  "icon": "W",
+  "hosts": [
+    "*.webtoonia.fun",
+    "webtoonia.fun"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

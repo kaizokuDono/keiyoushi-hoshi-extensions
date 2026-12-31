@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_manhwaden",
+  "name": "ManhwaDen",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "manga"
+  ],
+  "description": "Read Free Hottest manhwa series online with our extensive collection of titles. From romance to fantasy, our library has something for everyone.",
+  "author": "kaizokuDono",
+  "icon": "M",
+  "hosts": [
+    "*.manhwaden.com",
+    "www.manhwaden.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}
